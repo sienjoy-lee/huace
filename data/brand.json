@@ -72,6 +72,11 @@
   "features": {
     "aiTryOn": false
   },
+  "attribution": {
+    "enabled": true,
+    "label": "视觉与技术支持 · NADU 纳度设计",
+    "wechat": "sienjoy"
+  },
   "share": {
     "title": "HEMA 禾玛门窗 · 全屋门窗电子画册",
     "description": "全屋门窗 · 选一家就够了 — 推拉门 · 平开门 · 重型提升门 · 系统窗高定电子画册",

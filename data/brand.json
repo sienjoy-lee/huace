@@ -1,0 +1,90 @@
+{
+  "brandName": "禾玛门窗",
+  "brandEn": "HEMA",
+  "logoImage": "./assets/logo.webp",
+  "slogan": "全屋门窗 · 选一家就够了",
+  "sloganEn": "ONE-STOP SOLUTION FOR ALL HOUSE WINDOWS AND DOORS.",
+  "subSlogan": "轻奢铝门窗定制家",
+  "editionLabel": "DIGITAL ARCHIVE · VOL. 2026",
+  "introQuote": "门窗是建筑与生活之间的一道界面。我们从产品设计、系统研发到制造与服务，持续建立更加完整的全屋门窗解决方案。",
+  "vi": {
+    "primaryRed": "#E62443",
+    "inkBlack": "#111111",
+    "stoneBg": "#F6F5F3"
+  },
+  "heroSlides": [
+    {
+      "id": "hero-1",
+      "image": "./assets/hero/slide-1.webp",
+      "eyebrow": "01 · ARCHITECTURAL INTERFACE",
+      "title": "极简建筑视野",
+      "caption": "克制线条，让门窗自然融于建筑尺度"
+    },
+    {
+      "id": "hero-2",
+      "image": "./assets/hero/slide-2.webp",
+      "eyebrow": "02 · LIVING SCENARIO",
+      "title": "让空间成为品牌最真实的语言",
+      "caption": "从产品展示到生活场景，从体验路径到品牌感知"
+    },
+    {
+      "id": "hero-3",
+      "image": "./assets/hero/slide-3.webp",
+      "eyebrow": "03 · MODERN MANUFACTURING",
+      "title": "全屋一体化工艺体系",
+      "caption": "同一生产链路 · 同一品控标准 · 同一服务体系"
+    }
+  ],
+  "homeEditorialImages": [
+    "./assets/home/home-1.webp",
+    "./assets/home/home-2.webp",
+    "./assets/home/home-3.webp"
+  ],
+  "brandStoryImages": [
+    "./assets/brand/brand-1a.webp",
+    "./assets/brand/brand-1b.webp",
+    "./assets/brand/brand-2a.webp",
+    "./assets/brand/brand-2b.webp",
+    "./assets/brand/brand-3a.webp",
+    "./assets/brand/brand-3b.webp"
+  ],
+  "v12Assets": {
+    "profileStudio": "./assets/home/profile-studio.webp",
+    "watermark": "./assets/home/hema-watermark.webp",
+    "brandVilla": "./assets/brand/villa.webp",
+    "brandFactory": "./assets/brand/factory.webp",
+    "brandPortrait": "./assets/brand/portrait.webp",
+    "qrOfficial": "./assets/brand/qr-official.webp",
+    "qrAdvisor": "./assets/brand/qr-advisor.webp"
+  },
+  "pricingPasscodes": {
+    "retail": [
+      "hema888",
+      "HEMA888",
+      "888"
+    ],
+    "dealer": [
+      "hema666",
+      "HEMA666",
+      "666"
+    ]
+  },
+  "features": {
+    "aiTryOn": false
+  },
+  "share": {
+    "title": "HEMA 禾玛门窗 · 全屋门窗电子画册",
+    "description": "全屋门窗 · 选一家就够了 — 推拉门 · 平开门 · 重型提升门 · 系统窗高定电子画册",
+    "image": "./assets/hero/slide-1.webp"
+  },
+  "contact": {
+    "enabled": false,
+    "phone": "",
+    "wechat": "",
+    "showroomName": "HEMA 禾玛门窗美学馆",
+    "address": "",
+    "businessHours": "09:00 - 18:00",
+    "latitude": null,
+    "longitude": null
+  }
+}

@@ -1,0 +1,1064 @@
+{
+  "schema_version": "1.0.0",
+  "source": "feishu-bitable-ready",
+  "feishu_field_mapping": {
+    "record_id": "记录ID",
+    "sku_code": "产品编码",
+    "name": "产品名称",
+    "category": "产品分类",
+    "sub_tag": "细分标签",
+    "system_spec": "系统规格",
+    "highlight": "核心卖点",
+    "cover_image": "列表封面图",
+    "detail_images": "详情长图列表",
+    "related_sku": "同系配对SKU",
+    "retail_price": "零售指导价",
+    "dealer_price": "经销供货价",
+    "price_unit": "计价单位",
+    "status": "上架状态",
+    "sort_order": "排序权重"
+  },
+  "categories": [
+    {
+      "id": "sliding",
+      "name": "推拉门",
+      "enName": "SLIDING DOOR",
+      "tagline": "极窄视野 · 实心静音 · 多轨联动",
+      "coverImage": "./assets/covers/zunjie-40s15-pro.webp",
+      "subTags": [
+        "全部",
+        "实心极窄",
+        "中空静音",
+        "木纹/多腔体",
+        "转角联动"
+      ]
+    },
+    {
+      "id": "swing",
+      "name": "平开门",
+      "enName": "SWING DOOR",
+      "tagline": "磁吸静音 · 极简微边 · 复古高定",
+      "coverImage": "./assets/covers/weibian-25-swing.webp",
+      "subTags": [
+        "全部",
+        "实心极窄",
+        "中空静音",
+        "复古/高定"
+      ]
+    },
+    {
+      "id": "lift",
+      "name": "重型提升门",
+      "enName": "LIFT & SLIDE",
+      "tagline": "大跨度阳台 · 3.0mm 重型承重",
+      "coverImage": "./assets/covers/lift-130-heavy-sliding.webp",
+      "subTags": [
+        "全部",
+        "阳台重型"
+      ]
+    },
+    {
+      "id": "window",
+      "name": "系统窗",
+      "enName": "SYSTEM WINDOW",
+      "tagline": "断桥隔热 · 注胶防水 · 80-110 全系",
+      "coverImage": "./assets/covers/window-100-inward.webp",
+      "subTags": [
+        "全部",
+        "双内开",
+        "外开"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "record_id": "reczz28fooUMOKAk",
+      "sku_code": "HM-SL-5013",
+      "name": "完美系统萨禾 5013 实心门扇厚",
+      "category": "sliding",
+      "sub_tag": "实心极窄",
+      "system_spec": "50 系统",
+      "highlight": "6.0mm 实心加厚 · 矮轨多轨可选",
+      "cover_image": "./assets/covers/sahe-5013-sliding.webp",
+      "detail_images": [
+        "./assets/products/sahe-5013-sliding.webp"
+      ],
+      "related_sku": "HM-SW-5013",
+      "retail_price": 1380,
+      "dealer_price": 880,
+      "price_unit": "㎡",
+      "status": "active",
+      "sort_order": 10,
+      "swatches": [
+        {
+          "id": "black",
+          "name": "瓷泳黑",
+          "en": "PORCELAIN BLACK",
+          "styleClass": "matte-black",
+          "hex": "#1A1A1D",
+          "craft": "电泳哑光涂层 · 耐刮抗指纹",
+          "style": "现代极简 / 工业暗调空间"
+        },
+        {
+          "id": "grey",
+          "name": "深空灰丝",
+          "en": "SPACE GREY BRUSHED",
+          "styleClass": "brushed",
+          "hex": "#4F5256",
+          "craft": "金属拉丝肌理 · 细腻冷感光泽",
+          "style": "意式轻奢 / 灰调混凝土空间"
+        },
+        {
+          "id": "champagne",
+          "name": "纳米香槟金",
+          "en": "NANO CHAMPAGNE",
+          "styleClass": "champagne",
+          "hex": "#CFC9BA",
+          "craft": "纳米缎面镀层 · 温润柔和反光",
+          "style": "奶油极简 / 法式轻奢空间"
+        },
+        {
+          "id": "latte",
+          "name": "拿铁咖",
+          "en": "LATTE BRONZE",
+          "styleClass": "latte",
+          "hex": "#4D3D33",
+          "craft": "低饱和暖棕氟碳 · 柔和高定质感",
+          "style": "侘寂 / 暖意原木住宅"
+        },
+        {
+          "id": "walnut",
+          "name": "宋式胡桃",
+          "en": "SONG WALNUT",
+          "styleClass": "woodgrain",
+          "hex": "#6E4828",
+          "craft": "立体热转印木纹 · 保留铝材稳定",
+          "style": "宋式美学 / 中古自然风"
+        }
+      ]
+    },
+    {
+      "record_id": "reczz28fooUMOKMD",
+      "sku_code": "HM-SL-40S15",
+      "name": "完美系统尊界 40S15-PRO",
+      "category": "sliding",
+      "sub_tag": "实心极窄",
+      "system_spec": "40 系统",
+      "highlight": "6.0mm 实心加厚 · 6色可选 · 明装/预埋",
+      "cover_image": "./assets/covers/zunjie-40s15-pro.webp",
+      "detail_images": [
+        "./assets/products/zunjie-40s15-pro.webp"
+      ],
+      "related_sku": null,
+      "retail_price": null,
+      "dealer_price": null,
+      "price_unit": "㎡",
+      "status": "active",
+      "sort_order": 20,
+      "swatches": [
+        {
+          "id": "black",
+          "name": "瓷泳黑",
+          "en": "PORCELAIN BLACK",
+          "styleClass": "matte-black",
+          "hex": "#1A1A1D",
+          "craft": "电泳哑光涂层 · 耐刮抗指纹",
+          "style": "现代极简 / 工业暗调空间"
+        },
+        {
+          "id": "grey",
+          "name": "深空灰丝",
+          "en": "SPACE GREY BRUSHED",
+          "styleClass": "brushed",
+          "hex": "#4F5256",
+          "craft": "金属拉丝肌理 · 细腻冷感光泽",
+          "style": "意式轻奢 / 灰调混凝土空间"
+        },
+        {
+          "id": "champagne",
+          "name": "纳米香槟金",
+          "en": "NANO CHAMPAGNE",
+          "styleClass": "champagne",
+          "hex": "#CFC9BA",
+          "craft": "纳米缎面镀层 · 温润柔和反光",
+          "style": "奶油极简 / 法式轻奢空间"
+        },
+        {
+          "id": "latte",
+          "name": "拿铁咖",
+          "en": "LATTE BRONZE",
+          "styleClass": "latte",
+          "hex": "#4D3D33",
+          "craft": "低饱和暖棕氟碳 · 柔和高定质感",
+          "style": "侘寂 / 暖意原木住宅"
+        },
+        {
+          "id": "walnut",
+          "name": "宋式胡桃",
+          "en": "SONG WALNUT",
+          "styleClass": "woodgrain",
+          "hex": "#6E4828",
+          "craft": "立体热转印木纹 · 保留铝材稳定",
+          "style": "宋式美学 / 中古自然风"
+        }
+      ]
+    },
+    {
+      "record_id": "reczz28fooUMOKRN",
+      "sku_code": "HM-SL-40S12",
+      "name": "完美系统慕尚 40S12-PRO",
+      "category": "sliding",
+      "sub_tag": "实心极窄",
+      "system_spec": "40 系统",
+      "highlight": "6.0mm 实心加厚 · 7色可选 · 同色自粘拉手",
+      "cover_image": "./assets/covers/mushang-40s12-pro-sliding.webp",
+      "detail_images": [
+        "./assets/products/mushang-40s12-pro-sliding.webp"
+      ],
+      "related_sku": "HM-SW-40S12",
+      "retail_price": null,
+      "dealer_price": null,
+      "price_unit": "㎡",
+      "status": "active",
+      "sort_order": 30,
+      "swatches": [
+        {
+          "id": "black",
+          "name": "瓷泳黑",
+          "en": "PORCELAIN BLACK",
+          "styleClass": "matte-black",
+          "hex": "#1A1A1D",
+          "craft": "电泳哑光涂层 · 耐刮抗指纹",
+          "style": "现代极简 / 工业暗调空间"
+        },
+        {
+          "id": "grey",
+          "name": "深空灰丝",
+          "en": "SPACE GREY BRUSHED",
+          "styleClass": "brushed",
+          "hex": "#4F5256",
+          "craft": "金属拉丝肌理 · 细腻冷感光泽",
+          "style": "意式轻奢 / 灰调混凝土空间"
+        },
+        {
+          "id": "champagne",
+          "name": "纳米香槟金",
+          "en": "NANO CHAMPAGNE",
+          "styleClass": "champagne",
+          "hex": "#CFC9BA",
+          "craft": "纳米缎面镀层 · 温润柔和反光",
+          "style": "奶油极简 / 法式轻奢空间"
+        },
+        {
+          "id": "latte",
+          "name": "拿铁咖",
+          "en": "LATTE BRONZE",
+          "styleClass": "latte",
+          "hex": "#4D3D33",
+          "craft": "低饱和暖棕氟碳 · 柔和高定质感",
+          "style": "侘寂 / 暖意原木住宅"
+        },
+        {
+          "id": "walnut",
+          "name": "宋式胡桃",
+          "en": "SONG WALNUT",
+          "styleClass": "woodgrain",
+          "hex": "#6E4828",
+          "craft": "立体热转印木纹 · 保留铝材稳定",
+          "style": "宋式美学 / 中古自然风"
+        }
+      ]
+    },
+    {
+      "record_id": "reczz28fooUMOKVu",
+      "sku_code": "HM-SL-4514",
+      "name": "完美系统 4514 实心门扇",
+      "category": "sliding",
+      "sub_tag": "实心极窄",
+      "system_spec": "45 系统",
+      "highlight": "6.0mm 实心加厚 · 同色自粘方形拉手",
+      "cover_image": "./assets/covers/system-4514-solid-sliding.webp",
+      "detail_images": [
+        "./assets/products/system-4514-solid-sliding.webp"
+      ],
+      "related_sku": "HM-SW-5014",
+      "retail_price": null,
+      "dealer_price": null,
+      "price_unit": "㎡",
+      "status": "active",
+      "sort_order": 40,
+      "swatches": [
+        {
+          "id": "black",
+          "name": "瓷泳黑",
+          "en": "PORCELAIN BLACK",
+          "styleClass": "matte-black",
+          "hex": "#1A1A1D",
+          "craft": "电泳哑光涂层 · 耐刮抗指纹",
+          "style": "现代极简 / 工业暗调空间"
+        },
+        {
+          "id": "grey",
+          "name": "深空灰丝",
+          "en": "SPACE GREY BRUSHED",
+          "styleClass": "brushed",
+          "hex": "#4F5256",
+          "craft": "金属拉丝肌理 · 细腻冷感光泽",
+          "style": "意式轻奢 / 灰调混凝土空间"
+        },
+        {
+          "id": "champagne",
+          "name": "纳米香槟金",
+          "en": "NANO CHAMPAGNE",
+          "styleClass": "champagne",
+          "hex": "#CFC9BA",
+          "craft": "纳米缎面镀层 · 温润柔和反光",
+          "style": "奶油极简 / 法式轻奢空间"
+        },
+        {
+          "id": "latte",
+          "name": "拿铁咖",
+          "en": "LATTE BRONZE",
+          "styleClass": "latte",
+          "hex": "#4D3D33",
+          "craft": "低饱和暖棕氟碳 · 柔和高定质感",
+          "style": "侘寂 / 暖意原木住宅"
+        },
+        {
+          "id": "walnut",
+          "name": "宋式胡桃",
+          "en": "SONG WALNUT",
+          "styleClass": "woodgrain",
+          "hex": "#6E4828",
+          "craft": "立体热转印木纹 · 保留铝材稳定",
+          "style": "宋式美学 / 中古自然风"
+        }
+      ]
+    },
+    {
+      "record_id": "reczz28fooUMOKa6",
+      "sku_code": "HM-SL-4009",
+      "name": "4009 完美系统",
+      "category": "sliding",
+      "sub_tag": "实心极窄",
+      "system_spec": "6.0MM 实心",
+      "highlight": "6.0mm 极窄实心 · 同色船型拉手",
+      "cover_image": "./assets/covers/system-4009-sliding.webp",
+      "detail_images": [
+        "./assets/products/system-4009-sliding.webp"
+      ],
+      "related_sku": null,
+      "retail_price": null,
+      "dealer_price": null,
+      "price_unit": "㎡",
+      "status": "active",
+      "sort_order": 50
+    },
+    {
+      "record_id": "reczz28fooUMOKe9",
+      "sku_code": "HM-SL-4011",
+      "name": "4011 完美系统",
+      "category": "sliding",
+      "sub_tag": "实心极窄",
+      "system_spec": "6.0MM 实心",
+      "highlight": "6.0mm 极窄实心 · 6色可选 · 极简格栅",
+      "cover_image": "./assets/covers/system-4011-sliding.webp",
+      "detail_images": [
+        "./assets/products/system-4011-sliding.webp"
+      ],
+      "related_sku": null,
+      "retail_price": null,
+      "dealer_price": null,
+      "price_unit": "㎡",
+      "status": "active",
+      "sort_order": 60
+    },
+    {
+      "record_id": "reczz28fooUMOKiV",
+      "sku_code": "HM-SL-HWH",
+      "name": "护卫号完美系统",
+      "category": "sliding",
+      "sub_tag": "实心极窄",
+      "system_spec": "6.0MM 实心",
+      "highlight": "6.0mm 加厚型材 · 12色高定色卡",
+      "cover_image": "./assets/covers/huweihao-60-sliding.webp",
+      "detail_images": [
+        "./assets/products/huweihao-60-sliding.webp"
+      ],
+      "related_sku": null,
+      "retail_price": null,
+      "dealer_price": null,
+      "price_unit": "㎡",
+      "status": "active",
+      "sort_order": 70
+    },
+    {
+      "record_id": "reczz28fooUMOKo0",
+      "sku_code": "HM-SL-45FS",
+      "name": "完美系统 45 中空全屏",
+      "category": "sliding",
+      "sub_tag": "中空静音",
+      "system_spec": "45 系统",
+      "highlight": "2.2mm 加厚 · 无界中空全屏视野",
+      "cover_image": "./assets/covers/system-45-hollow-fullscreen.webp",
+      "detail_images": [
+        "./assets/products/system-45-hollow-fullscreen.webp"
+      ],
+      "related_sku": "HM-SW-50FS",
+      "retail_price": null,
+      "dealer_price": null,
+      "price_unit": "㎡",
+      "status": "active",
+      "sort_order": 80
+    },
+    {
+      "record_id": "reczz28fooUMOKs3",
+      "sku_code": "HM-SL-4520",
+      "name": "完美系统 4520 中空",
+      "category": "sliding",
+      "sub_tag": "中空静音",
+      "system_spec": "45 系统",
+      "highlight": "2.2mm 加厚 · 中空同色方形打孔拉手",
+      "cover_image": "./assets/covers/system-4520-hollow-sliding.webp",
+      "detail_images": [
+        "./assets/products/system-4520-hollow-sliding.webp"
+      ],
+      "related_sku": "HM-SW-4020",
+      "retail_price": null,
+      "dealer_price": null,
+      "price_unit": "㎡",
+      "status": "active",
+      "sort_order": 90
+    },
+    {
+      "record_id": "reczz28fooUMOKvv",
+      "sku_code": "HM-SL-53JG",
+      "name": "53 极光完美系统推拉",
+      "category": "sliding",
+      "sub_tag": "中空静音",
+      "system_spec": "40 系统",
+      "highlight": "2.2mm 加厚 · 同色自粘一字拉手 · 7色",
+      "cover_image": "./assets/covers/aurora-53-sliding.webp",
+      "detail_images": [
+        "./assets/products/aurora-53-sliding.webp"
+      ],
+      "related_sku": "HM-SW-53JG",
+      "retail_price": null,
+      "dealer_price": null,
+      "price_unit": "㎡",
+      "status": "active",
+      "sort_order": 100
+    },
+    {
+      "record_id": "reczz28fooUMOKzo",
+      "sku_code": "HM-SL-4020A",
+      "name": "完美系统雅木 4020A 中空",
+      "category": "sliding",
+      "sub_tag": "木纹/多腔体",
+      "system_spec": "40 系统",
+      "highlight": "2.2mm 加厚 · 6款雅致木纹质感",
+      "cover_image": "./assets/covers/yamu-4020a-hollow-sliding.webp",
+      "detail_images": [
+        "./assets/products/yamu-4020a-hollow-sliding.webp"
+      ],
+      "related_sku": "HM-SW-4020A",
+      "retail_price": null,
+      "dealer_price": null,
+      "price_unit": "㎡",
+      "status": "active",
+      "sort_order": 110
+    },
+    {
+      "record_id": "reczz28fooUMOL4e",
+      "sku_code": "HM-SL-4015E",
+      "name": "4015E 多腔体",
+      "category": "sliding",
+      "sub_tag": "木纹/多腔体",
+      "system_spec": "40 系统",
+      "highlight": "3.0mm 多腔体加厚 · 稳固抗变形",
+      "cover_image": "./assets/covers/system-4015e-sliding.webp",
+      "detail_images": [
+        "./assets/products/system-4015e-sliding.webp"
+      ],
+      "related_sku": "HM-SW-4015E",
+      "retail_price": null,
+      "dealer_price": null,
+      "price_unit": "㎡",
+      "status": "active",
+      "sort_order": 120
+    },
+    {
+      "record_id": "reczz28fooUMOL91",
+      "sku_code": "HM-SL-KTZ",
+      "name": "完美系统开拓者",
+      "category": "sliding",
+      "sub_tag": "转角联动",
+      "system_spec": "40 系统",
+      "highlight": "2.2mm 加厚 · 90°无立柱转角推拉",
+      "cover_image": "./assets/covers/pioneer-40-corner-sliding.webp",
+      "detail_images": [
+        "./assets/products/pioneer-40-corner-sliding.webp"
+      ],
+      "related_sku": null,
+      "retail_price": null,
+      "dealer_price": null,
+      "price_unit": "㎡",
+      "status": "active",
+      "sort_order": 130
+    },
+    {
+      "record_id": "reczz28fooUMOLCt",
+      "sku_code": "HM-SW-5013",
+      "name": "萨禾 5013 实心平开",
+      "category": "swing",
+      "sub_tag": "实心极窄",
+      "system_spec": "50 系统",
+      "highlight": "4.0mm 实心 · 米思磁吸锁 · 重型合页",
+      "cover_image": "./assets/covers/sahe-5013-swing.webp",
+      "detail_images": [
+        "./assets/products/sahe-5013-swing.webp"
+      ],
+      "related_sku": "HM-SL-5013",
+      "retail_price": null,
+      "dealer_price": null,
+      "price_unit": "套",
+      "status": "active",
+      "sort_order": 210,
+      "swatches": [
+        {
+          "id": "black",
+          "name": "瓷泳黑",
+          "en": "PORCELAIN BLACK",
+          "styleClass": "matte-black",
+          "hex": "#1A1A1D",
+          "craft": "电泳哑光涂层 · 耐刮抗指纹",
+          "style": "现代极简 / 工业暗调空间"
+        },
+        {
+          "id": "grey",
+          "name": "深空灰丝",
+          "en": "SPACE GREY BRUSHED",
+          "styleClass": "brushed",
+          "hex": "#4F5256",
+          "craft": "金属拉丝肌理 · 细腻冷感光泽",
+          "style": "意式轻奢 / 灰调混凝土空间"
+        },
+        {
+          "id": "champagne",
+          "name": "纳米香槟金",
+          "en": "NANO CHAMPAGNE",
+          "styleClass": "champagne",
+          "hex": "#CFC9BA",
+          "craft": "纳米缎面镀层 · 温润柔和反光",
+          "style": "奶油极简 / 法式轻奢空间"
+        },
+        {
+          "id": "latte",
+          "name": "拿铁咖",
+          "en": "LATTE BRONZE",
+          "styleClass": "latte",
+          "hex": "#4D3D33",
+          "craft": "低饱和暖棕氟碳 · 柔和高定质感",
+          "style": "侘寂 / 暖意原木住宅"
+        },
+        {
+          "id": "walnut",
+          "name": "宋式胡桃",
+          "en": "SONG WALNUT",
+          "styleClass": "woodgrain",
+          "hex": "#6E4828",
+          "craft": "立体热转印木纹 · 保留铝材稳定",
+          "style": "宋式美学 / 中古自然风"
+        }
+      ]
+    },
+    {
+      "record_id": "reczz28fooUMOLH6",
+      "sku_code": "HM-SW-WB25",
+      "name": "微边系列 - 外平内开高定款",
+      "category": "swing",
+      "sub_tag": "复古/高定",
+      "system_spec": "2.5mm 微边",
+      "highlight": "外平内开极简齐平 · 米思磁吸锁",
+      "cover_image": "./assets/covers/weibian-25-swing.webp",
+      "detail_images": [
+        "./assets/products/weibian-25-swing.webp"
+      ],
+      "related_sku": null,
+      "retail_price": null,
+      "dealer_price": null,
+      "price_unit": "套",
+      "status": "active",
+      "sort_order": 220
+    },
+    {
+      "record_id": "reczz28fooUMOLLI",
+      "sku_code": "HM-SW-40S12",
+      "name": "慕尚 40S12-PRO 平开门",
+      "category": "swing",
+      "sub_tag": "实心极窄",
+      "system_spec": "40 系统",
+      "highlight": "实芯加厚 · 米思磁吸锁 · 7色可选",
+      "cover_image": "./assets/covers/mushang-40s12-pro-swing.webp",
+      "detail_images": [
+        "./assets/products/mushang-40s12-pro-swing.webp"
+      ],
+      "related_sku": "HM-SL-40S12",
+      "retail_price": null,
+      "dealer_price": null,
+      "price_unit": "套",
+      "status": "active",
+      "sort_order": 230,
+      "swatches": [
+        {
+          "id": "black",
+          "name": "瓷泳黑",
+          "en": "PORCELAIN BLACK",
+          "styleClass": "matte-black",
+          "hex": "#1A1A1D",
+          "craft": "电泳哑光涂层 · 耐刮抗指纹",
+          "style": "现代极简 / 工业暗调空间"
+        },
+        {
+          "id": "grey",
+          "name": "深空灰丝",
+          "en": "SPACE GREY BRUSHED",
+          "styleClass": "brushed",
+          "hex": "#4F5256",
+          "craft": "金属拉丝肌理 · 细腻冷感光泽",
+          "style": "意式轻奢 / 灰调混凝土空间"
+        },
+        {
+          "id": "champagne",
+          "name": "纳米香槟金",
+          "en": "NANO CHAMPAGNE",
+          "styleClass": "champagne",
+          "hex": "#CFC9BA",
+          "craft": "纳米缎面镀层 · 温润柔和反光",
+          "style": "奶油极简 / 法式轻奢空间"
+        },
+        {
+          "id": "latte",
+          "name": "拿铁咖",
+          "en": "LATTE BRONZE",
+          "styleClass": "latte",
+          "hex": "#4D3D33",
+          "craft": "低饱和暖棕氟碳 · 柔和高定质感",
+          "style": "侘寂 / 暖意原木住宅"
+        },
+        {
+          "id": "walnut",
+          "name": "宋式胡桃",
+          "en": "SONG WALNUT",
+          "styleClass": "woodgrain",
+          "hex": "#6E4828",
+          "craft": "立体热转印木纹 · 保留铝材稳定",
+          "style": "宋式美学 / 中古自然风"
+        }
+      ]
+    },
+    {
+      "record_id": "reczz28fooUMOLPf",
+      "sku_code": "HM-SW-5014",
+      "name": "5014 实心平开",
+      "category": "swing",
+      "sub_tag": "实心极窄",
+      "system_spec": "50 系统",
+      "highlight": "2.2mm 加厚 · 磁吸静音锁 · 重型二维合页",
+      "cover_image": "./assets/covers/system-5014-solid-swing.webp",
+      "detail_images": [
+        "./assets/products/system-5014-solid-swing.webp"
+      ],
+      "related_sku": "HM-SL-4514",
+      "retail_price": null,
+      "dealer_price": null,
+      "price_unit": "套",
+      "status": "active",
+      "sort_order": 240
+    },
+    {
+      "record_id": "reczz28fooUMOLUL",
+      "sku_code": "HM-SW-4012",
+      "name": "4012 单玻实心平开",
+      "category": "swing",
+      "sub_tag": "实心极窄",
+      "system_spec": "40 系统",
+      "highlight": "实芯加厚 · 天地铰链 · 适配卫浴/干湿区",
+      "cover_image": "./assets/covers/system-4012-single-swing.webp",
+      "detail_images": [
+        "./assets/products/system-4012-single-swing.webp"
+      ],
+      "related_sku": null,
+      "retail_price": null,
+      "dealer_price": null,
+      "price_unit": "套",
+      "status": "active",
+      "sort_order": 250
+    },
+    {
+      "record_id": "reczz28fooUMOLYs",
+      "sku_code": "HM-SW-4013",
+      "name": "4013 莫兰迪系列",
+      "category": "swing",
+      "sub_tag": "复古/高定",
+      "system_spec": "40 系统",
+      "highlight": "2.0mm 加厚 · 12色莫兰迪高定美学",
+      "cover_image": "./assets/covers/morandi-4013-swing.webp",
+      "detail_images": [
+        "./assets/products/morandi-4013-swing.webp"
+      ],
+      "related_sku": "HM-SW-4013R",
+      "retail_price": null,
+      "dealer_price": null,
+      "price_unit": "套",
+      "status": "active",
+      "sort_order": 260
+    },
+    {
+      "record_id": "reczz28fooUMOLca",
+      "sku_code": "HM-SW-4013R",
+      "name": "4013 莫兰迪系列 - 复古",
+      "category": "swing",
+      "sub_tag": "复古/高定",
+      "system_spec": "40 系统",
+      "highlight": "法式拱形格栅 · 南瓜锁/分体锁定制",
+      "cover_image": "./assets/covers/morandi-4013-retro-swing.webp",
+      "detail_images": [
+        "./assets/products/morandi-4013-retro-swing.webp"
+      ],
+      "related_sku": "HM-SW-4013",
+      "retail_price": null,
+      "dealer_price": null,
+      "price_unit": "套",
+      "status": "active",
+      "sort_order": 270
+    },
+    {
+      "record_id": "reczz28fooUMOLgx",
+      "sku_code": "HM-SW-QZH",
+      "name": "驱逐号平开",
+      "category": "swing",
+      "sub_tag": "实心极窄",
+      "system_spec": "40 系统",
+      "highlight": "2.0mm 加厚型材 · 米思磁吸锁 · 4色",
+      "cover_image": "./assets/covers/quzhuhao-40-swing.webp",
+      "detail_images": [
+        "./assets/products/quzhuhao-40-swing.webp"
+      ],
+      "related_sku": null,
+      "retail_price": null,
+      "dealer_price": null,
+      "price_unit": "套",
+      "status": "active",
+      "sort_order": 280
+    },
+    {
+      "record_id": "reczz28fooUMOLlT",
+      "sku_code": "HM-SW-50FS",
+      "name": "50 中空全屏平开",
+      "category": "swing",
+      "sub_tag": "中空静音",
+      "system_spec": "50 系统",
+      "highlight": "2.2mm 加厚 · 中空全屏通透静音",
+      "cover_image": "./assets/covers/system-50-hollow-fullscreen-swing.webp",
+      "detail_images": [
+        "./assets/products/system-50-hollow-fullscreen-swing.webp"
+      ],
+      "related_sku": "HM-SL-45FS",
+      "retail_price": null,
+      "dealer_price": null,
+      "price_unit": "套",
+      "status": "active",
+      "sort_order": 290
+    },
+    {
+      "record_id": "reczz28fooUMOLq0",
+      "sku_code": "HM-SW-4020",
+      "name": "4020 中空平开",
+      "category": "swing",
+      "sub_tag": "中空静音",
+      "system_spec": "40 系统",
+      "highlight": "2.2mm 加厚 · 中空隔音 · 磁吸锁",
+      "cover_image": "./assets/covers/system-4020-hollow-swing.webp",
+      "detail_images": [
+        "./assets/products/system-4020-hollow-swing.webp"
+      ],
+      "related_sku": "HM-SL-4520",
+      "retail_price": null,
+      "dealer_price": null,
+      "price_unit": "套",
+      "status": "active",
+      "sort_order": 300
+    },
+    {
+      "record_id": "reczz28fooUMOLuM",
+      "sku_code": "HM-SW-4020A",
+      "name": "雅木 4020A 中空平开",
+      "category": "swing",
+      "sub_tag": "中空静音",
+      "system_spec": "40 系统",
+      "highlight": "2.2mm 加厚 · 6款雅木肌理 · 静音锁",
+      "cover_image": "./assets/covers/yamu-4020a-hollow-swing.webp",
+      "detail_images": [
+        "./assets/products/yamu-4020a-hollow-swing.webp"
+      ],
+      "related_sku": "HM-SL-4020A",
+      "retail_price": null,
+      "dealer_price": null,
+      "price_unit": "套",
+      "status": "active",
+      "sort_order": 310
+    },
+    {
+      "record_id": "reczz28fooUMOLyZ",
+      "sku_code": "HM-SW-4015E",
+      "name": "4015E 多腔体平开门",
+      "category": "swing",
+      "sub_tag": "中空静音",
+      "system_spec": "40 系统",
+      "highlight": "2.2mm 多腔体 · 米思磁吸锁 · 二维合页",
+      "cover_image": "./assets/covers/system-4015e-swing.webp",
+      "detail_images": [
+        "./assets/products/system-4015e-swing.webp"
+      ],
+      "related_sku": "HM-SL-4015E",
+      "retail_price": null,
+      "dealer_price": null,
+      "price_unit": "套",
+      "status": "active",
+      "sort_order": 320
+    },
+    {
+      "record_id": "reczz28fooUMOM4D",
+      "sku_code": "HM-SW-53JG",
+      "name": "53 极光平开",
+      "category": "swing",
+      "sub_tag": "中空静音",
+      "system_spec": "40 系统",
+      "highlight": "2.2mm 加厚 · 7色可选 · 极光静音系统",
+      "cover_image": "./assets/covers/aurora-53-swing.webp",
+      "detail_images": [
+        "./assets/products/aurora-53-swing.webp"
+      ],
+      "related_sku": "HM-SL-53JG",
+      "retail_price": null,
+      "dealer_price": null,
+      "price_unit": "套",
+      "status": "active",
+      "sort_order": 330
+    },
+    {
+      "record_id": "reczz28fooUMOM7c",
+      "sku_code": "HM-LF-130",
+      "name": "130 重型提升门",
+      "category": "lift",
+      "sub_tag": "阳台重型",
+      "system_spec": "50 系统",
+      "highlight": "3.0mm 重型型材 · 宝高银色一字锁 · 大视野",
+      "cover_image": "./assets/covers/lift-130-heavy-sliding.webp",
+      "detail_images": [
+        "./assets/products/lift-130-heavy-sliding.webp"
+      ],
+      "related_sku": null,
+      "retail_price": null,
+      "dealer_price": null,
+      "price_unit": "㎡",
+      "status": "active",
+      "sort_order": 410,
+      "swatches": [
+        {
+          "id": "black",
+          "name": "瓷泳黑",
+          "en": "PORCELAIN BLACK",
+          "styleClass": "matte-black",
+          "hex": "#1A1A1D",
+          "craft": "电泳哑光涂层 · 耐刮抗指纹",
+          "style": "现代极简 / 工业暗调空间"
+        },
+        {
+          "id": "grey",
+          "name": "深空灰丝",
+          "en": "SPACE GREY BRUSHED",
+          "styleClass": "brushed",
+          "hex": "#4F5256",
+          "craft": "金属拉丝肌理 · 细腻冷感光泽",
+          "style": "意式轻奢 / 灰调混凝土空间"
+        },
+        {
+          "id": "champagne",
+          "name": "纳米香槟金",
+          "en": "NANO CHAMPAGNE",
+          "styleClass": "champagne",
+          "hex": "#CFC9BA",
+          "craft": "纳米缎面镀层 · 温润柔和反光",
+          "style": "奶油极简 / 法式轻奢空间"
+        },
+        {
+          "id": "latte",
+          "name": "拿铁咖",
+          "en": "LATTE BRONZE",
+          "styleClass": "latte",
+          "hex": "#4D3D33",
+          "craft": "低饱和暖棕氟碳 · 柔和高定质感",
+          "style": "侘寂 / 暖意原木住宅"
+        },
+        {
+          "id": "walnut",
+          "name": "宋式胡桃",
+          "en": "SONG WALNUT",
+          "styleClass": "woodgrain",
+          "hex": "#6E4828",
+          "craft": "立体热转印木纹 · 保留铝材稳定",
+          "style": "宋式美学 / 中古自然风"
+        }
+      ]
+    },
+    {
+      "record_id": "reczz28fooUMOMAq",
+      "sku_code": "HM-WD-80",
+      "name": "双内开窗（80 系列）",
+      "category": "window",
+      "sub_tag": "双内开",
+      "system_spec": "80 系列",
+      "highlight": "PA66GF25 隔热条 · 三道密封 · 全系注胶",
+      "cover_image": "./assets/covers/window-80-inward.webp",
+      "detail_images": [
+        "./assets/products/window-80-inward.webp",
+        "./assets/products/craft-system-window.webp"
+      ],
+      "related_sku": null,
+      "retail_price": null,
+      "dealer_price": null,
+      "price_unit": "㎡",
+      "status": "active",
+      "sort_order": 510
+    },
+    {
+      "record_id": "reczz28fooUMOMFD",
+      "sku_code": "HM-WD-90",
+      "name": "双内开窗（90 系列）",
+      "category": "window",
+      "sub_tag": "双内开",
+      "system_spec": "90 系列",
+      "highlight": "壁厚 2.0mm · 6063-T5 型材 · 金晶原片充氩",
+      "cover_image": "./assets/covers/window-90-inward.webp",
+      "detail_images": [
+        "./assets/products/window-90-inward.webp",
+        "./assets/products/craft-system-window.webp"
+      ],
+      "related_sku": "HM-WD-90P",
+      "retail_price": null,
+      "dealer_price": null,
+      "price_unit": "㎡",
+      "status": "active",
+      "sort_order": 520
+    },
+    {
+      "record_id": "reczz28fooUMOMIl",
+      "sku_code": "HM-WD-90P",
+      "name": "双内开窗（90 系列特价款）",
+      "category": "window",
+      "sub_tag": "双内开",
+      "system_spec": "90 系列特价",
+      "highlight": "壁厚 1.4mm · 6063-T5 · 高性价比断桥",
+      "cover_image": "./assets/covers/window-90-inward-promo.webp",
+      "detail_images": [
+        "./assets/products/window-90-inward-promo.webp",
+        "./assets/products/craft-system-window.webp"
+      ],
+      "related_sku": "HM-WD-90",
+      "retail_price": null,
+      "dealer_price": null,
+      "price_unit": "㎡",
+      "status": "active",
+      "sort_order": 530
+    },
+    {
+      "record_id": "reczz28fooUMOMLz",
+      "sku_code": "HM-WD-100",
+      "name": "双内开窗（100 系列）",
+      "category": "window",
+      "sub_tag": "双内开",
+      "system_spec": "100 系列",
+      "highlight": "壁厚 2.0mm · 旗舰大腔体隔热静音",
+      "cover_image": "./assets/covers/window-100-inward.webp",
+      "detail_images": [
+        "./assets/products/window-100-inward.webp",
+        "./assets/products/craft-system-window.webp"
+      ],
+      "related_sku": null,
+      "retail_price": null,
+      "dealer_price": null,
+      "price_unit": "㎡",
+      "status": "active",
+      "sort_order": 540,
+      "swatches": [
+        {
+          "id": "black",
+          "name": "瓷泳黑",
+          "en": "PORCELAIN BLACK",
+          "styleClass": "matte-black",
+          "hex": "#1A1A1D",
+          "craft": "电泳哑光涂层 · 耐刮抗指纹",
+          "style": "现代极简 / 工业暗调空间"
+        },
+        {
+          "id": "grey",
+          "name": "深空灰丝",
+          "en": "SPACE GREY BRUSHED",
+          "styleClass": "brushed",
+          "hex": "#4F5256",
+          "craft": "金属拉丝肌理 · 细腻冷感光泽",
+          "style": "意式轻奢 / 灰调混凝土空间"
+        },
+        {
+          "id": "champagne",
+          "name": "纳米香槟金",
+          "en": "NANO CHAMPAGNE",
+          "styleClass": "champagne",
+          "hex": "#CFC9BA",
+          "craft": "纳米缎面镀层 · 温润柔和反光",
+          "style": "奶油极简 / 法式轻奢空间"
+        },
+        {
+          "id": "latte",
+          "name": "拿铁咖",
+          "en": "LATTE BRONZE",
+          "styleClass": "latte",
+          "hex": "#4D3D33",
+          "craft": "低饱和暖棕氟碳 · 柔和高定质感",
+          "style": "侘寂 / 暖意原木住宅"
+        },
+        {
+          "id": "walnut",
+          "name": "宋式胡桃",
+          "en": "SONG WALNUT",
+          "styleClass": "woodgrain",
+          "hex": "#6E4828",
+          "craft": "立体热转印木纹 · 保留铝材稳定",
+          "style": "宋式美学 / 中古自然风"
+        }
+      ]
+    },
+    {
+      "record_id": "reczz28fooUMOMPE",
+      "sku_code": "HM-WD-110",
+      "name": "外开系统窗（110 系列）",
+      "category": "window",
+      "sub_tag": "外开",
+      "system_spec": "110 系列",
+      "highlight": "断桥外开系统 · 内外双色可选 · 304 金刚网",
+      "cover_image": "./assets/covers/window-110-outward.webp",
+      "detail_images": [
+        "./assets/products/window-110-outward.webp",
+        "./assets/products/craft-system-window.webp"
+      ],
+      "related_sku": null,
+      "retail_price": null,
+      "dealer_price": null,
+      "price_unit": "㎡",
+      "status": "active",
+      "sort_order": 550
+    }
+  ]
+}

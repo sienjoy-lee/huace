@@ -2,6 +2,7 @@
   "brandName": "禾玛门窗",
   "brandEn": "HEMA",
   "logoImage": "./assets/logo.webp",
+  "logoWhiteImage": "./assets/logo-white.webp",
   "slogan": "全屋门窗 · 选一家就够了",
   "sloganEn": "ONE-STOP SOLUTION FOR ALL HOUSE WINDOWS AND DOORS.",
   "subSlogan": "轻奢铝门窗定制家",
@@ -14,25 +15,31 @@
   },
   "heroSlides": [
     {
-      "id": "hero-1",
-      "image": "./assets/hero/slide-1.webp",
+      "id": "hero-v1",
+      "image": "./assets/hero/slide-v1.webp",
       "eyebrow": "01 · ARCHITECTURAL INTERFACE",
-      "title": "极简建筑视野",
-      "caption": "克制线条，让门窗自然融于建筑尺度"
+      "title": "全屋门窗 · 选一家就够了",
+      "titleLines": ["全屋门窗", "选一家就够了"],
+      "caption": "ONE-STOP SOLUTION FOR ALL HOUSE WINDOWS AND DOORS.",
+      "subtitleLines": ["ONE-STOP SOLUTION FOR", "ALL HOUSE WINDOWS AND DOORS."]
     },
     {
-      "id": "hero-2",
-      "image": "./assets/hero/slide-2.webp",
+      "id": "hero-v2",
+      "image": "./assets/hero/slide-v2.webp",
       "eyebrow": "02 · LIVING SCENARIO",
       "title": "让空间成为品牌最真实的语言",
-      "caption": "从产品展示到生活场景，从体验路径到品牌感知"
+      "titleLines": ["让空间成为品牌", "最真实的语言"],
+      "caption": "从产品展示到生活场景 · 极窄视野 · 实心静音 · 多轨联动",
+      "subtitleLines": ["从产品展示到生活场景", "极窄视野 · 实心静音 · 多轨联动"]
     },
     {
-      "id": "hero-3",
-      "image": "./assets/hero/slide-3.webp",
+      "id": "hero-v3",
+      "image": "./assets/hero/slide-v3.webp",
       "eyebrow": "03 · MODERN MANUFACTURING",
-      "title": "全屋一体化工艺体系",
-      "caption": "同一生产链路 · 同一品控标准 · 同一服务体系"
+      "title": "全屋一体化精工系统",
+      "titleLines": ["全屋一体化", "精工系统"],
+      "caption": "同一表面色卡 · 同一生产链路 · 同一品控标准 · 同一服务体系",
+      "subtitleLines": ["同一表面色卡 · 同一生产链路", "同一品控标准 · 同一服务体系"]
     }
   ],
   "homeEditorialImages": [
@@ -80,7 +87,7 @@
   "share": {
     "title": "HEMA 禾玛门窗 · 全屋门窗系统",
     "description": "全屋门窗 · 选一家就够了 — 推拉门 · 平开门 · 重型提升门 · 系统窗高定电子画册",
-    "image": "./assets/hero/slide-1.webp"
+    "image": "./assets/hero/slide-v1.webp"
   },
   "contact": {
     "enabled": false,

@@ -1,6 +1,6 @@
 {
-  "schema_version": "1.0.0",
-  "source": "feishu-bitable-ready",
+  "schema_version": "2.0.0",
+  "source": "modular-catalog-v2",
   "feishu_field_mapping": {
     "record_id": "记录ID",
     "sku_code": "产品编码",
@@ -36,7 +36,7 @@
         {
           "tag": "实心极窄",
           "name": "实心极窄系列",
-          "desc": "6.0mm 实心加厚 · 萨禾 5013 / 尊界 / 慕尚"
+          "desc": "6.0mm 实心加厚 · 萨禾 5013 / 尊界 / 慕尚 / 护卫号"
         },
         {
           "tag": "中空静音",
@@ -46,12 +46,12 @@
         {
           "tag": "木纹/多腔体",
           "name": "木纹 · 多腔体系列",
-          "desc": "立体热转印木纹与多腔体结构 · 雅木 / 4015E"
+          "desc": "立体木纹与多腔体结构 · 雅木 4020A / 4015E"
         },
         {
           "tag": "转角联动",
           "name": "转角 · 联动系列",
-          "desc": "90° 无立柱全景转角与三联动 · 开拓者 / 护卫号"
+          "desc": "90° 无立柱全景转角系统 · 开拓者"
         }
       ]
     },
@@ -70,18 +70,42 @@
       "children": [
         {
           "tag": "实心极窄",
-          "name": "极窄实心 · 微边系列",
-          "desc": "25 微边 / 5013 / 5014 磁吸静音平开"
+          "name": "极窄实心平开系列",
+          "desc": "5013 / 40S12 / 5014 / 4012 / 驱逐号磁吸静音平开"
         },
         {
           "tag": "中空静音",
           "name": "中空隔音系列",
-          "desc": "50 / 4020 / 4015E 卫浴卧房静音平开"
+          "desc": "50 / 4020 / 4015E / 53 极光卫浴卧房静音平开"
         },
         {
           "tag": "复古/高定",
-          "name": "莫兰迪 · 复古高定",
-          "desc": "4013 莫兰迪线型与驱逐号个性外框"
+          "name": "微边 · 莫兰迪高定",
+          "desc": "2.5mm 微边 / 4506 法式格 / 4013 莫兰迪复古"
+        }
+      ]
+    },
+    {
+      "id": "eco",
+      "name": "生态铝木门",
+      "enName": "ECO AL-WOOD DOOR",
+      "tagline": "60 外平内开隐框 · 9mm 生态铝木一体化",
+      "coverImage": "./assets/covers/eco-60-out-flat-in-open.webp",
+      "subTags": [
+        "全部",
+        "外平内开",
+        "生态扣板"
+      ],
+      "children": [
+        {
+          "tag": "外平内开",
+          "name": "60 系统外平内开 · 隐形门",
+          "desc": "外平内开 / 抹灰无框 / 平框与墙体齐平一体"
+        },
+        {
+          "tag": "生态扣板",
+          "name": "50 生态门（9mm）",
+          "desc": "9mm 铝蜂窝一体扣板 · 防潮静音卧房次卫门"
         }
       ]
     },
@@ -112,7 +136,7 @@
         {
           "tag": "双内开",
           "name": "断桥双内开系列",
-          "desc": "80 / 90 / 100 玻扇齐平 · 销钉注胶防水"
+          "desc": "80 / 90 / 90 特价 / 100 全系注胶防水"
         },
         {
           "tag": "外开",
@@ -124,20 +148,75 @@
   ],
   "items": [
     {
-      "record_id": "reczz28fooUMOKAk",
+      "record_id": "rec_hm_01",
       "sku_code": "HM-SL-5013",
       "name": "完美系统萨禾 5013 实心门扇厚",
       "category": "sliding",
       "sub_tag": "实心极窄",
       "system_spec": "50 系统",
-      "highlight": "6.0mm 实心加厚 · 矮轨多轨可选",
+      "highlight": "6.0mm 实心加厚 · 明装/预埋/批灰矮轨全兼容",
       "cover_image": "./assets/covers/sahe-5013-sliding.webp",
       "detail_images": [
-        "./assets/products/sahe-5013-sliding.webp"
+        "./assets/heroes/sahe-5013-sliding.webp"
       ],
+      "detail_modules": {
+        "heroImage": "./assets/heroes/sahe-5013-sliding.webp",
+        "tagline": "6.0mm 实心加厚 · 明装/预埋/批灰矮轨全兼容",
+        "metrics": [
+          {
+            "label": "型材壁厚",
+            "value": "6.0mm 实心"
+          },
+          {
+            "label": "系统系列",
+            "value": "50 系统"
+          },
+          {
+            "label": "轨道可选",
+            "value": "1–6 轨"
+          }
+        ],
+        "hardwareCols": 2,
+        "hardwareTitle": "型材与五金配置",
+        "hardwareSub": "精选系统五金配件",
+        "hardware": [
+          {
+            "img": "./assets/parts/part-profile-6mm-01.webp",
+            "title": "6.0mm 加厚型材",
+            "desc": "稳固抗变形",
+            "bg": "#FFFFFF"
+          },
+          {
+            "img": "./assets/parts/part-handle-self-01.webp",
+            "title": "同色自粘拉手",
+            "desc": "静音 · 简约",
+            "bg": "#F4F4F4"
+          }
+        ],
+        "trackTabs": [
+          {
+            "key": "surface",
+            "label": "明装矮轨",
+            "img": "./assets/cads/cad-5013-surface.webp",
+            "note": "矮轨高度 36.6mm · 1–6 轨总宽 54.8–323.8mm"
+          },
+          {
+            "key": "embedded",
+            "label": "预埋矮轨",
+            "img": "./assets/cads/cad-5013-embedded.webp",
+            "note": "预埋总高 35.1mm · 1–6 轨总宽 64.6–333.6mm"
+          },
+          {
+            "key": "plaster",
+            "label": "批灰矮轨",
+            "img": "./assets/cads/cad-5013-plaster.webp",
+            "note": "批灰槽深 39.8mm · 1–6 轨总宽 48.3–317.3mm"
+          }
+        ]
+      },
       "related_sku": "HM-SW-5013",
-      "retail_price": 1380,
-      "dealer_price": 880,
+      "retail_price": null,
+      "dealer_price": null,
       "price_unit": "㎡",
       "status": "active",
       "sort_order": 10,
@@ -148,6 +227,7 @@
           "en": "PORCELAIN BLACK",
           "styleClass": "matte-black",
           "hex": "#1A1A1D",
+          "image": "./assets/swatches/swatch-black.webp",
           "craft": "电泳哑光涂层 · 耐刮抗指纹",
           "style": "现代极简 / 工业暗调空间"
         },
@@ -157,6 +237,7 @@
           "en": "SPACE GREY BRUSHED",
           "styleClass": "brushed",
           "hex": "#4F5256",
+          "image": "./assets/swatches/swatch-grey.webp",
           "craft": "金属拉丝肌理 · 细腻冷感光泽",
           "style": "意式轻奢 / 灰调混凝土空间"
         },
@@ -166,17 +247,19 @@
           "en": "NANO CHAMPAGNE",
           "styleClass": "champagne",
           "hex": "#CFC9BA",
+          "image": "./assets/swatches/swatch-champagne.webp",
           "craft": "纳米缎面镀层 · 温润柔和反光",
           "style": "奶油极简 / 法式轻奢空间"
         },
         {
           "id": "latte",
           "name": "拿铁咖",
-          "en": "LATTE BRONZE",
+          "en": "LATTE COFFEE",
           "styleClass": "latte",
-          "hex": "#4D3D33",
-          "craft": "低饱和暖棕氟碳 · 柔和高定质感",
-          "style": "侘寂 / 暖意原木住宅"
+          "hex": "#4A3B31",
+          "image": "./assets/swatches/swatch-latte.webp",
+          "craft": "质感氟碳烤漆 · 沉稳暖调",
+          "style": "中古侘寂 / 温润木色家具"
         },
         {
           "id": "walnut",
@@ -184,13 +267,14 @@
           "en": "SONG WALNUT",
           "styleClass": "woodgrain",
           "hex": "#6E4828",
-          "craft": "立体热转印木纹 · 保留铝材稳定",
-          "style": "宋式美学 / 中古自然风"
+          "image": "./assets/swatches/swatch-walnut.webp",
+          "craft": "立体热转印木纹 · 原木触感",
+          "style": "新中式 / 宋式美学全屋体系"
         }
       ]
     },
     {
-      "record_id": "reczz28fooUMOKMD",
+      "record_id": "rec_hm_04",
       "sku_code": "HM-SL-40S15",
       "name": "完美系统尊界 40S15-PRO",
       "category": "sliding",
@@ -199,8 +283,63 @@
       "highlight": "6.0mm 实心加厚 · 6色可选 · 明装/预埋",
       "cover_image": "./assets/covers/zunjie-40s15-pro.webp",
       "detail_images": [
-        "./assets/products/zunjie-40s15-pro.webp"
+        "./assets/heroes/zunjie-40s15-pro.webp"
       ],
+      "detail_modules": {
+        "heroImage": "./assets/heroes/zunjie-40s15-pro.webp",
+        "tagline": "6.0mm 实心加厚 · 6色可选 · 明装/预埋",
+        "metrics": [
+          {
+            "label": "型材壁厚",
+            "value": "6.0mm 实心"
+          },
+          {
+            "label": "系统系列",
+            "value": "40 系统"
+          },
+          {
+            "label": "可选颜色",
+            "value": "6 种表面工艺"
+          }
+        ],
+        "hardwareCols": 2,
+        "hardwareTitle": "型材与五金配置",
+        "hardwareSub": "精选系统五金配件",
+        "hardware": [
+          {
+            "img": "./assets/parts/part-profile-6mm-04.webp",
+            "title": "6.0mm 加厚型材",
+            "desc": "稳固抗变形",
+            "bg": "#FFFFFF"
+          },
+          {
+            "img": "./assets/parts/part-handle-40s15.webp",
+            "title": "同色自粘拉手",
+            "desc": "一体静音拉手",
+            "bg": "#F4F4F4"
+          }
+        ],
+        "trackTabs": [
+          {
+            "key": "section",
+            "label": "结构断面图",
+            "img": "./assets/cads/cad-40-section-04.webp",
+            "note": "三联动 / 吊趟与地轨标准断面标注"
+          },
+          {
+            "key": "surface",
+            "label": "明装轨道",
+            "img": "./assets/cads/cad-40-surface-tall.webp",
+            "note": "轨道高 44.6mm · 单轨至六轨 46–276mm"
+          },
+          {
+            "key": "embedded",
+            "label": "预埋轨道",
+            "img": "./assets/cads/cad-40-embedded-tall.webp",
+            "note": "预埋槽高 43.1mm · 单轨至六轨 64.6–294.6mm"
+          }
+        ]
+      },
       "related_sku": null,
       "retail_price": null,
       "dealer_price": null,
@@ -214,17 +353,9 @@
           "en": "PORCELAIN BLACK",
           "styleClass": "matte-black",
           "hex": "#1A1A1D",
+          "image": "./assets/swatches/swatch-black.webp",
           "craft": "电泳哑光涂层 · 耐刮抗指纹",
           "style": "现代极简 / 工业暗调空间"
-        },
-        {
-          "id": "grey",
-          "name": "深空灰丝",
-          "en": "SPACE GREY BRUSHED",
-          "styleClass": "brushed",
-          "hex": "#4F5256",
-          "craft": "金属拉丝肌理 · 细腻冷感光泽",
-          "style": "意式轻奢 / 灰调混凝土空间"
         },
         {
           "id": "champagne",
@@ -232,17 +363,29 @@
           "en": "NANO CHAMPAGNE",
           "styleClass": "champagne",
           "hex": "#CFC9BA",
+          "image": "./assets/swatches/swatch-champagne.webp",
           "craft": "纳米缎面镀层 · 温润柔和反光",
           "style": "奶油极简 / 法式轻奢空间"
         },
         {
           "id": "latte",
           "name": "拿铁咖",
-          "en": "LATTE BRONZE",
+          "en": "LATTE COFFEE",
           "styleClass": "latte",
-          "hex": "#4D3D33",
-          "craft": "低饱和暖棕氟碳 · 柔和高定质感",
-          "style": "侘寂 / 暖意原木住宅"
+          "hex": "#4A3B31",
+          "image": "./assets/swatches/swatch-latte.webp",
+          "craft": "质感氟碳烤漆 · 沉稳暖调",
+          "style": "中古侘寂 / 温润木色家具"
+        },
+        {
+          "id": "deep-grey-brushed",
+          "name": "深空灰拉丝",
+          "en": "SPACE GREY BRUSHED",
+          "styleClass": "brushed",
+          "hex": "#4F5256",
+          "image": "./assets/swatches/swatch-grey.webp",
+          "craft": "金属拉丝肌理 · 细腻冷感光泽",
+          "style": "意式轻奢 / 灰调混凝土空间"
         },
         {
           "id": "walnut",
@@ -250,13 +393,24 @@
           "en": "SONG WALNUT",
           "styleClass": "woodgrain",
           "hex": "#6E4828",
-          "craft": "立体热转印木纹 · 保留铝材稳定",
-          "style": "宋式美学 / 中古自然风"
+          "image": "./assets/swatches/swatch-walnut.webp",
+          "craft": "立体热转印木纹 · 原木触感",
+          "style": "新中式 / 宋式美学全屋体系"
+        },
+        {
+          "id": "cherry",
+          "name": "中古樱桃",
+          "en": "VINTAGE CHERRY",
+          "styleClass": "woodgrain",
+          "hex": "#543222",
+          "image": "./assets/swatches/swatch-cherry.webp",
+          "craft": "温润深红棕樱桃木纹",
+          "style": "中古客厅 / 黑胡桃质感混搭"
         }
       ]
     },
     {
-      "record_id": "reczz28fooUMOKRN",
+      "record_id": "rec_hm_05",
       "sku_code": "HM-SL-40S12",
       "name": "完美系统慕尚 40S12-PRO",
       "category": "sliding",
@@ -265,8 +419,63 @@
       "highlight": "6.0mm 实心加厚 · 7色可选 · 同色自粘拉手",
       "cover_image": "./assets/covers/mushang-40s12-pro-sliding.webp",
       "detail_images": [
-        "./assets/products/mushang-40s12-pro-sliding.webp"
+        "./assets/heroes/mushang-40s12-pro-sliding.webp"
       ],
+      "detail_modules": {
+        "heroImage": "./assets/heroes/mushang-40s12-pro-sliding.webp",
+        "tagline": "6.0mm 实心加厚 · 7色可选 · 同色自粘拉手",
+        "metrics": [
+          {
+            "label": "型材壁厚",
+            "value": "6.0mm 实心"
+          },
+          {
+            "label": "系统系列",
+            "value": "40 系统"
+          },
+          {
+            "label": "可选颜色",
+            "value": "7 种表面工艺"
+          }
+        ],
+        "hardwareCols": 2,
+        "hardwareTitle": "型材与五金配置",
+        "hardwareSub": "精选系统五金配件",
+        "hardware": [
+          {
+            "img": "./assets/parts/part-profile-6mm-05.webp",
+            "title": "6.0mm 加厚型材",
+            "desc": "稳固抗变形",
+            "bg": "#FFFFFF"
+          },
+          {
+            "img": "./assets/parts/part-handle-bar-05.webp",
+            "title": "同色自粘拉手",
+            "desc": "美观 · 简约",
+            "bg": "#F4F4F4"
+          }
+        ],
+        "trackTabs": [
+          {
+            "key": "section",
+            "label": "结构断面图",
+            "img": "./assets/cads/cad-40-section-04.webp",
+            "note": "三联动与双轨标准断面图"
+          },
+          {
+            "key": "surface",
+            "label": "明装轨道",
+            "img": "./assets/cads/cad-40-surface-tall.webp",
+            "note": "轨道高 44.6mm · 单轨至六轨 46–276mm"
+          },
+          {
+            "key": "embedded",
+            "label": "预埋轨道",
+            "img": "./assets/cads/cad-40-embedded-tall.webp",
+            "note": "预埋槽高 43.1mm · 单轨至六轨 64.6–294.6mm"
+          }
+        ]
+      },
       "related_sku": "HM-SW-40S12",
       "retail_price": null,
       "dealer_price": null,
@@ -280,17 +489,9 @@
           "en": "PORCELAIN BLACK",
           "styleClass": "matte-black",
           "hex": "#1A1A1D",
+          "image": "./assets/swatches/swatch-black.webp",
           "craft": "电泳哑光涂层 · 耐刮抗指纹",
           "style": "现代极简 / 工业暗调空间"
-        },
-        {
-          "id": "grey",
-          "name": "深空灰丝",
-          "en": "SPACE GREY BRUSHED",
-          "styleClass": "brushed",
-          "hex": "#4F5256",
-          "craft": "金属拉丝肌理 · 细腻冷感光泽",
-          "style": "意式轻奢 / 灰调混凝土空间"
         },
         {
           "id": "champagne",
@@ -298,17 +499,29 @@
           "en": "NANO CHAMPAGNE",
           "styleClass": "champagne",
           "hex": "#CFC9BA",
+          "image": "./assets/swatches/swatch-champagne.webp",
           "craft": "纳米缎面镀层 · 温润柔和反光",
           "style": "奶油极简 / 法式轻奢空间"
         },
         {
           "id": "latte",
           "name": "拿铁咖",
-          "en": "LATTE BRONZE",
+          "en": "LATTE COFFEE",
           "styleClass": "latte",
-          "hex": "#4D3D33",
-          "craft": "低饱和暖棕氟碳 · 柔和高定质感",
-          "style": "侘寂 / 暖意原木住宅"
+          "hex": "#4A3B31",
+          "image": "./assets/swatches/swatch-latte.webp",
+          "craft": "质感氟碳烤漆 · 沉稳暖调",
+          "style": "中古侘寂 / 温润木色家具"
+        },
+        {
+          "id": "deep-grey-brushed",
+          "name": "深空灰拉丝",
+          "en": "SPACE GREY BRUSHED",
+          "styleClass": "brushed",
+          "hex": "#4F5256",
+          "image": "./assets/swatches/swatch-grey.webp",
+          "craft": "金属拉丝肌理 · 细腻冷感光泽",
+          "style": "意式轻奢 / 灰调混凝土空间"
         },
         {
           "id": "walnut",
@@ -316,24 +529,94 @@
           "en": "SONG WALNUT",
           "styleClass": "woodgrain",
           "hex": "#6E4828",
-          "craft": "立体热转印木纹 · 保留铝材稳定",
-          "style": "宋式美学 / 中古自然风"
+          "image": "./assets/swatches/swatch-walnut.webp",
+          "craft": "立体热转印木纹 · 原木触感",
+          "style": "新中式 / 宋式美学全屋体系"
+        },
+        {
+          "id": "cherry",
+          "name": "中古樱桃",
+          "en": "VINTAGE CHERRY",
+          "styleClass": "woodgrain",
+          "hex": "#543222",
+          "image": "./assets/swatches/swatch-cherry.webp",
+          "craft": "温润深红棕樱桃木纹",
+          "style": "中古客厅 / 黑胡桃质感混搭"
+        },
+        {
+          "id": "mickey-white",
+          "name": "米奇白",
+          "en": "MICKEY WHITE",
+          "styleClass": "champagne",
+          "hex": "#E3E1DB",
+          "image": "./assets/swatches/swatch-mickey-white.webp",
+          "craft": "柔和暖白哑光涂层",
+          "style": "奶油极简 / 法式白系空间"
         }
       ]
     },
     {
-      "record_id": "reczz28fooUMOKVu",
-      "sku_code": "HM-SL-4514",
-      "name": "完美系统 4514 实心门扇",
+      "record_id": "rec_hm_18",
+      "sku_code": "HM-SL-HWH",
+      "name": "护卫号完美系统",
       "category": "sliding",
       "sub_tag": "实心极窄",
-      "system_spec": "45 系统",
-      "highlight": "6.0mm 实心加厚 · 同色自粘方形拉手",
-      "cover_image": "./assets/covers/system-4514-solid-sliding.webp",
+      "system_spec": "6.0MM",
+      "highlight": "6.0mm 加厚实心型材 · 13色可选 · 同色自粘一字拉手",
+      "cover_image": "./assets/covers/huweihao-60-sliding.webp",
       "detail_images": [
-        "./assets/products/system-4514-solid-sliding.webp"
+        "./assets/heroes/huweihao-60-sliding.webp"
       ],
-      "related_sku": "HM-SW-5014",
+      "detail_modules": {
+        "heroImage": "./assets/heroes/huweihao-60-sliding.webp",
+        "tagline": "6.0mm 加厚实心型材 · 13色可选 · 同色自粘一字拉手",
+        "metrics": [
+          {
+            "label": "型材壁厚",
+            "value": "6.0mm 实心"
+          },
+          {
+            "label": "可选颜色",
+            "value": "13 种全系色彩"
+          },
+          {
+            "label": "配套拉手",
+            "value": "同色一字拉手"
+          }
+        ],
+        "hardwareCols": 2,
+        "hardwareTitle": "型材与五金配置",
+        "hardwareSub": "精选系统五金配件",
+        "hardware": [
+          {
+            "img": "./assets/parts/part-profile-6mm-18.webp",
+            "title": "6.0mm 加厚型材",
+            "desc": "稳固抗变形",
+            "bg": "#FFFFFF"
+          },
+          {
+            "img": "./assets/parts/part-handle-18.webp",
+            "title": "同色自粘一字拉手",
+            "desc": "美观 · 简约",
+            "bg": "#F4F4F4"
+          }
+        ],
+        "trackTabs": [
+          {
+            "key": "surface",
+            "label": "明装轨道",
+            "img": "./assets/cads/cad-40-surface-huwei.webp",
+            "note": "明装矮轨 35.7mm · 1–6 轨总宽 46–271mm"
+          },
+          {
+            "key": "embedded",
+            "label": "预埋轨道",
+            "img": "./assets/cads/cad-40-embedded-huwei.webp",
+            "note": "预埋矮轨 34.1mm · 1–6 轨总宽 43.4–268.4mm"
+          }
+        ]
+      },
+      "related_sku": null,
       "retail_price": null,
       "dealer_price": null,
       "price_unit": "㎡",
@@ -341,22 +624,326 @@
       "sort_order": 40,
       "swatches": [
         {
+          "id": "fine-black",
+          "name": "精瓷黑",
+          "en": "FINE PORCELAIN BLACK",
+          "styleClass": "matte-black",
+          "hex": "#18181B",
+          "image": "./assets/swatches/swatch-fine-black.webp",
+          "craft": "精细瓷泳黑漆 · 丝滑哑光",
+          "style": "极简黑白灰 / 客厅通透隔断"
+        },
+        {
+          "id": "moon-coffee",
+          "name": "月瓷咖",
+          "en": "MOON COFFEE",
+          "styleClass": "latte",
+          "hex": "#4C3E31",
+          "image": "./assets/swatches/swatch-moon-coffee.webp",
+          "craft": "温润月瓷棕咖烤漆表面",
+          "style": "复古轻奢 / 格调书房"
+        },
+        {
+          "id": "burberry-grey",
+          "name": "巴宝莉灰",
+          "en": "BURBERRY GREY",
+          "styleClass": "champagne",
+          "hex": "#C8C6BF",
+          "image": "./assets/swatches/swatch-burberry-grey.webp",
+          "craft": "高雅浅暖米灰 · 低饱和丝光",
+          "style": "莫兰迪极简 / 柔和卫浴卧房"
+        },
+        {
+          "id": "smoked-walnut",
+          "name": "烟熏胡桃木",
+          "en": "SMOKED WALNUT",
+          "styleClass": "woodgrain",
+          "hex": "#4E4139",
+          "image": "./assets/swatches/swatch-smoked-walnut.webp",
+          "craft": "深沉烟熏炭黑木纹肌理",
+          "style": "深调意式 / 高定原木风"
+        },
+        {
+          "id": "brushed-champagne",
+          "name": "拉丝香槟",
+          "en": "BRUSHED CHAMPAGNE",
+          "styleClass": "champagne",
+          "hex": "#B7B9B8",
+          "image": "./assets/swatches/swatch-brushed-champagne.webp",
+          "craft": "金属银灰香槟细腻拉丝质感",
+          "style": "法式轻奢 / 现代亮堂居室"
+        },
+        {
+          "id": "gunmetal",
+          "name": "拉丝枪灰",
+          "en": "GUNMETAL BRUSHED",
+          "styleClass": "brushed",
+          "hex": "#6E7F91",
+          "image": "./assets/swatches/swatch-gunmetal.webp",
+          "craft": "冷调金属枪灰拉丝质感",
+          "style": "现代工业风 / 个性厨卫空间"
+        },
+        {
+          "id": "cream-white",
+          "name": "奶油白",
+          "en": "CREAM WHITE",
+          "styleClass": "champagne",
+          "hex": "#F3F0E8",
+          "image": "./assets/swatches/swatch-cream-white.webp",
+          "craft": "温润奶油白烤漆 · 柔光顺滑",
+          "style": "法式奶油风 / 温暖卧室"
+        },
+        {
+          "id": "brushed-bronze",
+          "name": "拉丝古铜",
+          "en": "BRUSHED BRONZE",
+          "styleClass": "latte",
+          "hex": "#8D8563",
+          "image": "./assets/swatches/swatch-brushed-bronze.webp",
+          "craft": "哑光古铜拉丝表面 · 复古金属韵味",
+          "style": "复古高定 / 轻奢别墅空间"
+        },
+        {
+          "id": "rosewood",
+          "name": "宋式花梨木",
+          "en": "SONG ROSEWOOD",
+          "styleClass": "woodgrain",
+          "hex": "#7D5437",
+          "image": "./assets/swatches/swatch-rosewood.webp",
+          "craft": "细腻暖黄棕花梨木纹理",
+          "style": "宋式雅致 / 原木全屋体系"
+        },
+        {
+          "id": "nebula-coffee",
+          "name": "星云咖",
+          "en": "NEBULA COFFEE",
+          "styleClass": "latte",
+          "hex": "#8B8477",
+          "image": "./assets/swatches/swatch-nebula-coffee.webp",
+          "craft": "微哑浅灰咖调 · 莫兰迪柔色",
+          "style": "法式 / 侘寂软装空间"
+        },
+        {
+          "id": "fine-grey",
+          "name": "精瓷灰",
+          "en": "FINE PORCELAIN GREY",
+          "styleClass": "brushed",
+          "hex": "#585A5D",
+          "image": "./assets/swatches/swatch-fine-grey.webp",
+          "craft": "细腻中性瓷灰哑面涂层",
+          "style": "现代精装 / 百搭灰调护墙"
+        },
+        {
+          "id": "peacock-red",
+          "name": "孔雀红",
+          "en": "PEACOCK RED",
+          "styleClass": "woodgrain",
+          "hex": "#8D3618",
+          "image": "./assets/swatches/swatch-peacock-red.webp",
+          "craft": "红檀实木般温润醇厚漆面",
+          "style": "复古法式 / 新中式点睛门型"
+        },
+        {
+          "id": "will-walnut",
+          "name": "威尔胡桃木",
+          "en": "WEIER WALNUT",
+          "styleClass": "woodgrain",
+          "hex": "#853F23",
+          "image": "./assets/swatches/swatch-will-walnut.webp",
+          "craft": "浓郁赤褐胡桃木肌理",
+          "style": "复古高定 / 美式轻奢"
+        }
+      ]
+    },
+    {
+      "record_id": "rec_hm_07",
+      "sku_code": "HM-SL-45FS",
+      "name": "完美系统 45 中空全屏",
+      "category": "sliding",
+      "sub_tag": "中空静音",
+      "system_spec": "45 系统",
+      "highlight": "2.2mm 加厚中空型材 · 全屏通透静音 · 明装/预埋/批灰",
+      "cover_image": "./assets/covers/system-45-hollow-fullscreen.webp",
+      "detail_images": [
+        "./assets/heroes/system-45-hollow-fullscreen.webp"
+      ],
+      "detail_modules": {
+        "heroImage": "./assets/heroes/system-45-hollow-fullscreen.webp",
+        "tagline": "2.2mm 加厚中空型材 · 全屏通透静音 · 明装/预埋/批灰",
+        "metrics": [
+          {
+            "label": "型材壁厚",
+            "value": "2.2mm 中空"
+          },
+          {
+            "label": "系统系列",
+            "value": "45 系统"
+          },
+          {
+            "label": "可选轨道",
+            "value": "3 种宽轨 1–2 轨"
+          }
+        ],
+        "hardwareCols": 2,
+        "hardwareTitle": "型材与五金配置",
+        "hardwareSub": "精选系统五金配件",
+        "hardware": [
+          {
+            "img": "./assets/parts/part-profile-22-07.webp",
+            "title": "2.2mm 加厚型材",
+            "desc": "稳固抗变形",
+            "bg": "#FFFFFF"
+          },
+          {
+            "img": "./assets/parts/part-handle-sq-07.webp",
+            "title": "同色方形打孔拉手",
+            "desc": "美观 · 简约",
+            "bg": "#F4F4F4"
+          }
+        ],
+        "trackTabs": [
+          {
+            "key": "surface",
+            "label": "明装轨道",
+            "img": "./assets/cads/cad-45-surface.webp",
+            "note": "35.55mm 高度 · 单轨 103.2mm / 双轨 149.2mm"
+          },
+          {
+            "key": "embedded",
+            "label": "预埋轨道",
+            "img": "./assets/cads/cad-45-embedded.webp",
+            "note": "35.24mm 高度 · 单轨 173.2mm / 双轨 219.2mm"
+          },
+          {
+            "key": "plaster",
+            "label": "批灰轨道",
+            "img": "./assets/cads/cad-45-plaster.webp",
+            "note": "38.81mm 高度 · 批灰单轨/双轨全系"
+          }
+        ]
+      },
+      "related_sku": "HM-SW-50FS",
+      "retail_price": null,
+      "dealer_price": null,
+      "price_unit": "㎡",
+      "status": "active",
+      "sort_order": 50,
+      "swatches": [
+        {
           "id": "black",
           "name": "瓷泳黑",
           "en": "PORCELAIN BLACK",
           "styleClass": "matte-black",
           "hex": "#1A1A1D",
+          "image": "./assets/swatches/swatch-black.webp",
           "craft": "电泳哑光涂层 · 耐刮抗指纹",
           "style": "现代极简 / 工业暗调空间"
         },
         {
-          "id": "grey",
-          "name": "深空灰丝",
-          "en": "SPACE GREY BRUSHED",
+          "id": "euro-grey",
+          "name": "欧灰拉丝",
+          "en": "EURO GREY BRUSHED",
           "styleClass": "brushed",
-          "hex": "#4F5256",
-          "craft": "金属拉丝肌理 · 细腻冷感光泽",
-          "style": "意式轻奢 / 灰调混凝土空间"
+          "hex": "#8B8E91",
+          "image": "./assets/swatches/swatch-euro-grey.webp",
+          "craft": "欧式浅灰微拉丝氧化质感",
+          "style": "现代高级灰 / 极简隐框"
+        },
+        {
+          "id": "enamel-bronze",
+          "name": "珐琅丝",
+          "en": "ENAMEL BRONZE",
+          "styleClass": "latte",
+          "hex": "#5B4A32",
+          "image": "./assets/swatches/swatch-enamel-bronze.webp",
+          "craft": "珐琅古铜丝质质感 · 雅致微光",
+          "style": "中式 / 现代深木轻奢"
+        }
+      ]
+    },
+    {
+      "record_id": "rec_hm_09",
+      "sku_code": "HM-SL-4520",
+      "name": "完美系统 4520 中空",
+      "category": "sliding",
+      "sub_tag": "中空静音",
+      "system_spec": "45 系统",
+      "highlight": "2.2mm 加厚中空 · 中空同色方形打孔拉手",
+      "cover_image": "./assets/covers/system-4520-hollow-sliding.webp",
+      "detail_images": [
+        "./assets/heroes/system-4520-hollow-sliding.webp"
+      ],
+      "detail_modules": {
+        "heroImage": "./assets/heroes/system-4520-hollow-sliding.webp",
+        "tagline": "2.2mm 加厚中空 · 中空同色方形打孔拉手",
+        "metrics": [
+          {
+            "label": "型材壁厚",
+            "value": "2.2mm 中空"
+          },
+          {
+            "label": "系统系列",
+            "value": "45 系统"
+          },
+          {
+            "label": "可选轨道",
+            "value": "明装 / 预埋 / 批灰"
+          }
+        ],
+        "hardwareCols": 2,
+        "hardwareTitle": "型材与五金配置",
+        "hardwareSub": "精选系统五金配件",
+        "hardware": [
+          {
+            "img": "./assets/parts/part-profile-22-07.webp",
+            "title": "2.2mm 加厚型材",
+            "desc": "稳固抗变形",
+            "bg": "#FFFFFF"
+          },
+          {
+            "img": "./assets/parts/part-handle-4520.webp",
+            "title": "中空同色方形打孔拉手",
+            "desc": "静音 · 简约",
+            "bg": "#F4F4F4"
+          }
+        ],
+        "trackTabs": [
+          {
+            "key": "surface",
+            "label": "明装轨道",
+            "img": "./assets/cads/cad-45-surface.webp",
+            "note": "35.55mm 高度 · 单轨 103.2mm / 双轨 149.2mm"
+          },
+          {
+            "key": "embedded",
+            "label": "预埋轨道",
+            "img": "./assets/cads/cad-45-embedded.webp",
+            "note": "35.24mm 高度 · 单轨 173.2mm / 双轨 219.2mm"
+          },
+          {
+            "key": "plaster",
+            "label": "批灰轨道",
+            "img": "./assets/cads/cad-45-plaster.webp",
+            "note": "38.81mm 高度 · 批灰单轨/双轨全系"
+          }
+        ]
+      },
+      "related_sku": "HM-SW-4020",
+      "retail_price": null,
+      "dealer_price": null,
+      "price_unit": "㎡",
+      "status": "active",
+      "sort_order": 60,
+      "swatches": [
+        {
+          "id": "black",
+          "name": "瓷泳黑",
+          "en": "PORCELAIN BLACK",
+          "styleClass": "matte-black",
+          "hex": "#1A1A1D",
+          "image": "./assets/swatches/swatch-black.webp",
+          "craft": "电泳哑光涂层 · 耐刮抗指纹",
+          "style": "现代极简 / 工业暗调空间"
         },
         {
           "id": "champagne",
@@ -364,216 +951,606 @@
           "en": "NANO CHAMPAGNE",
           "styleClass": "champagne",
           "hex": "#CFC9BA",
+          "image": "./assets/swatches/swatch-champagne.webp",
           "craft": "纳米缎面镀层 · 温润柔和反光",
           "style": "奶油极简 / 法式轻奢空间"
         },
         {
-          "id": "latte",
-          "name": "拿铁咖",
-          "en": "LATTE BRONZE",
-          "styleClass": "latte",
-          "hex": "#4D3D33",
-          "craft": "低饱和暖棕氟碳 · 柔和高定质感",
-          "style": "侘寂 / 暖意原木住宅"
+          "id": "euro-grey",
+          "name": "欧灰拉丝",
+          "en": "EURO GREY BRUSHED",
+          "styleClass": "brushed",
+          "hex": "#8B8E91",
+          "image": "./assets/swatches/swatch-euro-grey.webp",
+          "craft": "欧式浅灰微拉丝氧化质感",
+          "style": "现代高级灰 / 极简隐框"
         },
         {
-          "id": "walnut",
-          "name": "宋式胡桃",
-          "en": "SONG WALNUT",
-          "styleClass": "woodgrain",
-          "hex": "#6E4828",
-          "craft": "立体热转印木纹 · 保留铝材稳定",
-          "style": "宋式美学 / 中古自然风"
+          "id": "nano-grey",
+          "name": "纳米雅灰",
+          "en": "NANO SLATE GREY",
+          "styleClass": "brushed",
+          "hex": "#5D656D",
+          "image": "./assets/swatches/swatch-nano-grey.webp",
+          "craft": "纳米蓝调雅灰 · 防指纹涂层",
+          "style": "现代简约 / 卫浴厨房隔断"
         }
       ]
     },
     {
-      "record_id": "reczz28fooUMOKa6",
-      "sku_code": "HM-SL-4009",
-      "name": "4009 完美系统",
-      "category": "sliding",
-      "sub_tag": "实心极窄",
-      "system_spec": "6.0MM 实心",
-      "highlight": "6.0mm 极窄实心 · 同色船型拉手",
-      "cover_image": "./assets/covers/system-4009-sliding.webp",
-      "detail_images": [
-        "./assets/products/system-4009-sliding.webp"
-      ],
-      "related_sku": null,
-      "retail_price": null,
-      "dealer_price": null,
-      "price_unit": "㎡",
-      "status": "active",
-      "sort_order": 50
-    },
-    {
-      "record_id": "reczz28fooUMOKe9",
-      "sku_code": "HM-SL-4011",
-      "name": "4011 完美系统",
-      "category": "sliding",
-      "sub_tag": "实心极窄",
-      "system_spec": "6.0MM 实心",
-      "highlight": "6.0mm 极窄实心 · 6色可选 · 极简格栅",
-      "cover_image": "./assets/covers/system-4011-sliding.webp",
-      "detail_images": [
-        "./assets/products/system-4011-sliding.webp"
-      ],
-      "related_sku": null,
-      "retail_price": null,
-      "dealer_price": null,
-      "price_unit": "㎡",
-      "status": "active",
-      "sort_order": 60
-    },
-    {
-      "record_id": "reczz28fooUMOKiV",
-      "sku_code": "HM-SL-HWH",
-      "name": "护卫号完美系统",
-      "category": "sliding",
-      "sub_tag": "实心极窄",
-      "system_spec": "6.0MM 实心",
-      "highlight": "6.0mm 加厚型材 · 12色高定色卡",
-      "cover_image": "./assets/covers/huweihao-60-sliding.webp",
-      "detail_images": [
-        "./assets/products/huweihao-60-sliding.webp"
-      ],
-      "related_sku": null,
-      "retail_price": null,
-      "dealer_price": null,
-      "price_unit": "㎡",
-      "status": "active",
-      "sort_order": 70
-    },
-    {
-      "record_id": "reczz28fooUMOKo0",
-      "sku_code": "HM-SL-45FS",
-      "name": "完美系统 45 中空全屏",
-      "category": "sliding",
-      "sub_tag": "中空静音",
-      "system_spec": "45 系统",
-      "highlight": "2.2mm 加厚 · 无界中空全屏视野",
-      "cover_image": "./assets/covers/system-45-hollow-fullscreen.webp",
-      "detail_images": [
-        "./assets/products/system-45-hollow-fullscreen.webp"
-      ],
-      "related_sku": "HM-SW-50FS",
-      "retail_price": null,
-      "dealer_price": null,
-      "price_unit": "㎡",
-      "status": "active",
-      "sort_order": 80
-    },
-    {
-      "record_id": "reczz28fooUMOKs3",
-      "sku_code": "HM-SL-4520",
-      "name": "完美系统 4520 中空",
-      "category": "sliding",
-      "sub_tag": "中空静音",
-      "system_spec": "45 系统",
-      "highlight": "2.2mm 加厚 · 中空同色方形打孔拉手",
-      "cover_image": "./assets/covers/system-4520-hollow-sliding.webp",
-      "detail_images": [
-        "./assets/products/system-4520-hollow-sliding.webp"
-      ],
-      "related_sku": "HM-SW-4020",
-      "retail_price": null,
-      "dealer_price": null,
-      "price_unit": "㎡",
-      "status": "active",
-      "sort_order": 90
-    },
-    {
-      "record_id": "reczz28fooUMOKvv",
+      "record_id": "rec_hm_21",
       "sku_code": "HM-SL-53JG",
       "name": "53 极光完美系统推拉",
       "category": "sliding",
       "sub_tag": "中空静音",
       "system_spec": "40 系统",
-      "highlight": "2.2mm 加厚 · 同色自粘一字拉手 · 7色",
+      "highlight": "2.2mm 加厚型材 · 7色可选 · 同色自粘一字拉手",
       "cover_image": "./assets/covers/aurora-53-sliding.webp",
       "detail_images": [
-        "./assets/products/aurora-53-sliding.webp"
+        "./assets/heroes/aurora-53-sliding.webp"
       ],
+      "detail_modules": {
+        "heroImage": "./assets/heroes/aurora-53-sliding.webp",
+        "tagline": "2.2mm 加厚型材 · 7色可选 · 同色自粘一字拉手",
+        "metrics": [
+          {
+            "label": "型材壁厚",
+            "value": "2.2mm 加厚"
+          },
+          {
+            "label": "可选颜色",
+            "value": "7 种现代质感色"
+          },
+          {
+            "label": "可选轨道",
+            "value": "明装 / 预埋 / 批灰"
+          }
+        ],
+        "hardwareCols": 2,
+        "hardwareTitle": "型材与五金配置",
+        "hardwareSub": "精选系统五金配件",
+        "hardware": [
+          {
+            "img": "./assets/parts/part-profile-22-21.webp",
+            "title": "2.2mm 加厚型材",
+            "desc": "稳固抗变形",
+            "bg": "#FFFFFF"
+          },
+          {
+            "img": "./assets/parts/part-handle-21.webp",
+            "title": "同色自粘一字拉手",
+            "desc": "美观 · 简约",
+            "bg": "#F4F4F4"
+          }
+        ],
+        "trackTabs": [
+          {
+            "key": "surface",
+            "label": "明装轨道",
+            "img": "./assets/cads/cad-45-surface.webp",
+            "note": "35.55mm 高度 · 单轨 103.2mm / 双轨 149.2mm"
+          },
+          {
+            "key": "embedded",
+            "label": "预埋轨道",
+            "img": "./assets/cads/cad-45-embedded.webp",
+            "note": "35.24mm 高度 · 单轨 173.2mm / 双轨 219.2mm"
+          },
+          {
+            "key": "plaster",
+            "label": "批灰轨道",
+            "img": "./assets/cads/cad-45-plaster.webp",
+            "note": "38.81mm 高度 · 批灰单轨/双轨全系"
+          }
+        ]
+      },
       "related_sku": "HM-SW-53JG",
       "retail_price": null,
       "dealer_price": null,
       "price_unit": "㎡",
       "status": "active",
-      "sort_order": 100
+      "sort_order": 70,
+      "swatches": [
+        {
+          "id": "fine-black",
+          "name": "精瓷黑",
+          "en": "FINE PORCELAIN BLACK",
+          "styleClass": "matte-black",
+          "hex": "#18181B",
+          "image": "./assets/swatches/swatch-fine-black.webp",
+          "craft": "精细瓷泳黑漆 · 丝滑哑光",
+          "style": "极简黑白灰 / 客厅通透隔断"
+        },
+        {
+          "id": "fine-grey",
+          "name": "精瓷灰",
+          "en": "FINE PORCELAIN GREY",
+          "styleClass": "brushed",
+          "hex": "#585A5D",
+          "image": "./assets/swatches/swatch-fine-grey.webp",
+          "craft": "细腻中性瓷灰哑面涂层",
+          "style": "现代精装 / 百搭灰调护墙"
+        },
+        {
+          "id": "burberry-grey",
+          "name": "巴宝莉灰",
+          "en": "BURBERRY GREY",
+          "styleClass": "champagne",
+          "hex": "#C8C6BF",
+          "image": "./assets/swatches/swatch-burberry-grey.webp",
+          "craft": "高雅浅暖米灰 · 低饱和丝光",
+          "style": "莫兰迪极简 / 柔和卫浴卧房"
+        },
+        {
+          "id": "peacock-red",
+          "name": "孔雀红",
+          "en": "PEACOCK RED",
+          "styleClass": "woodgrain",
+          "hex": "#8D3618",
+          "image": "./assets/swatches/swatch-peacock-red.webp",
+          "craft": "红檀实木般温润醇厚漆面",
+          "style": "复古法式 / 新中式点睛门型"
+        },
+        {
+          "id": "retro-walnut",
+          "name": "复古红胡桃",
+          "en": "RETRO RED WALNUT",
+          "styleClass": "woodgrain",
+          "hex": "#6F4332",
+          "image": "./assets/swatches/swatch-retro-walnut.webp",
+          "craft": "温润深红木纹立体热转印",
+          "style": "中古美学 / 别墅质感空间"
+        },
+        {
+          "id": "smoked-walnut",
+          "name": "烟熏胡桃木",
+          "en": "SMOKED WALNUT",
+          "styleClass": "woodgrain",
+          "hex": "#4E4139",
+          "image": "./assets/swatches/swatch-smoked-walnut.webp",
+          "craft": "深沉烟熏炭黑木纹肌理",
+          "style": "深调意式 / 高定原木风"
+        },
+        {
+          "id": "rosewood",
+          "name": "宋式花梨木",
+          "en": "SONG ROSEWOOD",
+          "styleClass": "woodgrain",
+          "hex": "#7D5437",
+          "image": "./assets/swatches/swatch-rosewood.webp",
+          "craft": "细腻暖黄棕花梨木纹理",
+          "style": "宋式雅致 / 原木全屋体系"
+        }
+      ]
     },
     {
-      "record_id": "reczz28fooUMOKzo",
+      "record_id": "rec_hm_11",
       "sku_code": "HM-SL-4020A",
       "name": "完美系统雅木 4020A 中空",
       "category": "sliding",
       "sub_tag": "木纹/多腔体",
       "system_spec": "40 系统",
-      "highlight": "2.2mm 加厚 · 6款雅致木纹质感",
+      "highlight": "2.2mm 立体木纹中空 · 同色回形拉手锁 · 6色可选",
       "cover_image": "./assets/covers/yamu-4020a-hollow-sliding.webp",
       "detail_images": [
-        "./assets/products/yamu-4020a-hollow-sliding.webp"
+        "./assets/heroes/yamu-4020a-hollow-sliding.webp"
       ],
+      "detail_modules": {
+        "heroImage": "./assets/heroes/yamu-4020a-hollow-sliding.webp",
+        "tagline": "2.2mm 立体木纹中空 · 同色回形拉手锁 · 6色可选",
+        "metrics": [
+          {
+            "label": "型材壁厚",
+            "value": "2.2mm 木纹中空"
+          },
+          {
+            "label": "表面工艺",
+            "value": "4 款木纹 + 2 款纯色"
+          },
+          {
+            "label": "锁具拉手",
+            "value": "同色回形拉手锁"
+          }
+        ],
+        "hardwareCols": 2,
+        "hardwareTitle": "型材与五金配置",
+        "hardwareSub": "精选系统五金配件",
+        "hardware": [
+          {
+            "img": "./assets/parts/part-profile-yamu.webp",
+            "title": "2.2mm 加厚型材",
+            "desc": "稳固抗变形",
+            "bg": "#FFFFFF"
+          },
+          {
+            "img": "./assets/parts/part-handle-yamu.webp",
+            "title": "同色回形拉手锁",
+            "desc": "静音 · 简约",
+            "bg": "#F4F4F4"
+          }
+        ],
+        "trackTabs": [
+          {
+            "key": "surface",
+            "label": "明装轨道",
+            "img": "./assets/cads/cad-40-surface-tall.webp",
+            "note": "轨道高 44.6mm · 单轨至六轨 46–276mm"
+          },
+          {
+            "key": "embedded",
+            "label": "预埋轨道",
+            "img": "./assets/cads/cad-40-embedded-tall.webp",
+            "note": "预埋槽高 43.1mm · 单轨至六轨 64.6–294.6mm"
+          }
+        ]
+      },
       "related_sku": "HM-SW-4020A",
       "retail_price": null,
       "dealer_price": null,
       "price_unit": "㎡",
       "status": "active",
-      "sort_order": 110
+      "sort_order": 80,
+      "swatches": [
+        {
+          "id": "fine-black",
+          "name": "精瓷黑",
+          "en": "FINE PORCELAIN BLACK",
+          "styleClass": "matte-black",
+          "hex": "#18181B",
+          "image": "./assets/swatches/swatch-fine-black.webp",
+          "craft": "精细瓷泳黑漆 · 丝滑哑光",
+          "style": "极简黑白灰 / 客厅通透隔断"
+        },
+        {
+          "id": "rosewood",
+          "name": "宋式花梨木",
+          "en": "SONG ROSEWOOD",
+          "styleClass": "woodgrain",
+          "hex": "#7D5437",
+          "image": "./assets/swatches/swatch-rosewood.webp",
+          "craft": "细腻暖黄棕花梨木纹理",
+          "style": "宋式雅致 / 原木全屋体系"
+        },
+        {
+          "id": "will-walnut",
+          "name": "威尔胡桃木",
+          "en": "WEIER WALNUT",
+          "styleClass": "woodgrain",
+          "hex": "#853F23",
+          "image": "./assets/swatches/swatch-will-walnut.webp",
+          "craft": "浓郁赤褐胡桃木肌理",
+          "style": "复古高定 / 美式轻奢"
+        },
+        {
+          "id": "smoked-walnut",
+          "name": "烟熏胡桃木",
+          "en": "SMOKED WALNUT",
+          "styleClass": "woodgrain",
+          "hex": "#4E4139",
+          "image": "./assets/swatches/swatch-smoked-walnut.webp",
+          "craft": "深沉烟熏炭黑木纹肌理",
+          "style": "深调意式 / 高定原木风"
+        },
+        {
+          "id": "burberry-grey",
+          "name": "巴宝莉灰",
+          "en": "BURBERRY GREY",
+          "styleClass": "champagne",
+          "hex": "#C8C6BF",
+          "image": "./assets/swatches/swatch-burberry-grey.webp",
+          "craft": "高雅浅暖米灰 · 低饱和丝光",
+          "style": "莫兰迪极简 / 柔和卫浴卧房"
+        },
+        {
+          "id": "moon-coffee",
+          "name": "月瓷咖",
+          "en": "MOON COFFEE",
+          "styleClass": "latte",
+          "hex": "#4C3E31",
+          "image": "./assets/swatches/swatch-moon-coffee.webp",
+          "craft": "温润月瓷棕咖烤漆表面",
+          "style": "复古轻奢 / 格调书房"
+        }
+      ]
     },
     {
-      "record_id": "reczz28fooUMOL4e",
+      "record_id": "rec_hm_13",
       "sku_code": "HM-SL-4015E",
       "name": "4015E 多腔体",
       "category": "sliding",
       "sub_tag": "木纹/多腔体",
       "system_spec": "40 系统",
-      "highlight": "3.0mm 多腔体加厚 · 稳固抗变形",
+      "highlight": "3.0mm 多腔体结构 · 同色自粘拉手 · 断面+明装/预埋",
       "cover_image": "./assets/covers/system-4015e-sliding.webp",
       "detail_images": [
-        "./assets/products/system-4015e-sliding.webp"
+        "./assets/heroes/system-4015e-sliding.webp"
       ],
+      "detail_modules": {
+        "heroImage": "./assets/heroes/system-4015e-sliding.webp",
+        "tagline": "3.0mm 多腔体结构 · 同色自粘拉手 · 断面+明装/预埋",
+        "metrics": [
+          {
+            "label": "型材壁厚",
+            "value": "3.0mm 多腔体"
+          },
+          {
+            "label": "系统系列",
+            "value": "40 系统"
+          },
+          {
+            "label": "轨道兼容",
+            "value": "断面 + 明装 / 预埋"
+          }
+        ],
+        "hardwareCols": 2,
+        "hardwareTitle": "型材与五金配置",
+        "hardwareSub": "精选系统五金配件",
+        "hardware": [
+          {
+            "img": "./assets/parts/part-profile-3mm-13.webp",
+            "title": "3.0mm 加厚型材",
+            "desc": "稳固抗变形",
+            "bg": "#FFFFFF"
+          },
+          {
+            "img": "./assets/parts/part-handle-bar-05.webp",
+            "title": "同色自粘拉手",
+            "desc": "美观 · 简约",
+            "bg": "#F4F4F4"
+          }
+        ],
+        "trackTabs": [
+          {
+            "key": "section",
+            "label": "结构断面图",
+            "img": "./assets/cads/cad-40-section-04.webp",
+            "note": "4015E 多腔体结构断面标注"
+          },
+          {
+            "key": "surface",
+            "label": "明装轨道",
+            "img": "./assets/cads/cad-40-surface-tall.webp",
+            "note": "轨道高 44.6mm · 单轨至六轨 46–276mm"
+          },
+          {
+            "key": "embedded",
+            "label": "预埋轨道",
+            "img": "./assets/cads/cad-40-embedded-tall.webp",
+            "note": "预埋槽高 43.1mm · 单轨至六轨 64.6–294.6mm"
+          }
+        ]
+      },
       "related_sku": "HM-SW-4015E",
       "retail_price": null,
       "dealer_price": null,
       "price_unit": "㎡",
       "status": "active",
-      "sort_order": 120
+      "sort_order": 90,
+      "swatches": [
+        {
+          "id": "black",
+          "name": "瓷泳黑",
+          "en": "PORCELAIN BLACK",
+          "styleClass": "matte-black",
+          "hex": "#1A1A1D",
+          "image": "./assets/swatches/swatch-black.webp",
+          "craft": "电泳哑光涂层 · 耐刮抗指纹",
+          "style": "现代极简 / 工业暗调空间"
+        },
+        {
+          "id": "porcelain-coffee",
+          "name": "瓷泳咖啡",
+          "en": "PORCELAIN COFFEE",
+          "styleClass": "latte",
+          "hex": "#4F3F34",
+          "image": "./assets/swatches/swatch-latte.webp",
+          "craft": "电泳深咖暖调涂层",
+          "style": "中古风格 / 原木混搭空间"
+        },
+        {
+          "id": "porcelain-champagne",
+          "name": "瓷泳香槟",
+          "en": "PORCELAIN CHAMPAGNE",
+          "styleClass": "champagne",
+          "hex": "#D2CCB8",
+          "image": "./assets/swatches/swatch-champagne.webp",
+          "craft": "瓷泳香槟缎面 · 温和柔光",
+          "style": "奶油原木 / 现代暖调家居"
+        },
+        {
+          "id": "deep-grey-brushed",
+          "name": "深空灰拉丝",
+          "en": "SPACE GREY BRUSHED",
+          "styleClass": "brushed",
+          "hex": "#4F5256",
+          "image": "./assets/swatches/swatch-grey.webp",
+          "craft": "金属拉丝肌理 · 细腻冷感光泽",
+          "style": "意式轻奢 / 灰调混凝土空间"
+        }
+      ]
     },
     {
-      "record_id": "reczz28fooUMOL91",
+      "record_id": "rec_hm_23",
       "sku_code": "HM-SL-KTZ",
       "name": "完美系统开拓者",
       "category": "sliding",
       "sub_tag": "转角联动",
       "system_spec": "40 系统",
-      "highlight": "2.2mm 加厚 · 90°无立柱转角推拉",
+      "highlight": "2.2mm 全景 90° 无立柱转角推拉 · 4色可选",
       "cover_image": "./assets/covers/pioneer-40-corner-sliding.webp",
       "detail_images": [
-        "./assets/products/pioneer-40-corner-sliding.webp"
+        "./assets/heroes/pioneer-40-corner-sliding.webp"
       ],
+      "detail_modules": {
+        "heroImage": "./assets/heroes/pioneer-40-corner-sliding.webp",
+        "tagline": "2.2mm 全景 90° 无立柱转角推拉 · 4色可选",
+        "metrics": [
+          {
+            "label": "空间架构",
+            "value": "90° 无立柱转角"
+          },
+          {
+            "label": "型材壁厚",
+            "value": "2.2mm 加厚"
+          },
+          {
+            "label": "可选轨道",
+            "value": "1–6 轨明装 / 预埋"
+          }
+        ],
+        "hardwareCols": 2,
+        "hardwareTitle": "型材与五金配置",
+        "hardwareSub": "精选系统五金配件",
+        "hardware": [
+          {
+            "img": "./assets/parts/part-profile-22-23.webp",
+            "title": "2.2mm 加厚型材",
+            "desc": "稳固抗变形",
+            "bg": "#FFFFFF"
+          },
+          {
+            "img": "./assets/parts/part-handle-18.webp",
+            "title": "同色自粘一字拉手",
+            "desc": "美观 · 简约",
+            "bg": "#F4F4F4"
+          }
+        ],
+        "trackTabs": [
+          {
+            "key": "surface",
+            "label": "明装轨道",
+            "img": "./assets/cads/cad-40-surface-huwei.webp",
+            "note": "明装矮轨 35.7mm · 1–6 轨总宽 46–271mm"
+          },
+          {
+            "key": "embedded",
+            "label": "预埋轨道",
+            "img": "./assets/cads/cad-40-embedded-huwei.webp",
+            "note": "预埋矮轨 34.1mm · 1–6 轨总宽 43.4–268.4mm"
+          }
+        ]
+      },
       "related_sku": null,
       "retail_price": null,
       "dealer_price": null,
       "price_unit": "㎡",
       "status": "active",
-      "sort_order": 130
+      "sort_order": 100,
+      "swatches": [
+        {
+          "id": "supreme-black",
+          "name": "至尊黑",
+          "en": "SUPREME BLACK",
+          "styleClass": "matte-black",
+          "hex": "#17171A",
+          "image": "./assets/swatches/swatch-supreme-black.webp",
+          "craft": "高遮瑕哑黑涂装 · 耐候持久",
+          "style": "全景大跨度转角系统"
+        },
+        {
+          "id": "skin-white",
+          "name": "肌肤白",
+          "en": "SKIN TOUCH WHITE",
+          "styleClass": "champagne",
+          "hex": "#EFECE5",
+          "image": "./assets/swatches/swatch-skin-white.webp",
+          "craft": "仿肤温润柔白涂层",
+          "style": "极简白墙 / 全景联动"
+        },
+        {
+          "id": "cream-grey",
+          "name": "奶油灰",
+          "en": "CREAM GREY",
+          "styleClass": "champagne",
+          "hex": "#CDC2B3",
+          "image": "./assets/swatches/swatch-cream-grey.webp",
+          "craft": "暖调奶茶浅灰哑光",
+          "style": "奶油原木风 / 柔性空间"
+        },
+        {
+          "id": "moonlight-grey",
+          "name": "月光灰",
+          "en": "MOONLIGHT GREY",
+          "styleClass": "brushed",
+          "hex": "#7C807E",
+          "image": "./assets/swatches/swatch-moonlight-grey.webp",
+          "craft": "柔和雾感冷灰涂层",
+          "style": "极简全景隔断空间"
+        }
+      ]
     },
     {
-      "record_id": "reczz28fooUMOLCt",
+      "record_id": "rec_hm_02",
       "sku_code": "HM-SW-5013",
       "name": "萨禾 5013 实心平开",
       "category": "swing",
       "sub_tag": "实心极窄",
       "system_spec": "50 系统",
-      "highlight": "4.0mm 实心 · 米思磁吸锁 · 重型合页",
+      "highlight": "4.0mm 加厚实心 · 米思磁吸锁 · 重型二维合页",
       "cover_image": "./assets/covers/sahe-5013-swing.webp",
       "detail_images": [
-        "./assets/products/sahe-5013-swing.webp"
+        "./assets/heroes/sahe-5013-swing.webp"
       ],
+      "detail_modules": {
+        "heroImage": "./assets/heroes/sahe-5013-swing.webp",
+        "tagline": "4.0mm 加厚实心 · 米思磁吸锁 · 重型二维合页",
+        "metrics": [
+          {
+            "label": "型材壁厚",
+            "value": "4.0mm 加厚"
+          },
+          {
+            "label": "锁具配置",
+            "value": "米思磁吸锁"
+          },
+          {
+            "label": "合页系统",
+            "value": "重型二维合页"
+          }
+        ],
+        "hardwareCols": 3,
+        "hardwareTitle": "型材与五金配置",
+        "hardwareSub": "精选系统五金配件",
+        "hardware": [
+          {
+            "img": "./assets/parts/part-profile-4mm-02.webp",
+            "title": "4.0mm 加厚型材",
+            "desc": "稳固抗变形",
+            "bg": "#FFFFFF"
+          },
+          {
+            "img": "./assets/parts/part-lock-misi.webp",
+            "title": "米思磁吸锁",
+            "desc": "静音 · 简约",
+            "bg": "#F4F4F4"
+          },
+          {
+            "img": "./assets/parts/part-hinge-heavy.webp",
+            "title": "重型二维合页",
+            "desc": "静音 · 超长寿命",
+            "bg": "#F4F4F4"
+          }
+        ],
+        "frameSpecs": [
+          {
+            "name": "外包框",
+            "val": "框宽 3.5 公分 · 占墙 6.3 公分 · 凸出墙面 1.4 公分"
+          },
+          {
+            "name": "内包框",
+            "val": "框宽 2.6 公分 · 占墙 7.2 公分 · 凸出墙面 1.4 公分"
+          },
+          {
+            "name": "不包框",
+            "val": "框宽 1.8 公分 · 占墙 6.9 公分 · 平齐墙面设计"
+          }
+        ],
+        "casingNote": "双包套线：墙厚 220 以内标配一体哑口套，双包套线 2.6 公分（盖墙 1 公分，凸出 1.6 公分）；墙厚超过 220 用常规 2.6 公分套线 + 扣板（盖墙 1 公分，凸出 1.8 公分）。"
+      },
       "related_sku": "HM-SL-5013",
       "retail_price": null,
       "dealer_price": null,
-      "price_unit": "套",
+      "price_unit": "㎡",
       "status": "active",
       "sort_order": 210,
       "swatches": [
@@ -583,6 +1560,7 @@
           "en": "PORCELAIN BLACK",
           "styleClass": "matte-black",
           "hex": "#1A1A1D",
+          "image": "./assets/swatches/swatch-black.webp",
           "craft": "电泳哑光涂层 · 耐刮抗指纹",
           "style": "现代极简 / 工业暗调空间"
         },
@@ -592,6 +1570,7 @@
           "en": "SPACE GREY BRUSHED",
           "styleClass": "brushed",
           "hex": "#4F5256",
+          "image": "./assets/swatches/swatch-grey.webp",
           "craft": "金属拉丝肌理 · 细腻冷感光泽",
           "style": "意式轻奢 / 灰调混凝土空间"
         },
@@ -601,17 +1580,19 @@
           "en": "NANO CHAMPAGNE",
           "styleClass": "champagne",
           "hex": "#CFC9BA",
+          "image": "./assets/swatches/swatch-champagne.webp",
           "craft": "纳米缎面镀层 · 温润柔和反光",
           "style": "奶油极简 / 法式轻奢空间"
         },
         {
           "id": "latte",
           "name": "拿铁咖",
-          "en": "LATTE BRONZE",
+          "en": "LATTE COFFEE",
           "styleClass": "latte",
-          "hex": "#4D3D33",
-          "craft": "低饱和暖棕氟碳 · 柔和高定质感",
-          "style": "侘寂 / 暖意原木住宅"
+          "hex": "#4A3B31",
+          "image": "./assets/swatches/swatch-latte.webp",
+          "craft": "质感氟碳烤漆 · 沉稳暖调",
+          "style": "中古侘寂 / 温润木色家具"
         },
         {
           "id": "walnut",
@@ -619,46 +1600,217 @@
           "en": "SONG WALNUT",
           "styleClass": "woodgrain",
           "hex": "#6E4828",
-          "craft": "立体热转印木纹 · 保留铝材稳定",
-          "style": "宋式美学 / 中古自然风"
+          "image": "./assets/swatches/swatch-walnut.webp",
+          "craft": "立体热转印木纹 · 原木触感",
+          "style": "新中式 / 宋式美学全屋体系"
         }
       ]
     },
     {
-      "record_id": "reczz28fooUMOLH6",
+      "record_id": "rec_hm_03",
       "sku_code": "HM-SW-WB25",
       "name": "微边系列 - 外平内开高定款",
       "category": "swing",
       "sub_tag": "复古/高定",
-      "system_spec": "2.5mm 微边",
-      "highlight": "外平内开极简齐平 · 米思磁吸锁",
+      "system_spec": "2.5mm",
+      "highlight": "2.5mm 极窄微边可视 · 支持外平内开与批灰隐框",
       "cover_image": "./assets/covers/weibian-25-swing.webp",
       "detail_images": [
-        "./assets/products/weibian-25-swing.webp"
+        "./assets/heroes/weibian-25-swing.webp"
       ],
-      "related_sku": null,
+      "detail_modules": {
+        "heroImage": "./assets/heroes/weibian-25-swing.webp",
+        "tagline": "2.5mm 极窄微边可视 · 支持外平内开与批灰隐框",
+        "metrics": [
+          {
+            "label": "可视微边",
+            "value": "2.5mm 高定"
+          },
+          {
+            "label": "型材壁厚",
+            "value": "2.2mm 加厚"
+          },
+          {
+            "label": "安装做法",
+            "value": "外平内开 / 批灰隐框"
+          }
+        ],
+        "cutaways": [
+          {
+            "img": "./assets/cutaways/cutaway-03-a.webp",
+            "title": "外平内开款 · 剖面结构",
+            "desc": "外平内开齐平极简收边"
+          },
+          {
+            "img": "./assets/cutaways/cutaway-03-b.webp",
+            "title": "批灰隐框款 · 剖面结构",
+            "desc": "预埋批灰无框隐形效果"
+          }
+        ],
+        "hardwareCols": 3,
+        "hardwareTitle": "型材与五金配置",
+        "hardwareSub": "精选系统五金配件",
+        "hardware": [
+          {
+            "img": "./assets/parts/part-profile-22-03.webp",
+            "title": "2.2mm 加厚型材",
+            "desc": "稳固抗变形",
+            "bg": "#FFFFFF"
+          },
+          {
+            "img": "./assets/parts/part-lock-misi.webp",
+            "title": "米思磁吸锁",
+            "desc": "静音 · 简约",
+            "bg": "#F4F4F4"
+          },
+          {
+            "img": "./assets/parts/part-hinge-2d.webp",
+            "title": "二维合页",
+            "desc": "静音 · 超长寿命",
+            "bg": "#F4F4F4"
+          }
+        ],
+        "frameSpecs": [
+          {
+            "name": "外包框",
+            "val": "框宽 3.4 公分 · 外包框占墙 6.3 公分"
+          }
+        ],
+        "casingNote": "支持外平内开款与批灰隐框款两种高定做法（2.5mm 极窄微边视觉）。"
+      },
+      "related_sku": "HM-EC-60",
       "retail_price": null,
       "dealer_price": null,
-      "price_unit": "套",
+      "price_unit": "㎡",
       "status": "active",
-      "sort_order": 220
+      "sort_order": 220,
+      "swatches": [
+        {
+          "id": "black",
+          "name": "瓷泳黑",
+          "en": "PORCELAIN BLACK",
+          "styleClass": "matte-black",
+          "hex": "#1A1A1D",
+          "image": "./assets/swatches/swatch-black.webp",
+          "craft": "电泳哑光涂层 · 耐刮抗指纹",
+          "style": "现代极简 / 工业暗调空间"
+        },
+        {
+          "id": "euro-grey",
+          "name": "欧灰拉丝",
+          "en": "EURO GREY BRUSHED",
+          "styleClass": "brushed",
+          "hex": "#8B8E91",
+          "image": "./assets/swatches/swatch-euro-grey.webp",
+          "craft": "欧式浅灰微拉丝氧化质感",
+          "style": "现代高级灰 / 极简隐框"
+        },
+        {
+          "id": "italian-white",
+          "name": "意式白",
+          "en": "ITALIAN WHITE",
+          "styleClass": "champagne",
+          "hex": "#F2F1EE",
+          "image": "./assets/swatches/swatch-italian-white.webp",
+          "craft": "细腻肤感纯白烤漆 · 墙门一体隐框",
+          "style": "极简无主灯 / 墙门齐平"
+        },
+        {
+          "id": "champagne",
+          "name": "纳米香槟金",
+          "en": "NANO CHAMPAGNE",
+          "styleClass": "champagne",
+          "hex": "#CFC9BA",
+          "image": "./assets/swatches/swatch-champagne.webp",
+          "craft": "纳米缎面镀层 · 温润柔和反光",
+          "style": "奶油极简 / 法式轻奢空间"
+        }
+      ]
     },
     {
-      "record_id": "reczz28fooUMOLLI",
+      "record_id": "rec_hm_06",
       "sku_code": "HM-SW-40S12",
       "name": "慕尚 40S12-PRO 平开门",
       "category": "swing",
       "sub_tag": "实心极窄",
       "system_spec": "40 系统",
-      "highlight": "实芯加厚 · 米思磁吸锁 · 7色可选",
+      "highlight": "实心加厚型材 · 3D 剖面 + 包框结构 CAD · 7色可选",
       "cover_image": "./assets/covers/mushang-40s12-pro-swing.webp",
       "detail_images": [
-        "./assets/products/mushang-40s12-pro-swing.webp"
+        "./assets/heroes/mushang-40s12-pro-swing.webp"
       ],
+      "detail_modules": {
+        "heroImage": "./assets/heroes/mushang-40s12-pro-swing.webp",
+        "tagline": "实心加厚型材 · 3D 剖面 + 包框结构 CAD · 7色可选",
+        "metrics": [
+          {
+            "label": "型材规格",
+            "value": "实心加厚型材"
+          },
+          {
+            "label": "可选颜色",
+            "value": "7 种质感色彩"
+          },
+          {
+            "label": "结构详情",
+            "value": "含包框 CAD 详图"
+          }
+        ],
+        "cutaways": [
+          {
+            "img": "./assets/cutaways/cutaway-06.webp",
+            "title": "慕尚 40S12-PRO 门扇剖面结构",
+            "desc": "实心加厚型材与门框紧密搭接"
+          }
+        ],
+        "hardwareCols": 3,
+        "hardwareTitle": "型材与五金配置",
+        "hardwareSub": "精选系统五金配件",
+        "hardware": [
+          {
+            "img": "./assets/parts/part-profile-solid-06.webp",
+            "title": "实心加厚型材",
+            "desc": "稳固抗变形",
+            "bg": "#FFFFFF"
+          },
+          {
+            "img": "./assets/parts/part-lock-misi.webp",
+            "title": "米思磁吸锁",
+            "desc": "静音 · 简约",
+            "bg": "#F4F4F4"
+          },
+          {
+            "img": "./assets/parts/part-hinge-2d.webp",
+            "title": "二维合页",
+            "desc": "静音 · 超长寿命",
+            "bg": "#F4F4F4"
+          }
+        ],
+        "frameSpecs": [
+          {
+            "name": "外包框",
+            "val": "框宽 3.8 公分 · 占墙 3.3 公分 · 凸出墙面 1.5 公分"
+          },
+          {
+            "name": "内包框",
+            "val": "框宽 2.6 公分 · 占墙 4.6 公分 · 凸出墙面 1.4 公分"
+          },
+          {
+            "name": "不包框",
+            "val": "框宽 2.3 公分 · 占墙 4.8 公分"
+          }
+        ],
+        "casingNote": "双包套线：墙厚 220 以内标配一体哑口套，双包套线 2.6 公分（盖墙 1.3 公分，凸出 1.6 公分）；墙厚超过 220 用常规 2.6 公分套线 + 扣板（盖墙 1 公分，凸出 1.8 公分）。",
+        "extraCadImage": {
+          "img": "./assets/cads/cad-06-swing-frames.webp",
+          "title": "包框安装结构 CAD 图纸",
+          "note": "外包框 / 内包框 / 不包框及双包套线截面尺寸"
+        }
+      },
       "related_sku": "HM-SL-40S12",
       "retail_price": null,
       "dealer_price": null,
-      "price_unit": "套",
+      "price_unit": "㎡",
       "status": "active",
       "sort_order": 230,
       "swatches": [
@@ -668,17 +1820,9 @@
           "en": "PORCELAIN BLACK",
           "styleClass": "matte-black",
           "hex": "#1A1A1D",
+          "image": "./assets/swatches/swatch-black.webp",
           "craft": "电泳哑光涂层 · 耐刮抗指纹",
           "style": "现代极简 / 工业暗调空间"
-        },
-        {
-          "id": "grey",
-          "name": "深空灰丝",
-          "en": "SPACE GREY BRUSHED",
-          "styleClass": "brushed",
-          "hex": "#4F5256",
-          "craft": "金属拉丝肌理 · 细腻冷感光泽",
-          "style": "意式轻奢 / 灰调混凝土空间"
         },
         {
           "id": "champagne",
@@ -686,17 +1830,29 @@
           "en": "NANO CHAMPAGNE",
           "styleClass": "champagne",
           "hex": "#CFC9BA",
+          "image": "./assets/swatches/swatch-champagne.webp",
           "craft": "纳米缎面镀层 · 温润柔和反光",
           "style": "奶油极简 / 法式轻奢空间"
         },
         {
           "id": "latte",
           "name": "拿铁咖",
-          "en": "LATTE BRONZE",
+          "en": "LATTE COFFEE",
           "styleClass": "latte",
-          "hex": "#4D3D33",
-          "craft": "低饱和暖棕氟碳 · 柔和高定质感",
-          "style": "侘寂 / 暖意原木住宅"
+          "hex": "#4A3B31",
+          "image": "./assets/swatches/swatch-latte.webp",
+          "craft": "质感氟碳烤漆 · 沉稳暖调",
+          "style": "中古侘寂 / 温润木色家具"
+        },
+        {
+          "id": "deep-grey-brushed",
+          "name": "深空灰拉丝",
+          "en": "SPACE GREY BRUSHED",
+          "styleClass": "brushed",
+          "hex": "#4F5256",
+          "image": "./assets/swatches/swatch-grey.webp",
+          "craft": "金属拉丝肌理 · 细腻冷感光泽",
+          "style": "意式轻奢 / 灰调混凝土空间"
         },
         {
           "id": "walnut",
@@ -704,214 +1860,1545 @@
           "en": "SONG WALNUT",
           "styleClass": "woodgrain",
           "hex": "#6E4828",
-          "craft": "立体热转印木纹 · 保留铝材稳定",
-          "style": "宋式美学 / 中古自然风"
+          "image": "./assets/swatches/swatch-walnut.webp",
+          "craft": "立体热转印木纹 · 原木触感",
+          "style": "新中式 / 宋式美学全屋体系"
+        },
+        {
+          "id": "cherry",
+          "name": "中古樱桃",
+          "en": "VINTAGE CHERRY",
+          "styleClass": "woodgrain",
+          "hex": "#543222",
+          "image": "./assets/swatches/swatch-cherry.webp",
+          "craft": "温润深红棕樱桃木纹",
+          "style": "中古客厅 / 黑胡桃质感混搭"
+        },
+        {
+          "id": "mickey-white",
+          "name": "米奇白",
+          "en": "MICKEY WHITE",
+          "styleClass": "champagne",
+          "hex": "#E3E1DB",
+          "image": "./assets/swatches/swatch-mickey-white.webp",
+          "craft": "柔和暖白哑光涂层",
+          "style": "奶油极简 / 法式白系空间"
         }
       ]
     },
     {
-      "record_id": "reczz28fooUMOLPf",
+      "record_id": "rec_hm_16",
       "sku_code": "HM-SW-5014",
       "name": "5014 实心平开",
       "category": "swing",
       "sub_tag": "实心极窄",
       "system_spec": "50 系统",
-      "highlight": "2.2mm 加厚 · 磁吸静音锁 · 重型二维合页",
+      "highlight": "2.2mm 实心极窄框 · 磁吸锁 + 重型二维合页 · 5色",
       "cover_image": "./assets/covers/system-5014-solid-swing.webp",
       "detail_images": [
-        "./assets/products/system-5014-solid-swing.webp"
+        "./assets/heroes/system-5014-solid-swing.webp"
       ],
-      "related_sku": "HM-SL-4514",
+      "detail_modules": {
+        "heroImage": "./assets/heroes/system-5014-solid-swing.webp",
+        "tagline": "2.2mm 实心极窄框 · 磁吸锁 + 重型二维合页 · 5色",
+        "metrics": [
+          {
+            "label": "型材壁厚",
+            "value": "2.2mm 加厚"
+          },
+          {
+            "label": "锁具配置",
+            "value": "磁吸静音锁"
+          },
+          {
+            "label": "承重合页",
+            "value": "重型二维合页"
+          }
+        ],
+        "hardwareCols": 3,
+        "hardwareTitle": "型材与五金配置",
+        "hardwareSub": "精选系统五金配件",
+        "hardware": [
+          {
+            "img": "./assets/parts/part-profile-22-16.webp",
+            "title": "2.2mm 加厚型材",
+            "desc": "稳固抗变形",
+            "bg": "#FFFFFF"
+          },
+          {
+            "img": "./assets/parts/part-lock-mag-black.webp",
+            "title": "磁吸锁",
+            "desc": "静音 · 简约",
+            "bg": "#F4F4F4"
+          },
+          {
+            "img": "./assets/parts/part-hinge-heavy.webp",
+            "title": "重型二维合页",
+            "desc": "静音 · 超长寿命",
+            "bg": "#F4F4F4"
+          }
+        ],
+        "frameSpecs": [
+          {
+            "name": "外包框",
+            "val": "框宽 3.5 公分 · 占墙 5.5 公分 · 凸出墙面 1.4 公分"
+          },
+          {
+            "name": "内包框",
+            "val": "框宽 2.6 公分 · 占墙 7.2 公分 · 凸出墙面 1.4 公分"
+          },
+          {
+            "name": "不包框",
+            "val": "框宽 1.8 公分 · 占墙 6.9 公分"
+          }
+        ],
+        "casingNote": "双包套线：墙厚 220 以内标配一体哑口套，双包套线 2.6 公分（盖墙 1 公分，凸出 1.6 公分）；墙厚超过 220 用常规 2.6 公分套线 + 扣板（盖墙 1 公分，凸出 1.8 公分）。"
+      },
+      "related_sku": null,
       "retail_price": null,
       "dealer_price": null,
-      "price_unit": "套",
+      "price_unit": "㎡",
       "status": "active",
-      "sort_order": 240
+      "sort_order": 240,
+      "swatches": [
+        {
+          "id": "black",
+          "name": "瓷泳黑",
+          "en": "PORCELAIN BLACK",
+          "styleClass": "matte-black",
+          "hex": "#1A1A1D",
+          "image": "./assets/swatches/swatch-black.webp",
+          "craft": "电泳哑光涂层 · 耐刮抗指纹",
+          "style": "现代极简 / 工业暗调空间"
+        },
+        {
+          "id": "italian-white",
+          "name": "意式白",
+          "en": "ITALIAN WHITE",
+          "styleClass": "champagne",
+          "hex": "#F2F1EE",
+          "image": "./assets/swatches/swatch-italian-white.webp",
+          "craft": "细腻肤感纯白烤漆 · 墙门一体隐框",
+          "style": "极简无主灯 / 墙门齐平"
+        },
+        {
+          "id": "champagne",
+          "name": "纳米香槟金",
+          "en": "NANO CHAMPAGNE",
+          "styleClass": "champagne",
+          "hex": "#CFC9BA",
+          "image": "./assets/swatches/swatch-champagne.webp",
+          "craft": "纳米缎面镀层 · 温润柔和反光",
+          "style": "奶油极简 / 法式轻奢空间"
+        },
+        {
+          "id": "euro-grey",
+          "name": "欧灰拉丝",
+          "en": "EURO GREY BRUSHED",
+          "styleClass": "brushed",
+          "hex": "#8B8E91",
+          "image": "./assets/swatches/swatch-euro-grey.webp",
+          "craft": "欧式浅灰微拉丝氧化质感",
+          "style": "现代高级灰 / 极简隐框"
+        },
+        {
+          "id": "nano-grey",
+          "name": "纳米雅灰",
+          "en": "NANO SLATE GREY",
+          "styleClass": "brushed",
+          "hex": "#5D656D",
+          "image": "./assets/swatches/swatch-nano-grey.webp",
+          "craft": "纳米蓝调雅灰 · 防指纹涂层",
+          "style": "现代简约 / 卫浴厨房隔断"
+        }
+      ]
     },
     {
-      "record_id": "reczz28fooUMOLUL",
+      "record_id": "rec_hm_17",
       "sku_code": "HM-SW-4012",
       "name": "4012 单玻实心平开",
       "category": "swing",
       "sub_tag": "实心极窄",
       "system_spec": "40 系统",
-      "highlight": "实芯加厚 · 天地铰链 · 适配卫浴/干湿区",
+      "highlight": "实芯极简平开 · 天地铰链无可见合页 · 5色可选",
       "cover_image": "./assets/covers/system-4012-single-swing.webp",
       "detail_images": [
-        "./assets/products/system-4012-single-swing.webp"
+        "./assets/heroes/system-4012-single-swing.webp"
       ],
+      "detail_modules": {
+        "heroImage": "./assets/heroes/system-4012-single-swing.webp",
+        "tagline": "实芯极简平开 · 天地铰链无可见合页 · 5色可选",
+        "metrics": [
+          {
+            "label": "结构配置",
+            "value": "实芯加厚型材"
+          },
+          {
+            "label": "铰链工艺",
+            "value": "隐形天地铰链"
+          },
+          {
+            "label": "可选颜色",
+            "value": "5 种经典色"
+          }
+        ],
+        "hardwareCols": 3,
+        "hardwareTitle": "型材与五金配置",
+        "hardwareSub": "精选系统五金配件",
+        "hardware": [
+          {
+            "img": "./assets/parts/part-profile-solid-17.webp",
+            "title": "实芯加厚型材",
+            "desc": "稳固抗变形",
+            "bg": "#FFFFFF"
+          },
+          {
+            "img": "./assets/parts/part-lock-misi.webp",
+            "title": "米思磁吸锁",
+            "desc": "静音 · 简约",
+            "bg": "#F4F4F4"
+          },
+          {
+            "img": "./assets/parts/part-hinge-heaven.webp",
+            "title": "天地铰链",
+            "desc": "静音 · 超长寿命",
+            "bg": "#F4F4F4"
+          }
+        ],
+        "frameSpecs": [
+          {
+            "name": "外包框",
+            "val": "框宽 3.4 公分 · 占墙 6 公分 · 凸出墙面 1.2 公分"
+          },
+          {
+            "name": "内包框",
+            "val": "框宽 2.6 公分 · 占墙 4.8 公分 · 凸出墙面 1.6 公分"
+          },
+          {
+            "name": "不包框",
+            "val": "框宽 2 公分 · 占墙 6.8 公分"
+          }
+        ],
+        "casingNote": "双包套线：2.6 公分套线盖墙 1.5 公分。"
+      },
       "related_sku": null,
       "retail_price": null,
       "dealer_price": null,
-      "price_unit": "套",
+      "price_unit": "㎡",
       "status": "active",
-      "sort_order": 250
+      "sort_order": 250,
+      "swatches": [
+        {
+          "id": "black",
+          "name": "瓷泳黑",
+          "en": "PORCELAIN BLACK",
+          "styleClass": "matte-black",
+          "hex": "#1A1A1D",
+          "image": "./assets/swatches/swatch-black.webp",
+          "craft": "电泳哑光涂层 · 耐刮抗指纹",
+          "style": "现代极简 / 工业暗调空间"
+        },
+        {
+          "id": "italian-white",
+          "name": "意式白",
+          "en": "ITALIAN WHITE",
+          "styleClass": "champagne",
+          "hex": "#F2F1EE",
+          "image": "./assets/swatches/swatch-italian-white.webp",
+          "craft": "细腻肤感纯白烤漆 · 墙门一体隐框",
+          "style": "极简无主灯 / 墙门齐平"
+        },
+        {
+          "id": "euro-grey",
+          "name": "欧灰拉丝",
+          "en": "EURO GREY BRUSHED",
+          "styleClass": "brushed",
+          "hex": "#8B8E91",
+          "image": "./assets/swatches/swatch-euro-grey.webp",
+          "craft": "欧式浅灰微拉丝氧化质感",
+          "style": "现代高级灰 / 极简隐框"
+        },
+        {
+          "id": "nebula-coffee",
+          "name": "星云咖",
+          "en": "NEBULA COFFEE",
+          "styleClass": "latte",
+          "hex": "#8B8477",
+          "image": "./assets/swatches/swatch-nebula-coffee.webp",
+          "craft": "微哑浅灰咖调 · 莫兰迪柔色",
+          "style": "法式 / 侘寂软装空间"
+        },
+        {
+          "id": "duke-grey",
+          "name": "名仕灰",
+          "en": "DUKE GREY",
+          "styleClass": "brushed",
+          "hex": "#727574",
+          "image": "./assets/swatches/swatch-duke-grey.webp",
+          "craft": "经典高定灰调涂层",
+          "style": "现代简洁厨卫 / 书房门"
+        }
+      ]
     },
     {
-      "record_id": "reczz28fooUMOLYs",
-      "sku_code": "HM-SW-4013",
-      "name": "4013 莫兰迪系列",
-      "category": "swing",
-      "sub_tag": "复古/高定",
-      "system_spec": "40 系统",
-      "highlight": "2.0mm 加厚 · 12色莫兰迪高定美学",
-      "cover_image": "./assets/covers/morandi-4013-swing.webp",
-      "detail_images": [
-        "./assets/products/morandi-4013-swing.webp"
-      ],
-      "related_sku": "HM-SW-4013R",
-      "retail_price": null,
-      "dealer_price": null,
-      "price_unit": "套",
-      "status": "active",
-      "sort_order": 260
-    },
-    {
-      "record_id": "reczz28fooUMOLca",
-      "sku_code": "HM-SW-4013R",
-      "name": "4013 莫兰迪系列 - 复古",
-      "category": "swing",
-      "sub_tag": "复古/高定",
-      "system_spec": "40 系统",
-      "highlight": "法式拱形格栅 · 南瓜锁/分体锁定制",
-      "cover_image": "./assets/covers/morandi-4013-retro-swing.webp",
-      "detail_images": [
-        "./assets/products/morandi-4013-retro-swing.webp"
-      ],
-      "related_sku": "HM-SW-4013",
-      "retail_price": null,
-      "dealer_price": null,
-      "price_unit": "套",
-      "status": "active",
-      "sort_order": 270
-    },
-    {
-      "record_id": "reczz28fooUMOLgx",
+      "record_id": "rec_hm_24",
       "sku_code": "HM-SW-QZH",
       "name": "驱逐号平开",
       "category": "swing",
       "sub_tag": "实心极窄",
       "system_spec": "40 系统",
-      "highlight": "2.0mm 加厚型材 · 米思磁吸锁 · 4色",
+      "highlight": "2.0mm 加厚型材 · 米思磁吸锁 · 4款现代高定色",
       "cover_image": "./assets/covers/quzhuhao-40-swing.webp",
       "detail_images": [
-        "./assets/products/quzhuhao-40-swing.webp"
+        "./assets/heroes/quzhuhao-40-swing.webp"
       ],
+      "detail_modules": {
+        "heroImage": "./assets/heroes/quzhuhao-40-swing.webp",
+        "tagline": "2.0mm 加厚型材 · 米思磁吸锁 · 4款现代高定色",
+        "metrics": [
+          {
+            "label": "型材壁厚",
+            "value": "2.0mm 加厚"
+          },
+          {
+            "label": "锁具配置",
+            "value": "米思磁吸锁"
+          },
+          {
+            "label": "可选颜色",
+            "value": "至尊黑等 4 色"
+          }
+        ],
+        "hardwareCols": 3,
+        "hardwareTitle": "型材与五金配置",
+        "hardwareSub": "精选系统五金配件",
+        "hardware": [
+          {
+            "img": "./assets/parts/part-profile-20-24.webp",
+            "title": "2.0mm 加厚型材",
+            "desc": "稳固抗变形",
+            "bg": "#FFFFFF"
+          },
+          {
+            "img": "./assets/parts/part-lock-misi.webp",
+            "title": "米思磁吸锁",
+            "desc": "静音 · 简约",
+            "bg": "#F4F4F4"
+          },
+          {
+            "img": "./assets/parts/part-hinge-2d.webp",
+            "title": "二维合页",
+            "desc": "静音 · 超长寿命",
+            "bg": "#F4F4F4"
+          }
+        ],
+        "frameSpecs": [
+          {
+            "name": "外包框",
+            "val": "框宽 3.5 公分（盖墙 1.1 公分）· 占墙 6.2 公分 · 凸出墙面 0.8 公分"
+          },
+          {
+            "name": "内包框",
+            "val": "框宽 3.5 公分 · 占墙 4.8 公分 · 凸出墙面 1.3 公分"
+          },
+          {
+            "name": "不包框",
+            "val": "框宽 2.2 公分 · 占墙 7 公分"
+          }
+        ],
+        "casingNote": "双包套线：3.5 公分套线盖墙 2.2 公分；5 公分套线盖墙 3.5 公分。"
+      },
       "related_sku": null,
       "retail_price": null,
       "dealer_price": null,
-      "price_unit": "套",
+      "price_unit": "㎡",
       "status": "active",
-      "sort_order": 280
+      "sort_order": 260,
+      "swatches": [
+        {
+          "id": "supreme-black",
+          "name": "至尊黑",
+          "en": "SUPREME BLACK",
+          "styleClass": "matte-black",
+          "hex": "#17171A",
+          "image": "./assets/swatches/swatch-supreme-black.webp",
+          "craft": "高遮瑕哑黑涂装 · 耐候持久",
+          "style": "全景大跨度转角系统"
+        },
+        {
+          "id": "skin-white",
+          "name": "肌肤白",
+          "en": "SKIN TOUCH WHITE",
+          "styleClass": "champagne",
+          "hex": "#EFECE5",
+          "image": "./assets/swatches/swatch-skin-white.webp",
+          "craft": "仿肤温润柔白涂层",
+          "style": "极简白墙 / 全景联动"
+        },
+        {
+          "id": "cream-grey",
+          "name": "奶油灰",
+          "en": "CREAM GREY",
+          "styleClass": "champagne",
+          "hex": "#CDC2B3",
+          "image": "./assets/swatches/swatch-cream-grey.webp",
+          "craft": "暖调奶茶浅灰哑光",
+          "style": "奶油原木风 / 柔性空间"
+        },
+        {
+          "id": "moonlight-grey",
+          "name": "月光灰",
+          "en": "MOONLIGHT GREY",
+          "styleClass": "brushed",
+          "hex": "#7C807E",
+          "image": "./assets/swatches/swatch-moonlight-grey.webp",
+          "craft": "柔和雾感冷灰涂层",
+          "style": "极简全景隔断空间"
+        }
+      ]
     },
     {
-      "record_id": "reczz28fooUMOLlT",
+      "record_id": "rec_hm_08",
       "sku_code": "HM-SW-50FS",
       "name": "50 中空全屏平开",
       "category": "swing",
       "sub_tag": "中空静音",
       "system_spec": "50 系统",
-      "highlight": "2.2mm 加厚 · 中空全屏通透静音",
+      "highlight": "50 中空全屏双玻 · 3D 剖面结构 · 极简磁吸静音",
       "cover_image": "./assets/covers/system-50-hollow-fullscreen-swing.webp",
       "detail_images": [
-        "./assets/products/system-50-hollow-fullscreen-swing.webp"
+        "./assets/heroes/system-50-hollow-fullscreen-swing.webp"
       ],
+      "detail_modules": {
+        "heroImage": "./assets/heroes/system-50-hollow-fullscreen-swing.webp",
+        "tagline": "50 中空全屏双玻 · 3D 剖面结构 · 极简磁吸静音",
+        "metrics": [
+          {
+            "label": "门扇工艺",
+            "value": "50 中空全屏"
+          },
+          {
+            "label": "静音锁具",
+            "value": "静音磁吸锁"
+          },
+          {
+            "label": "合页系统",
+            "value": "二维隐形合页"
+          }
+        ],
+        "cutaways": [
+          {
+            "img": "./assets/cutaways/cutaway-08.webp",
+            "title": "50 中空全屏 3D 剖面结构",
+            "desc": "全景双玻与窄边铝框一体融合"
+          }
+        ],
+        "hardwareCols": 2,
+        "hardwareTitle": "精工五金配置",
+        "hardwareSub": "精选系统五金配件",
+        "hardware": [
+          {
+            "img": "./assets/parts/part-lock-glass-08.webp",
+            "title": "静音锁",
+            "desc": "静音 · 简约",
+            "bg": "#F4F4F4"
+          },
+          {
+            "img": "./assets/parts/part-hinge-2d.webp",
+            "title": "二维合页",
+            "desc": "静音 · 超长寿命",
+            "bg": "#F4F4F4"
+          }
+        ],
+        "frameSpecs": [
+          {
+            "name": "外包框",
+            "val": "框宽 3.5 公分 · 占墙 5.5 公分 · 凸出墙面 1.4 公分"
+          },
+          {
+            "name": "内包框",
+            "val": "框宽 2.6 公分 · 占墙 7.2 公分 · 凸出墙面 1.4 公分"
+          },
+          {
+            "name": "不包框",
+            "val": "框宽 1.8 公分 · 占墙 6.9 公分"
+          }
+        ],
+        "casingNote": "双包套线：墙厚 220 以内标配一体哑口套，双包套线 2.6 公分（盖墙 1 公分，凸出 1.6 公分）；墙厚超过 220 用常规 2.6 公分套线 + 扣板（盖墙 1 公分，凸出 1.8 公分）。"
+      },
       "related_sku": "HM-SL-45FS",
       "retail_price": null,
       "dealer_price": null,
-      "price_unit": "套",
+      "price_unit": "㎡",
       "status": "active",
-      "sort_order": 290
+      "sort_order": 270,
+      "swatches": [
+        {
+          "id": "black",
+          "name": "瓷泳黑",
+          "en": "PORCELAIN BLACK",
+          "styleClass": "matte-black",
+          "hex": "#1A1A1D",
+          "image": "./assets/swatches/swatch-black.webp",
+          "craft": "电泳哑光涂层 · 耐刮抗指纹",
+          "style": "现代极简 / 工业暗调空间"
+        },
+        {
+          "id": "euro-grey",
+          "name": "欧灰拉丝",
+          "en": "EURO GREY BRUSHED",
+          "styleClass": "brushed",
+          "hex": "#8B8E91",
+          "image": "./assets/swatches/swatch-euro-grey.webp",
+          "craft": "欧式浅灰微拉丝氧化质感",
+          "style": "现代高级灰 / 极简隐框"
+        }
+      ]
     },
     {
-      "record_id": "reczz28fooUMOLq0",
+      "record_id": "rec_hm_10",
       "sku_code": "HM-SW-4020",
       "name": "4020 中空平开",
       "category": "swing",
       "sub_tag": "中空静音",
       "system_spec": "40 系统",
-      "highlight": "2.2mm 加厚 · 中空隔音 · 磁吸锁",
+      "highlight": "2.2mm 中空双层钢化 · 磁吸静音锁 · 4色可选",
       "cover_image": "./assets/covers/system-4020-hollow-swing.webp",
       "detail_images": [
-        "./assets/products/system-4020-hollow-swing.webp"
+        "./assets/heroes/system-4020-hollow-swing.webp"
       ],
+      "detail_modules": {
+        "heroImage": "./assets/heroes/system-4020-hollow-swing.webp",
+        "tagline": "2.2mm 中空双层钢化 · 磁吸静音锁 · 4色可选",
+        "metrics": [
+          {
+            "label": "型材壁厚",
+            "value": "2.2mm 中空"
+          },
+          {
+            "label": "锁具配置",
+            "value": "磁吸静音锁"
+          },
+          {
+            "label": "可选颜色",
+            "value": "4 种经典色彩"
+          }
+        ],
+        "hardwareCols": 3,
+        "hardwareTitle": "型材与五金配置",
+        "hardwareSub": "精选系统五金配件",
+        "hardware": [
+          {
+            "img": "./assets/parts/part-profile-22-10.webp",
+            "title": "2.2mm 加厚型材",
+            "desc": "稳固抗变形",
+            "bg": "#FFFFFF"
+          },
+          {
+            "img": "./assets/parts/part-lock-mag-black.webp",
+            "title": "磁吸锁",
+            "desc": "静音 · 简约",
+            "bg": "#F4F4F4"
+          },
+          {
+            "img": "./assets/parts/part-hinge-2d.webp",
+            "title": "二维合页",
+            "desc": "静音 · 超长寿命",
+            "bg": "#F4F4F4"
+          }
+        ],
+        "frameSpecs": [
+          {
+            "name": "外包框",
+            "val": "框宽 3.4 公分 · 占墙 6 公分 · 凸出墙面 1.2 公分"
+          },
+          {
+            "name": "内包框",
+            "val": "框宽 2.6 公分 · 占墙 4.8 公分 · 凸出墙面 1.6 公分"
+          },
+          {
+            "name": "不包框",
+            "val": "框宽 2 公分 · 占墙 6.8 公分"
+          }
+        ],
+        "casingNote": "双包套线：2.6 公分套线盖墙 1.5 公分。"
+      },
       "related_sku": "HM-SL-4520",
       "retail_price": null,
       "dealer_price": null,
-      "price_unit": "套",
+      "price_unit": "㎡",
       "status": "active",
-      "sort_order": 300
+      "sort_order": 280,
+      "swatches": [
+        {
+          "id": "black",
+          "name": "瓷泳黑",
+          "en": "PORCELAIN BLACK",
+          "styleClass": "matte-black",
+          "hex": "#1A1A1D",
+          "image": "./assets/swatches/swatch-black.webp",
+          "craft": "电泳哑光涂层 · 耐刮抗指纹",
+          "style": "现代极简 / 工业暗调空间"
+        },
+        {
+          "id": "champagne",
+          "name": "纳米香槟金",
+          "en": "NANO CHAMPAGNE",
+          "styleClass": "champagne",
+          "hex": "#CFC9BA",
+          "image": "./assets/swatches/swatch-champagne.webp",
+          "craft": "纳米缎面镀层 · 温润柔和反光",
+          "style": "奶油极简 / 法式轻奢空间"
+        },
+        {
+          "id": "euro-grey",
+          "name": "欧灰拉丝",
+          "en": "EURO GREY BRUSHED",
+          "styleClass": "brushed",
+          "hex": "#8B8E91",
+          "image": "./assets/swatches/swatch-euro-grey.webp",
+          "craft": "欧式浅灰微拉丝氧化质感",
+          "style": "现代高级灰 / 极简隐框"
+        },
+        {
+          "id": "nano-grey",
+          "name": "纳米雅灰",
+          "en": "NANO SLATE GREY",
+          "styleClass": "brushed",
+          "hex": "#5D656D",
+          "image": "./assets/swatches/swatch-nano-grey.webp",
+          "craft": "纳米蓝调雅灰 · 防指纹涂层",
+          "style": "现代简约 / 卫浴厨房隔断"
+        }
+      ]
     },
     {
-      "record_id": "reczz28fooUMOLuM",
+      "record_id": "rec_hm_12",
       "sku_code": "HM-SW-4020A",
       "name": "雅木 4020A 中空平开",
       "category": "swing",
       "sub_tag": "中空静音",
       "system_spec": "40 系统",
-      "highlight": "2.2mm 加厚 · 6款雅木肌理 · 静音锁",
+      "highlight": "2.2mm 立体木纹中空 · 静音磁吸锁 · 6色可选",
       "cover_image": "./assets/covers/yamu-4020a-hollow-swing.webp",
       "detail_images": [
-        "./assets/products/yamu-4020a-hollow-swing.webp"
+        "./assets/heroes/yamu-4020a-hollow-swing.webp"
       ],
+      "detail_modules": {
+        "heroImage": "./assets/heroes/yamu-4020a-hollow-swing.webp",
+        "tagline": "2.2mm 立体木纹中空 · 静音磁吸锁 · 6色可选",
+        "metrics": [
+          {
+            "label": "型材壁厚",
+            "value": "2.2mm 木纹中空"
+          },
+          {
+            "label": "表面工艺",
+            "value": "立体木纹 + 纯色"
+          },
+          {
+            "label": "可选颜色",
+            "value": "6 种高定色调"
+          }
+        ],
+        "hardwareCols": 3,
+        "hardwareTitle": "型材与五金配置",
+        "hardwareSub": "精选系统五金配件",
+        "hardware": [
+          {
+            "img": "./assets/parts/part-profile-yamu.webp",
+            "title": "2.2mm 加厚型材",
+            "desc": "稳固抗变形",
+            "bg": "#FFFFFF"
+          },
+          {
+            "img": "./assets/parts/part-lock-mag-black.webp",
+            "title": "静音锁",
+            "desc": "静音 · 简约",
+            "bg": "#F4F4F4"
+          },
+          {
+            "img": "./assets/parts/part-hinge-2d.webp",
+            "title": "二维合页",
+            "desc": "静音 · 超长寿命",
+            "bg": "#F4F4F4"
+          }
+        ],
+        "frameSpecs": [
+          {
+            "name": "外包框",
+            "val": "框宽 3.5 公分（盖墙 1.1 公分）· 占墙 6.2 公分 · 凸出墙面 0.8 公分"
+          },
+          {
+            "name": "内包框",
+            "val": "框宽 3.5 公分 · 占墙 4.8 公分 · 凸出墙面 1.3 公分"
+          },
+          {
+            "name": "不包框",
+            "val": "框宽 2.2 公分 · 占墙 7 公分"
+          }
+        ],
+        "casingNote": "双包套线：3.5 公分套线盖墙 2.2 公分；5 公分套线盖墙 3.5 公分。"
+      },
       "related_sku": "HM-SL-4020A",
       "retail_price": null,
       "dealer_price": null,
-      "price_unit": "套",
+      "price_unit": "㎡",
       "status": "active",
-      "sort_order": 310
+      "sort_order": 290,
+      "swatches": [
+        {
+          "id": "fine-black",
+          "name": "精瓷黑",
+          "en": "FINE PORCELAIN BLACK",
+          "styleClass": "matte-black",
+          "hex": "#18181B",
+          "image": "./assets/swatches/swatch-fine-black.webp",
+          "craft": "精细瓷泳黑漆 · 丝滑哑光",
+          "style": "极简黑白灰 / 客厅通透隔断"
+        },
+        {
+          "id": "rosewood",
+          "name": "宋式花梨木",
+          "en": "SONG ROSEWOOD",
+          "styleClass": "woodgrain",
+          "hex": "#7D5437",
+          "image": "./assets/swatches/swatch-rosewood.webp",
+          "craft": "细腻暖黄棕花梨木纹理",
+          "style": "宋式雅致 / 原木全屋体系"
+        },
+        {
+          "id": "will-walnut",
+          "name": "威尔胡桃木",
+          "en": "WEIER WALNUT",
+          "styleClass": "woodgrain",
+          "hex": "#853F23",
+          "image": "./assets/swatches/swatch-will-walnut.webp",
+          "craft": "浓郁赤褐胡桃木肌理",
+          "style": "复古高定 / 美式轻奢"
+        },
+        {
+          "id": "smoked-walnut",
+          "name": "烟熏胡桃木",
+          "en": "SMOKED WALNUT",
+          "styleClass": "woodgrain",
+          "hex": "#4E4139",
+          "image": "./assets/swatches/swatch-smoked-walnut.webp",
+          "craft": "深沉烟熏炭黑木纹肌理",
+          "style": "深调意式 / 高定原木风"
+        },
+        {
+          "id": "burberry-grey",
+          "name": "巴宝莉灰",
+          "en": "BURBERRY GREY",
+          "styleClass": "champagne",
+          "hex": "#C8C6BF",
+          "image": "./assets/swatches/swatch-burberry-grey.webp",
+          "craft": "高雅浅暖米灰 · 低饱和丝光",
+          "style": "莫兰迪极简 / 柔和卫浴卧房"
+        },
+        {
+          "id": "moon-coffee",
+          "name": "月瓷咖",
+          "en": "MOON COFFEE",
+          "styleClass": "latte",
+          "hex": "#4C3E31",
+          "image": "./assets/swatches/swatch-moon-coffee.webp",
+          "craft": "温润月瓷棕咖烤漆表面",
+          "style": "复古轻奢 / 格调书房"
+        }
+      ]
     },
     {
-      "record_id": "reczz28fooUMOLyZ",
+      "record_id": "rec_hm_14",
       "sku_code": "HM-SW-4015E",
       "name": "4015E 多腔体平开门",
       "category": "swing",
       "sub_tag": "中空静音",
       "system_spec": "40 系统",
-      "highlight": "2.2mm 多腔体 · 米思磁吸锁 · 二维合页",
+      "highlight": "2.2mm 多腔体中空 · 米思磁吸锁 · 4色可选",
       "cover_image": "./assets/covers/system-4015e-swing.webp",
       "detail_images": [
-        "./assets/products/system-4015e-swing.webp"
+        "./assets/heroes/system-4015e-swing.webp"
       ],
+      "detail_modules": {
+        "heroImage": "./assets/heroes/system-4015e-swing.webp",
+        "tagline": "2.2mm 多腔体中空 · 米思磁吸锁 · 4色可选",
+        "metrics": [
+          {
+            "label": "型材壁厚",
+            "value": "2.2mm 多腔体"
+          },
+          {
+            "label": "锁具配置",
+            "value": "米思磁吸锁"
+          },
+          {
+            "label": "可选颜色",
+            "value": "4 种瓷泳/拉丝"
+          }
+        ],
+        "hardwareCols": 3,
+        "hardwareTitle": "型材与五金配置",
+        "hardwareSub": "精选系统五金配件",
+        "hardware": [
+          {
+            "img": "./assets/parts/part-profile-22-14.webp",
+            "title": "2.2mm 加厚型材",
+            "desc": "稳固抗变形",
+            "bg": "#FFFFFF"
+          },
+          {
+            "img": "./assets/parts/part-lock-misi.webp",
+            "title": "米思磁吸锁",
+            "desc": "静音 · 简约",
+            "bg": "#F4F4F4"
+          },
+          {
+            "img": "./assets/parts/part-hinge-2d.webp",
+            "title": "二维合页",
+            "desc": "静音 · 超长寿命",
+            "bg": "#F4F4F4"
+          }
+        ],
+        "frameSpecs": [
+          {
+            "name": "外包框",
+            "val": "框宽 3.8 公分 · 占墙 3.3 公分 · 凸出墙面 1.5 公分"
+          },
+          {
+            "name": "内包框",
+            "val": "框宽 2.6 公分 · 占墙 4.6 公分 · 凸出墙面 1.4 公分"
+          },
+          {
+            "name": "不包框",
+            "val": "框宽 2.3 公分 · 占墙 4.8 公分"
+          }
+        ],
+        "casingNote": "双包套线：墙厚 220 以内标配一体哑口套，双包套线 2.6 公分（盖墙 1.3 公分，凸出 1.6 公分）；墙厚超过 220 用常规 2.6 公分套线 + 扣板（盖墙 1 公分，凸出 1.8 公分）。"
+      },
       "related_sku": "HM-SL-4015E",
       "retail_price": null,
       "dealer_price": null,
-      "price_unit": "套",
+      "price_unit": "㎡",
       "status": "active",
-      "sort_order": 320
+      "sort_order": 300,
+      "swatches": [
+        {
+          "id": "black",
+          "name": "瓷泳黑",
+          "en": "PORCELAIN BLACK",
+          "styleClass": "matte-black",
+          "hex": "#1A1A1D",
+          "image": "./assets/swatches/swatch-black.webp",
+          "craft": "电泳哑光涂层 · 耐刮抗指纹",
+          "style": "现代极简 / 工业暗调空间"
+        },
+        {
+          "id": "porcelain-coffee",
+          "name": "瓷泳咖啡",
+          "en": "PORCELAIN COFFEE",
+          "styleClass": "latte",
+          "hex": "#4F3F34",
+          "image": "./assets/swatches/swatch-latte.webp",
+          "craft": "电泳深咖暖调涂层",
+          "style": "中古风格 / 原木混搭空间"
+        },
+        {
+          "id": "porcelain-champagne",
+          "name": "瓷泳香槟",
+          "en": "PORCELAIN CHAMPAGNE",
+          "styleClass": "champagne",
+          "hex": "#D2CCB8",
+          "image": "./assets/swatches/swatch-champagne.webp",
+          "craft": "瓷泳香槟缎面 · 温和柔光",
+          "style": "奶油原木 / 现代暖调家居"
+        },
+        {
+          "id": "deep-grey-brushed",
+          "name": "深空灰拉丝",
+          "en": "SPACE GREY BRUSHED",
+          "styleClass": "brushed",
+          "hex": "#4F5256",
+          "image": "./assets/swatches/swatch-grey.webp",
+          "craft": "金属拉丝肌理 · 细腻冷感光泽",
+          "style": "意式轻奢 / 灰调混凝土空间"
+        }
+      ]
     },
     {
-      "record_id": "reczz28fooUMOM4D",
+      "record_id": "rec_hm_22",
       "sku_code": "HM-SW-53JG",
       "name": "53 极光平开",
       "category": "swing",
       "sub_tag": "中空静音",
       "system_spec": "40 系统",
-      "highlight": "2.2mm 加厚 · 7色可选 · 极光静音系统",
+      "highlight": "2.2mm 加厚型材 · 与极光推拉同框配套 · 7色可选",
       "cover_image": "./assets/covers/aurora-53-swing.webp",
       "detail_images": [
-        "./assets/products/aurora-53-swing.webp"
+        "./assets/heroes/aurora-53-swing.webp"
       ],
+      "detail_modules": {
+        "heroImage": "./assets/heroes/aurora-53-swing.webp",
+        "tagline": "2.2mm 加厚型材 · 与极光推拉同框配套 · 7色可选",
+        "metrics": [
+          {
+            "label": "型材壁厚",
+            "value": "2.2mm 加厚"
+          },
+          {
+            "label": "可选颜色",
+            "value": "7 种经典色"
+          },
+          {
+            "label": "系统配套",
+            "value": "配 53 极光推拉"
+          }
+        ],
+        "hardwareCols": 3,
+        "hardwareTitle": "型材与五金配置",
+        "hardwareSub": "精选系统五金配件",
+        "hardware": [
+          {
+            "img": "./assets/parts/part-profile-22-21.webp",
+            "title": "2.2mm 加厚型材",
+            "desc": "稳固抗变形",
+            "bg": "#FFFFFF"
+          },
+          {
+            "img": "./assets/parts/part-lock-mag-22.webp",
+            "title": "磁吸锁",
+            "desc": "静音 · 简约",
+            "bg": "#F4F4F4"
+          },
+          {
+            "img": "./assets/parts/part-hinge-2d.webp",
+            "title": "二维合页",
+            "desc": "静音 · 超长寿命",
+            "bg": "#F4F4F4"
+          }
+        ],
+        "frameSpecs": [
+          {
+            "name": "外包框",
+            "val": "框宽 3.5 公分（盖墙 1.1 公分）· 占墙 6.2 公分 · 凸出墙面 0.8 公分"
+          },
+          {
+            "name": "内包框",
+            "val": "框宽 3.5 公分 · 占墙 4.8 公分 · 凸出墙面 1.3 公分"
+          },
+          {
+            "name": "不包框",
+            "val": "框宽 2.2 公分 · 占墙 7 公分"
+          }
+        ],
+        "casingNote": "双包套线：3.5 公分套线盖墙 2.2 公分；5 公分套线盖墙 3.5 公分。"
+      },
       "related_sku": "HM-SL-53JG",
       "retail_price": null,
       "dealer_price": null,
-      "price_unit": "套",
+      "price_unit": "㎡",
       "status": "active",
-      "sort_order": 330
+      "sort_order": 310,
+      "swatches": [
+        {
+          "id": "fine-black",
+          "name": "精瓷黑",
+          "en": "FINE PORCELAIN BLACK",
+          "styleClass": "matte-black",
+          "hex": "#18181B",
+          "image": "./assets/swatches/swatch-fine-black.webp",
+          "craft": "精细瓷泳黑漆 · 丝滑哑光",
+          "style": "极简黑白灰 / 客厅通透隔断"
+        },
+        {
+          "id": "fine-grey",
+          "name": "精瓷灰",
+          "en": "FINE PORCELAIN GREY",
+          "styleClass": "brushed",
+          "hex": "#585A5D",
+          "image": "./assets/swatches/swatch-fine-grey.webp",
+          "craft": "细腻中性瓷灰哑面涂层",
+          "style": "现代精装 / 百搭灰调护墙"
+        },
+        {
+          "id": "burberry-grey",
+          "name": "巴宝莉灰",
+          "en": "BURBERRY GREY",
+          "styleClass": "champagne",
+          "hex": "#C8C6BF",
+          "image": "./assets/swatches/swatch-burberry-grey.webp",
+          "craft": "高雅浅暖米灰 · 低饱和丝光",
+          "style": "莫兰迪极简 / 柔和卫浴卧房"
+        },
+        {
+          "id": "peacock-red",
+          "name": "孔雀红",
+          "en": "PEACOCK RED",
+          "styleClass": "woodgrain",
+          "hex": "#8D3618",
+          "image": "./assets/swatches/swatch-peacock-red.webp",
+          "craft": "红檀实木般温润醇厚漆面",
+          "style": "复古法式 / 新中式点睛门型"
+        },
+        {
+          "id": "retro-walnut",
+          "name": "复古红胡桃",
+          "en": "RETRO RED WALNUT",
+          "styleClass": "woodgrain",
+          "hex": "#6F4332",
+          "image": "./assets/swatches/swatch-retro-walnut.webp",
+          "craft": "温润深红木纹立体热转印",
+          "style": "中古美学 / 别墅质感空间"
+        },
+        {
+          "id": "smoked-walnut",
+          "name": "烟熏胡桃木",
+          "en": "SMOKED WALNUT",
+          "styleClass": "woodgrain",
+          "hex": "#4E4139",
+          "image": "./assets/swatches/swatch-smoked-walnut.webp",
+          "craft": "深沉烟熏炭黑木纹肌理",
+          "style": "深调意式 / 高定原木风"
+        },
+        {
+          "id": "rosewood",
+          "name": "宋式花梨木",
+          "en": "SONG ROSEWOOD",
+          "styleClass": "woodgrain",
+          "hex": "#7D5437",
+          "image": "./assets/swatches/swatch-rosewood.webp",
+          "craft": "细腻暖黄棕花梨木纹理",
+          "style": "宋式雅致 / 原木全屋体系"
+        }
+      ]
     },
     {
-      "record_id": "reczz28fooUMOM7c",
-      "sku_code": "HM-LF-130",
-      "name": "130 重型提升门",
-      "category": "lift",
-      "sub_tag": "阳台重型",
-      "system_spec": "50 系统",
-      "highlight": "3.0mm 重型型材 · 宝高银色一字锁 · 大视野",
-      "cover_image": "./assets/covers/lift-130-heavy-sliding.webp",
+      "record_id": "rec_hm_15",
+      "sku_code": "HM-SW-4506",
+      "name": "4506 平开门",
+      "category": "swing",
+      "sub_tag": "复古/高定",
+      "system_spec": "45 系统",
+      "highlight": "2.0mm 加厚型材 · 复古分体锁 + 下段木纹底板造型",
+      "cover_image": "./assets/covers/system-4506-swing.webp",
       "detail_images": [
-        "./assets/products/lift-130-heavy-sliding.webp"
+        "./assets/heroes/system-4506-swing.webp"
       ],
-      "related_sku": null,
+      "detail_modules": {
+        "heroImage": "./assets/heroes/system-4506-swing.webp",
+        "tagline": "2.0mm 加厚型材 · 复古分体锁 + 下段木纹底板造型",
+        "metrics": [
+          {
+            "label": "型材壁厚",
+            "value": "2.0mm 加厚"
+          },
+          {
+            "label": "锁具配置",
+            "value": "复古分体静音锁"
+          },
+          {
+            "label": "造型风格",
+            "value": "45 系统极简法式格"
+          }
+        ],
+        "hardwareCols": 3,
+        "hardwareTitle": "型材与五金配置",
+        "hardwareSub": "精选系统五金配件",
+        "hardware": [
+          {
+            "img": "./assets/parts/part-profile-20-15.webp",
+            "title": "2.0mm 加厚型材",
+            "desc": "稳固抗变形",
+            "bg": "#FFFFFF"
+          },
+          {
+            "img": "./assets/parts/part-lock-split-15.webp",
+            "title": "分体锁",
+            "desc": "静音 · 简约",
+            "bg": "#F4F4F4"
+          },
+          {
+            "img": "./assets/parts/part-hinge-2d.webp",
+            "title": "二维合页",
+            "desc": "静音 · 超长寿命",
+            "bg": "#F4F4F4"
+          }
+        ],
+        "frameSpecs": [
+          {
+            "name": "外包框",
+            "val": "框宽 3.8 公分 · 占墙 3.3 公分 · 凸出墙面 1.5 公分"
+          },
+          {
+            "name": "内包框",
+            "val": "框宽 2.6 公分 · 占墙 4.6 公分 · 凸出墙面 1.4 公分"
+          },
+          {
+            "name": "不包框",
+            "val": "框宽 2.3 公分 · 占墙 4.8 公分"
+          }
+        ],
+        "casingNote": "双包套线：墙厚 220 以内标配一体哑口套，双包套线 2.6 公分（盖墙 1.3 公分，凸出 1.6 公分）；墙厚超过 220 用常规 2.6 公分套线 + 扣板（盖墙 1 公分，凸出 1.8 公分）。"
+      },
+      "related_sku": "HM-SW-4013R",
+      "retail_price": null,
+      "dealer_price": null,
+      "price_unit": "㎡",
+      "status": "active",
+      "sort_order": 320,
+      "swatches": [
+        {
+          "id": "black",
+          "name": "瓷泳黑",
+          "en": "PORCELAIN BLACK",
+          "styleClass": "matte-black",
+          "hex": "#1A1A1D",
+          "image": "./assets/swatches/swatch-black.webp",
+          "craft": "电泳哑光涂层 · 耐刮抗指纹",
+          "style": "现代极简 / 工业暗调空间"
+        },
+        {
+          "id": "porcelain-coffee",
+          "name": "瓷泳咖啡",
+          "en": "PORCELAIN COFFEE",
+          "styleClass": "latte",
+          "hex": "#4F3F34",
+          "image": "./assets/swatches/swatch-latte.webp",
+          "craft": "电泳深咖暖调涂层",
+          "style": "中古风格 / 原木混搭空间"
+        },
+        {
+          "id": "porcelain-champagne",
+          "name": "瓷泳香槟",
+          "en": "PORCELAIN CHAMPAGNE",
+          "styleClass": "champagne",
+          "hex": "#D2CCB8",
+          "image": "./assets/swatches/swatch-champagne.webp",
+          "craft": "瓷泳香槟缎面 · 温和柔光",
+          "style": "奶油原木 / 现代暖调家居"
+        },
+        {
+          "id": "deep-grey-brushed",
+          "name": "深空灰拉丝",
+          "en": "SPACE GREY BRUSHED",
+          "styleClass": "brushed",
+          "hex": "#4F5256",
+          "image": "./assets/swatches/swatch-grey.webp",
+          "craft": "金属拉丝肌理 · 细腻冷感光泽",
+          "style": "意式轻奢 / 灰调混凝土空间"
+        }
+      ]
+    },
+    {
+      "record_id": "rec_hm_19",
+      "sku_code": "HM-SW-4013",
+      "name": "4013 莫兰迪系列",
+      "category": "swing",
+      "sub_tag": "复古/高定",
+      "system_spec": "40 系统",
+      "highlight": "2.0mm 圆弧莫兰迪线型 · 13色全彩系 · 米思磁吸锁",
+      "cover_image": "./assets/covers/morandi-4013-swing.webp",
+      "detail_images": [
+        "./assets/heroes/morandi-4013-swing.webp"
+      ],
+      "detail_modules": {
+        "heroImage": "./assets/heroes/morandi-4013-swing.webp",
+        "tagline": "2.0mm 圆弧莫兰迪线型 · 13色全彩系 · 米思磁吸锁",
+        "metrics": [
+          {
+            "label": "线型美学",
+            "value": "莫兰迪极简弧线"
+          },
+          {
+            "label": "型材壁厚",
+            "value": "2.0mm 加厚"
+          },
+          {
+            "label": "可选颜色",
+            "value": "13 种莫兰迪色系"
+          }
+        ],
+        "hardwareCols": 3,
+        "hardwareTitle": "型材与五金配置",
+        "hardwareSub": "精选系统五金配件",
+        "hardware": [
+          {
+            "img": "./assets/parts/part-profile-20-19.webp",
+            "title": "2.0mm 加厚型材",
+            "desc": "稳固抗变形",
+            "bg": "#FFFFFF"
+          },
+          {
+            "img": "./assets/parts/part-lock-misi.webp",
+            "title": "米思磁吸锁",
+            "desc": "静音 · 简约",
+            "bg": "#F4F4F4"
+          },
+          {
+            "img": "./assets/parts/part-hinge-2d.webp",
+            "title": "二维合页",
+            "desc": "静音 · 超长寿命",
+            "bg": "#F4F4F4"
+          }
+        ],
+        "frameSpecs": [
+          {
+            "name": "外包框",
+            "val": "框宽 3.5 公分（盖墙 1.1 公分）· 占墙 6.2 公分 · 凸出墙面 0.8 公分"
+          },
+          {
+            "name": "内包框",
+            "val": "框宽 3.5 公分 · 占墙 4.8 公分 · 凸出墙面 1.3 公分"
+          },
+          {
+            "name": "不包框",
+            "val": "框宽 2.2 公分 · 占墙 7 公分"
+          }
+        ],
+        "casingNote": "双包套线：3.5 公分套线盖墙 2.2 公分；5 公分套线盖墙 3.5 公分。"
+      },
+      "related_sku": "HM-SW-4013R",
+      "retail_price": null,
+      "dealer_price": null,
+      "price_unit": "㎡",
+      "status": "active",
+      "sort_order": 330,
+      "swatches": [
+        {
+          "id": "fine-black",
+          "name": "精瓷黑",
+          "en": "FINE PORCELAIN BLACK",
+          "styleClass": "matte-black",
+          "hex": "#18181B",
+          "image": "./assets/swatches/swatch-fine-black.webp",
+          "craft": "精细瓷泳黑漆 · 丝滑哑光",
+          "style": "极简黑白灰 / 客厅通透隔断"
+        },
+        {
+          "id": "moon-coffee",
+          "name": "月瓷咖",
+          "en": "MOON COFFEE",
+          "styleClass": "latte",
+          "hex": "#4C3E31",
+          "image": "./assets/swatches/swatch-moon-coffee.webp",
+          "craft": "温润月瓷棕咖烤漆表面",
+          "style": "复古轻奢 / 格调书房"
+        },
+        {
+          "id": "burberry-grey",
+          "name": "巴宝莉灰",
+          "en": "BURBERRY GREY",
+          "styleClass": "champagne",
+          "hex": "#C8C6BF",
+          "image": "./assets/swatches/swatch-burberry-grey.webp",
+          "craft": "高雅浅暖米灰 · 低饱和丝光",
+          "style": "莫兰迪极简 / 柔和卫浴卧房"
+        },
+        {
+          "id": "will-walnut",
+          "name": "威尔胡桃木",
+          "en": "WEIER WALNUT",
+          "styleClass": "woodgrain",
+          "hex": "#853F23",
+          "image": "./assets/swatches/swatch-will-walnut.webp",
+          "craft": "浓郁赤褐胡桃木肌理",
+          "style": "复古高定 / 美式轻奢"
+        },
+        {
+          "id": "smoked-walnut",
+          "name": "烟熏胡桃木",
+          "en": "SMOKED WALNUT",
+          "styleClass": "woodgrain",
+          "hex": "#4E4139",
+          "image": "./assets/swatches/swatch-smoked-walnut.webp",
+          "craft": "深沉烟熏炭黑木纹肌理",
+          "style": "深调意式 / 高定原木风"
+        },
+        {
+          "id": "fine-grey",
+          "name": "精瓷灰",
+          "en": "FINE PORCELAIN GREY",
+          "styleClass": "brushed",
+          "hex": "#585A5D",
+          "image": "./assets/swatches/swatch-fine-grey.webp",
+          "craft": "细腻中性瓷灰哑面涂层",
+          "style": "现代精装 / 百搭灰调护墙"
+        },
+        {
+          "id": "cream-white",
+          "name": "奶油白",
+          "en": "CREAM WHITE",
+          "styleClass": "champagne",
+          "hex": "#F3F0E8",
+          "image": "./assets/swatches/swatch-cream-white.webp",
+          "craft": "温润奶油白烤漆 · 柔光顺滑",
+          "style": "法式奶油风 / 温暖卧室"
+        },
+        {
+          "id": "nebula-coffee",
+          "name": "星云咖",
+          "en": "NEBULA COFFEE",
+          "styleClass": "latte",
+          "hex": "#8B8477",
+          "image": "./assets/swatches/swatch-nebula-coffee.webp",
+          "craft": "微哑浅灰咖调 · 莫兰迪柔色",
+          "style": "法式 / 侘寂软装空间"
+        },
+        {
+          "id": "brushed-champagne",
+          "name": "拉丝香槟",
+          "en": "BRUSHED CHAMPAGNE",
+          "styleClass": "champagne",
+          "hex": "#B7B9B8",
+          "image": "./assets/swatches/swatch-brushed-champagne.webp",
+          "craft": "金属银灰香槟细腻拉丝质感",
+          "style": "法式轻奢 / 现代亮堂居室"
+        },
+        {
+          "id": "gunmetal",
+          "name": "拉丝枪灰",
+          "en": "GUNMETAL BRUSHED",
+          "styleClass": "brushed",
+          "hex": "#6E7F91",
+          "image": "./assets/swatches/swatch-gunmetal.webp",
+          "craft": "冷调金属枪灰拉丝质感",
+          "style": "现代工业风 / 个性厨卫空间"
+        },
+        {
+          "id": "brushed-bronze",
+          "name": "拉丝古铜",
+          "en": "BRUSHED BRONZE",
+          "styleClass": "latte",
+          "hex": "#8D8563",
+          "image": "./assets/swatches/swatch-brushed-bronze.webp",
+          "craft": "哑光古铜拉丝表面 · 复古金属韵味",
+          "style": "复古高定 / 轻奢别墅空间"
+        },
+        {
+          "id": "rosewood",
+          "name": "宋式花梨木",
+          "en": "SONG ROSEWOOD",
+          "styleClass": "woodgrain",
+          "hex": "#7D5437",
+          "image": "./assets/swatches/swatch-rosewood.webp",
+          "craft": "细腻暖黄棕花梨木纹理",
+          "style": "宋式雅致 / 原木全屋体系"
+        },
+        {
+          "id": "peacock-red",
+          "name": "孔雀红",
+          "en": "PEACOCK RED",
+          "styleClass": "woodgrain",
+          "hex": "#8D3618",
+          "image": "./assets/swatches/swatch-peacock-red.webp",
+          "craft": "红檀实木般温润醇厚漆面",
+          "style": "复古法式 / 新中式点睛门型"
+        }
+      ]
+    },
+    {
+      "record_id": "rec_hm_20",
+      "sku_code": "HM-SW-4013R",
+      "name": "4013 莫兰迪系列 - 复古",
+      "category": "swing",
+      "sub_tag": "复古/高定",
+      "system_spec": "40 系统",
+      "highlight": "2.0mm 弧形拱门格条 + 南瓜锁/分体锁 · 法式复古高定",
+      "cover_image": "./assets/covers/morandi-4013-retro-swing.webp",
+      "detail_images": [
+        "./assets/heroes/morandi-4013-retro-swing.webp"
+      ],
+      "detail_modules": {
+        "heroImage": "./assets/heroes/morandi-4013-retro-swing.webp",
+        "tagline": "2.0mm 弧形拱门格条 + 南瓜锁/分体锁 · 法式复古高定",
+        "metrics": [
+          {
+            "label": "定制造型",
+            "value": "法式弧形格条"
+          },
+          {
+            "label": "特色锁具",
+            "value": "南瓜锁 / 分体锁"
+          },
+          {
+            "label": "可选颜色",
+            "value": "7 种复古高定色"
+          }
+        ],
+        "hardwareCols": 3,
+        "hardwareTitle": "型材与五金配置",
+        "hardwareSub": "精选系统五金配件",
+        "hardware": [
+          {
+            "img": "./assets/parts/part-profile-20-19.webp",
+            "title": "2.0mm 加厚型材",
+            "desc": "稳固抗变形",
+            "bg": "#FFFFFF"
+          },
+          {
+            "img": "./assets/parts/part-lock-retro-20.webp",
+            "title": "南瓜锁 / 分体锁",
+            "desc": "静音 · 简约",
+            "bg": "#F4F4F4"
+          },
+          {
+            "img": "./assets/parts/part-hinge-2d.webp",
+            "title": "二维合页",
+            "desc": "静音 · 超长寿命",
+            "bg": "#F4F4F4"
+          }
+        ],
+        "frameSpecs": [
+          {
+            "name": "外包框",
+            "val": "框宽 3.5 公分（盖墙 1.1 公分）· 占墙 6.2 公分 · 凸出墙面 0.8 公分"
+          },
+          {
+            "name": "内包框",
+            "val": "框宽 3.5 公分 · 占墙 4.8 公分 · 凸出墙面 1.3 公分"
+          },
+          {
+            "name": "不包框",
+            "val": "框宽 2.2 公分 · 占墙 7 公分"
+          }
+        ],
+        "casingNote": "双包套线：3.5 公分套线盖墙 2.2 公分；5 公分套线盖墙 3.5 公分。"
+      },
+      "related_sku": "HM-SW-4013",
+      "retail_price": null,
+      "dealer_price": null,
+      "price_unit": "㎡",
+      "status": "active",
+      "sort_order": 340,
+      "swatches": [
+        {
+          "id": "fine-black",
+          "name": "精瓷黑",
+          "en": "FINE PORCELAIN BLACK",
+          "styleClass": "matte-black",
+          "hex": "#18181B",
+          "image": "./assets/swatches/swatch-fine-black.webp",
+          "craft": "精细瓷泳黑漆 · 丝滑哑光",
+          "style": "极简黑白灰 / 客厅通透隔断"
+        },
+        {
+          "id": "moon-coffee",
+          "name": "月瓷咖",
+          "en": "MOON COFFEE",
+          "styleClass": "latte",
+          "hex": "#4C3E31",
+          "image": "./assets/swatches/swatch-moon-coffee.webp",
+          "craft": "温润月瓷棕咖烤漆表面",
+          "style": "复古轻奢 / 格调书房"
+        },
+        {
+          "id": "burberry-grey",
+          "name": "巴宝莉灰",
+          "en": "BURBERRY GREY",
+          "styleClass": "champagne",
+          "hex": "#C8C6BF",
+          "image": "./assets/swatches/swatch-burberry-grey.webp",
+          "craft": "高雅浅暖米灰 · 低饱和丝光",
+          "style": "莫兰迪极简 / 柔和卫浴卧房"
+        },
+        {
+          "id": "cream-white",
+          "name": "奶油白",
+          "en": "CREAM WHITE",
+          "styleClass": "champagne",
+          "hex": "#F3F0E8",
+          "image": "./assets/swatches/swatch-cream-white.webp",
+          "craft": "温润奶油白烤漆 · 柔光顺滑",
+          "style": "法式奶油风 / 温暖卧室"
+        },
+        {
+          "id": "smoked-walnut",
+          "name": "烟熏胡桃木",
+          "en": "SMOKED WALNUT",
+          "styleClass": "woodgrain",
+          "hex": "#4E4139",
+          "image": "./assets/swatches/swatch-smoked-walnut.webp",
+          "craft": "深沉烟熏炭黑木纹肌理",
+          "style": "深调意式 / 高定原木风"
+        },
+        {
+          "id": "rosewood",
+          "name": "宋式花梨木",
+          "en": "SONG ROSEWOOD",
+          "styleClass": "woodgrain",
+          "hex": "#7D5437",
+          "image": "./assets/swatches/swatch-rosewood.webp",
+          "craft": "细腻暖黄棕花梨木纹理",
+          "style": "宋式雅致 / 原木全屋体系"
+        },
+        {
+          "id": "will-walnut",
+          "name": "威尔胡桃木",
+          "en": "WEIER WALNUT",
+          "styleClass": "woodgrain",
+          "hex": "#853F23",
+          "image": "./assets/swatches/swatch-will-walnut.webp",
+          "craft": "浓郁赤褐胡桃木肌理",
+          "style": "复古高定 / 美式轻奢"
+        }
+      ]
+    },
+    {
+      "record_id": "rec_hm_25",
+      "sku_code": "HM-EC-60",
+      "name": "外平内开门",
+      "category": "eco",
+      "sub_tag": "外平内开",
+      "system_spec": "60 系统",
+      "highlight": "60 墙门一体化隐形框架 · 铝蜂窝高强填充芯",
+      "cover_image": "./assets/covers/eco-60-out-flat-in-open.webp",
+      "detail_images": [
+        "./assets/heroes/eco-60-out-flat-in-open.webp"
+      ],
+      "detail_modules": {
+        "heroImage": "./assets/heroes/eco-60-out-flat-in-open.webp",
+        "tagline": "60 墙门一体化隐形框架 · 铝蜂窝高强填充芯",
+        "metrics": [
+          {
+            "label": "框体系统",
+            "value": "60 系统"
+          },
+          {
+            "label": "门扇结构",
+            "value": "高密度铝蜂窝芯"
+          },
+          {
+            "label": "开启方式",
+            "value": "外平内开"
+          }
+        ],
+        "cutaways": [
+          {
+            "img": "./assets/cutaways/cutaway-eco-60.webp",
+            "title": "60 系统一体化蜂窝铝木剖面",
+            "desc": "铝合金极简框体配合铝蜂窝门芯，墙门齐平无冗余线条"
+          }
+        ],
+        "hardwareCols": 2,
+        "hardwareTitle": "精工五金配置",
+        "hardwareSub": "精选系统五金配件",
+        "hardware": [
+          {
+            "img": "./assets/parts/part-lock-misi.webp",
+            "title": "米思磁吸锁",
+            "desc": "静音 · 简约",
+            "bg": "#F4F4F4"
+          },
+          {
+            "img": "./assets/parts/part-hinge-2d.webp",
+            "title": "二维合页",
+            "desc": "静音 · 超长寿命",
+            "bg": "#F4F4F4"
+          }
+        ]
+      },
+      "related_sku": "HM-EC-60F",
       "retail_price": null,
       "dealer_price": null,
       "price_unit": "㎡",
@@ -924,17 +3411,19 @@
           "en": "PORCELAIN BLACK",
           "styleClass": "matte-black",
           "hex": "#1A1A1D",
+          "image": "./assets/swatches/swatch-black.webp",
           "craft": "电泳哑光涂层 · 耐刮抗指纹",
           "style": "现代极简 / 工业暗调空间"
         },
         {
-          "id": "grey",
-          "name": "深空灰丝",
-          "en": "SPACE GREY BRUSHED",
-          "styleClass": "brushed",
-          "hex": "#4F5256",
-          "craft": "金属拉丝肌理 · 细腻冷感光泽",
-          "style": "意式轻奢 / 灰调混凝土空间"
+          "id": "italian-white",
+          "name": "意式白",
+          "en": "ITALIAN WHITE",
+          "styleClass": "champagne",
+          "hex": "#F2F1EE",
+          "image": "./assets/swatches/swatch-italian-white.webp",
+          "craft": "细腻肤感纯白烤漆 · 墙门一体隐框",
+          "style": "极简无主灯 / 墙门齐平"
         },
         {
           "id": "champagne",
@@ -942,108 +3431,82 @@
           "en": "NANO CHAMPAGNE",
           "styleClass": "champagne",
           "hex": "#CFC9BA",
+          "image": "./assets/swatches/swatch-champagne.webp",
           "craft": "纳米缎面镀层 · 温润柔和反光",
           "style": "奶油极简 / 法式轻奢空间"
         },
         {
-          "id": "latte",
-          "name": "拿铁咖",
-          "en": "LATTE BRONZE",
-          "styleClass": "latte",
-          "hex": "#4D3D33",
-          "craft": "低饱和暖棕氟碳 · 柔和高定质感",
-          "style": "侘寂 / 暖意原木住宅"
-        },
-        {
-          "id": "walnut",
-          "name": "宋式胡桃",
-          "en": "SONG WALNUT",
-          "styleClass": "woodgrain",
-          "hex": "#6E4828",
-          "craft": "立体热转印木纹 · 保留铝材稳定",
-          "style": "宋式美学 / 中古自然风"
+          "id": "euro-grey",
+          "name": "欧灰拉丝",
+          "en": "EURO GREY BRUSHED",
+          "styleClass": "brushed",
+          "hex": "#8B8E91",
+          "image": "./assets/swatches/swatch-euro-grey.webp",
+          "craft": "欧式浅灰微拉丝氧化质感",
+          "style": "现代高级灰 / 极简隐框"
         }
       ]
     },
     {
-      "record_id": "reczz28fooUMOMAq",
-      "sku_code": "HM-WD-80",
-      "name": "双内开窗（80 系列）",
-      "category": "window",
-      "sub_tag": "双内开",
-      "system_spec": "80 系列",
-      "highlight": "PA66GF25 隔热条 · 三道密封 · 全系注胶",
-      "cover_image": "./assets/covers/window-80-inward.webp",
+      "record_id": "rec_hm_26",
+      "sku_code": "HM-EC-60PA",
+      "name": "外平内开门（抹灰 A）",
+      "category": "eco",
+      "sub_tag": "外平内开",
+      "system_spec": "60 系统",
+      "highlight": "预埋抹灰无边框收口 · 客厅隐形背景墙一体化方案",
+      "cover_image": "./assets/covers/eco-60-plaster-a.webp",
       "detail_images": [
-        "./assets/products/window-80-inward.webp",
-        "./assets/products/craft-system-window.webp"
+        "./assets/heroes/eco-60-plaster-a.webp"
       ],
-      "related_sku": null,
+      "detail_modules": {
+        "heroImage": "./assets/heroes/eco-60-plaster-a.webp",
+        "tagline": "预埋抹灰无边框收口 · 客厅隐形背景墙一体化方案",
+        "metrics": [
+          {
+            "label": "隐形工艺",
+            "value": "预埋抹灰无框"
+          },
+          {
+            "label": "适用空间",
+            "value": "客厅护墙 / 背景墙"
+          },
+          {
+            "label": "核心配置",
+            "value": "米思磁吸锁 + 二维合页"
+          }
+        ],
+        "cutaways": [
+          {
+            "img": "./assets/cutaways/cutaway-eco-60pa.webp",
+            "title": "60 系统抹灰隐框 3D 剖面",
+            "desc": "门框全隐埋入批灰层，视觉仅留 2mm 极细门缝"
+          }
+        ],
+        "hardwareCols": 2,
+        "hardwareTitle": "精工五金配置",
+        "hardwareSub": "精选系统五金配件",
+        "hardware": [
+          {
+            "img": "./assets/parts/part-lock-misi.webp",
+            "title": "米思磁吸锁",
+            "desc": "静音 · 简约",
+            "bg": "#F4F4F4"
+          },
+          {
+            "img": "./assets/parts/part-hinge-2d.webp",
+            "title": "二维合页",
+            "desc": "静音 · 超长寿命",
+            "bg": "#F4F4F4"
+          }
+        ]
+      },
+      "related_sku": "HM-EC-60PB",
       "retail_price": null,
       "dealer_price": null,
       "price_unit": "㎡",
       "status": "active",
-      "sort_order": 510
-    },
-    {
-      "record_id": "reczz28fooUMOMFD",
-      "sku_code": "HM-WD-90",
-      "name": "双内开窗（90 系列）",
-      "category": "window",
-      "sub_tag": "双内开",
-      "system_spec": "90 系列",
-      "highlight": "壁厚 2.0mm · 6063-T5 型材 · 金晶原片充氩",
-      "cover_image": "./assets/covers/window-90-inward.webp",
-      "detail_images": [
-        "./assets/products/window-90-inward.webp",
-        "./assets/products/craft-system-window.webp"
-      ],
-      "related_sku": "HM-WD-90P",
-      "retail_price": null,
-      "dealer_price": null,
-      "price_unit": "㎡",
-      "status": "active",
-      "sort_order": 520
-    },
-    {
-      "record_id": "reczz28fooUMOMIl",
-      "sku_code": "HM-WD-90P",
-      "name": "双内开窗（90 系列特价款）",
-      "category": "window",
-      "sub_tag": "双内开",
-      "system_spec": "90 系列特价",
-      "highlight": "壁厚 1.4mm · 6063-T5 · 高性价比断桥",
-      "cover_image": "./assets/covers/window-90-inward-promo.webp",
-      "detail_images": [
-        "./assets/products/window-90-inward-promo.webp",
-        "./assets/products/craft-system-window.webp"
-      ],
-      "related_sku": "HM-WD-90",
-      "retail_price": null,
-      "dealer_price": null,
-      "price_unit": "㎡",
-      "status": "active",
-      "sort_order": 530
-    },
-    {
-      "record_id": "reczz28fooUMOMLz",
-      "sku_code": "HM-WD-100",
-      "name": "双内开窗（100 系列）",
-      "category": "window",
-      "sub_tag": "双内开",
-      "system_spec": "100 系列",
-      "highlight": "壁厚 2.0mm · 旗舰大腔体隔热静音",
-      "cover_image": "./assets/covers/window-100-inward.webp",
-      "detail_images": [
-        "./assets/products/window-100-inward.webp",
-        "./assets/products/craft-system-window.webp"
-      ],
-      "related_sku": null,
-      "retail_price": null,
-      "dealer_price": null,
-      "price_unit": "㎡",
-      "status": "active",
-      "sort_order": 540,
+      "sort_order": 420,
       "swatches": [
         {
           "id": "black",
@@ -1051,17 +3514,19 @@
           "en": "PORCELAIN BLACK",
           "styleClass": "matte-black",
           "hex": "#1A1A1D",
+          "image": "./assets/swatches/swatch-black.webp",
           "craft": "电泳哑光涂层 · 耐刮抗指纹",
           "style": "现代极简 / 工业暗调空间"
         },
         {
-          "id": "grey",
-          "name": "深空灰丝",
-          "en": "SPACE GREY BRUSHED",
-          "styleClass": "brushed",
-          "hex": "#4F5256",
-          "craft": "金属拉丝肌理 · 细腻冷感光泽",
-          "style": "意式轻奢 / 灰调混凝土空间"
+          "id": "italian-white",
+          "name": "意式白",
+          "en": "ITALIAN WHITE",
+          "styleClass": "champagne",
+          "hex": "#F2F1EE",
+          "image": "./assets/swatches/swatch-italian-white.webp",
+          "craft": "细腻肤感纯白烤漆 · 墙门一体隐框",
+          "style": "极简无主灯 / 墙门齐平"
         },
         {
           "id": "champagne",
@@ -1069,48 +3534,1524 @@
           "en": "NANO CHAMPAGNE",
           "styleClass": "champagne",
           "hex": "#CFC9BA",
+          "image": "./assets/swatches/swatch-champagne.webp",
           "craft": "纳米缎面镀层 · 温润柔和反光",
           "style": "奶油极简 / 法式轻奢空间"
         },
         {
-          "id": "latte",
-          "name": "拿铁咖",
-          "en": "LATTE BRONZE",
-          "styleClass": "latte",
-          "hex": "#4D3D33",
-          "craft": "低饱和暖棕氟碳 · 柔和高定质感",
-          "style": "侘寂 / 暖意原木住宅"
-        },
-        {
-          "id": "walnut",
-          "name": "宋式胡桃",
-          "en": "SONG WALNUT",
-          "styleClass": "woodgrain",
-          "hex": "#6E4828",
-          "craft": "立体热转印木纹 · 保留铝材稳定",
-          "style": "宋式美学 / 中古自然风"
+          "id": "euro-grey",
+          "name": "欧灰拉丝",
+          "en": "EURO GREY BRUSHED",
+          "styleClass": "brushed",
+          "hex": "#8B8E91",
+          "image": "./assets/swatches/swatch-euro-grey.webp",
+          "craft": "欧式浅灰微拉丝氧化质感",
+          "style": "现代高级灰 / 极简隐框"
         }
       ]
     },
     {
-      "record_id": "reczz28fooUMOMPE",
-      "sku_code": "HM-WD-110",
-      "name": "外开系统窗（110 系列）",
-      "category": "window",
-      "sub_tag": "外开",
-      "system_spec": "110 系列",
-      "highlight": "断桥外开系统 · 内外双色可选 · 304 金刚网",
-      "cover_image": "./assets/covers/window-110-outward.webp",
+      "record_id": "rec_hm_27",
+      "sku_code": "HM-EC-60PB",
+      "name": "外平内开门（抹灰 B）",
+      "category": "eco",
+      "sub_tag": "外平内开",
+      "system_spec": "60 系统",
+      "highlight": "预埋抹灰无边框收口 · 卧室衣帽间纯白开启实景展示",
+      "cover_image": "./assets/covers/eco-60-plaster-b.webp",
       "detail_images": [
-        "./assets/products/window-110-outward.webp",
-        "./assets/products/craft-system-window.webp"
+        "./assets/heroes/eco-60-plaster-b.webp"
       ],
+      "detail_modules": {
+        "heroImage": "./assets/heroes/eco-60-plaster-b.webp",
+        "tagline": "预埋抹灰无边框收口 · 卧室衣帽间纯白开启实景展示",
+        "metrics": [
+          {
+            "label": "隐形工艺",
+            "value": "预埋抹灰无框"
+          },
+          {
+            "label": "适用空间",
+            "value": "主卧 / 隐形衣帽间"
+          },
+          {
+            "label": "门扇内芯",
+            "value": "蜂窝铝静音防潮"
+          }
+        ],
+        "cutaways": [
+          {
+            "img": "./assets/cutaways/cutaway-eco-60pb.webp",
+            "title": "60 系统抹灰隐框开启态剖面",
+            "desc": "极简隐形门扇内开结构，关门与墙面无缝齐平"
+          }
+        ],
+        "hardwareCols": 2,
+        "hardwareTitle": "精工五金配置",
+        "hardwareSub": "精选系统五金配件",
+        "hardware": [
+          {
+            "img": "./assets/parts/part-lock-misi.webp",
+            "title": "米思磁吸锁",
+            "desc": "静音 · 简约",
+            "bg": "#F4F4F4"
+          },
+          {
+            "img": "./assets/parts/part-hinge-2d.webp",
+            "title": "二维合页",
+            "desc": "静音 · 超长寿命",
+            "bg": "#F4F4F4"
+          }
+        ]
+      },
+      "related_sku": "HM-EC-60PA",
+      "retail_price": null,
+      "dealer_price": null,
+      "price_unit": "㎡",
+      "status": "active",
+      "sort_order": 430,
+      "swatches": [
+        {
+          "id": "black",
+          "name": "瓷泳黑",
+          "en": "PORCELAIN BLACK",
+          "styleClass": "matte-black",
+          "hex": "#1A1A1D",
+          "image": "./assets/swatches/swatch-black.webp",
+          "craft": "电泳哑光涂层 · 耐刮抗指纹",
+          "style": "现代极简 / 工业暗调空间"
+        },
+        {
+          "id": "italian-white",
+          "name": "意式白",
+          "en": "ITALIAN WHITE",
+          "styleClass": "champagne",
+          "hex": "#F2F1EE",
+          "image": "./assets/swatches/swatch-italian-white.webp",
+          "craft": "细腻肤感纯白烤漆 · 墙门一体隐框",
+          "style": "极简无主灯 / 墙门齐平"
+        },
+        {
+          "id": "champagne",
+          "name": "纳米香槟金",
+          "en": "NANO CHAMPAGNE",
+          "styleClass": "champagne",
+          "hex": "#CFC9BA",
+          "image": "./assets/swatches/swatch-champagne.webp",
+          "craft": "纳米缎面镀层 · 温润柔和反光",
+          "style": "奶油极简 / 法式轻奢空间"
+        },
+        {
+          "id": "euro-grey",
+          "name": "欧灰拉丝",
+          "en": "EURO GREY BRUSHED",
+          "styleClass": "brushed",
+          "hex": "#8B8E91",
+          "image": "./assets/swatches/swatch-euro-grey.webp",
+          "craft": "欧式浅灰微拉丝氧化质感",
+          "style": "现代高级灰 / 极简隐框"
+        }
+      ]
+    },
+    {
+      "record_id": "rec_hm_28",
+      "sku_code": "HM-EC-60F",
+      "name": "平框外平内开门",
+      "category": "eco",
+      "sub_tag": "外平内开",
+      "system_spec": "60 系统",
+      "highlight": "黑框平框线条收口 + 木纹门板齐平门面 · 现代护墙",
+      "cover_image": "./assets/covers/eco-60-flush-frame.webp",
+      "detail_images": [
+        "./assets/heroes/eco-60-flush-frame.webp"
+      ],
+      "detail_modules": {
+        "heroImage": "./assets/heroes/eco-60-flush-frame.webp",
+        "tagline": "黑框平框线条收口 + 木纹门板齐平门面 · 现代护墙",
+        "metrics": [
+          {
+            "label": "框体设计",
+            "value": "极简平框收边"
+          },
+          {
+            "label": "系统系列",
+            "value": "60 系统"
+          },
+          {
+            "label": "配件标准",
+            "value": "米思锁 + 二维合页"
+          }
+        ],
+        "cutaways": [
+          {
+            "img": "./assets/cutaways/cutaway-eco-60f.webp",
+            "title": "平框外平内开 3D 剖面",
+            "desc": "框扇外侧齐平收口，兼顾门洞遮丑与极简观感"
+          }
+        ],
+        "hardwareCols": 2,
+        "hardwareTitle": "精工五金配置",
+        "hardwareSub": "精选系统五金配件",
+        "hardware": [
+          {
+            "img": "./assets/parts/part-lock-misi.webp",
+            "title": "米思磁吸锁",
+            "desc": "静音 · 简约",
+            "bg": "#F4F4F4"
+          },
+          {
+            "img": "./assets/parts/part-hinge-2d.webp",
+            "title": "二维合页",
+            "desc": "静音 · 超长寿命",
+            "bg": "#F4F4F4"
+          }
+        ]
+      },
+      "related_sku": "HM-EC-60",
+      "retail_price": null,
+      "dealer_price": null,
+      "price_unit": "㎡",
+      "status": "active",
+      "sort_order": 440,
+      "swatches": [
+        {
+          "id": "black",
+          "name": "瓷泳黑",
+          "en": "PORCELAIN BLACK",
+          "styleClass": "matte-black",
+          "hex": "#1A1A1D",
+          "image": "./assets/swatches/swatch-black.webp",
+          "craft": "电泳哑光涂层 · 耐刮抗指纹",
+          "style": "现代极简 / 工业暗调空间"
+        },
+        {
+          "id": "italian-white",
+          "name": "意式白",
+          "en": "ITALIAN WHITE",
+          "styleClass": "champagne",
+          "hex": "#F2F1EE",
+          "image": "./assets/swatches/swatch-italian-white.webp",
+          "craft": "细腻肤感纯白烤漆 · 墙门一体隐框",
+          "style": "极简无主灯 / 墙门齐平"
+        },
+        {
+          "id": "champagne",
+          "name": "纳米香槟金",
+          "en": "NANO CHAMPAGNE",
+          "styleClass": "champagne",
+          "hex": "#CFC9BA",
+          "image": "./assets/swatches/swatch-champagne.webp",
+          "craft": "纳米缎面镀层 · 温润柔和反光",
+          "style": "奶油极简 / 法式轻奢空间"
+        },
+        {
+          "id": "euro-grey",
+          "name": "欧灰拉丝",
+          "en": "EURO GREY BRUSHED",
+          "styleClass": "brushed",
+          "hex": "#8B8E91",
+          "image": "./assets/swatches/swatch-euro-grey.webp",
+          "craft": "欧式浅灰微拉丝氧化质感",
+          "style": "现代高级灰 / 极简隐框"
+        }
+      ]
+    },
+    {
+      "record_id": "rec_hm_29",
+      "sku_code": "HM-EC-50K",
+      "name": "50 生态门（9mm）一体扣板",
+      "category": "eco",
+      "sub_tag": "生态扣板",
+      "system_spec": "50 系统",
+      "highlight": "9mm 铝面板配一体收边扣板 · 铝蜂窝填充静音房门",
+      "cover_image": "./assets/covers/eco-50-panel-Trim.webp",
+      "detail_images": [
+        "./assets/heroes/eco-50-panel-Trim.webp"
+      ],
+      "detail_modules": {
+        "heroImage": "./assets/heroes/eco-50-panel-Trim.webp",
+        "tagline": "9mm 铝面板配一体收边扣板 · 铝蜂窝填充静音房门",
+        "metrics": [
+          {
+            "label": "门扇面板",
+            "value": "9mm 铝板一体扣板"
+          },
+          {
+            "label": "系统规格",
+            "value": "50 生态门系统"
+          },
+          {
+            "label": "内部填充",
+            "value": "高强度铝蜂窝芯"
+          }
+        ],
+        "cutaways": [
+          {
+            "img": "./assets/cutaways/cutaway-eco-50k.webp",
+            "title": "50 生态门一体扣板 3D 剖面",
+            "desc": "9mm 厚饰面铝板搭配一体扣板收口，门框牢固防潮"
+          }
+        ],
+        "hardwareCols": 2,
+        "hardwareTitle": "精工五金配置",
+        "hardwareSub": "精选系统五金配件",
+        "hardware": [
+          {
+            "img": "./assets/parts/part-lock-misi.webp",
+            "title": "米思磁吸锁",
+            "desc": "静音 · 简约",
+            "bg": "#F4F4F4"
+          },
+          {
+            "img": "./assets/parts/part-hinge-2d.webp",
+            "title": "二维合页",
+            "desc": "静音 · 超长寿命",
+            "bg": "#F4F4F4"
+          }
+        ]
+      },
+      "related_sku": "HM-EC-50",
+      "retail_price": null,
+      "dealer_price": null,
+      "price_unit": "㎡",
+      "status": "active",
+      "sort_order": 450,
+      "swatches": [
+        {
+          "id": "black",
+          "name": "瓷泳黑",
+          "en": "PORCELAIN BLACK",
+          "styleClass": "matte-black",
+          "hex": "#1A1A1D",
+          "image": "./assets/swatches/swatch-black.webp",
+          "craft": "电泳哑光涂层 · 耐刮抗指纹",
+          "style": "现代极简 / 工业暗调空间"
+        },
+        {
+          "id": "italian-white",
+          "name": "意式白",
+          "en": "ITALIAN WHITE",
+          "styleClass": "champagne",
+          "hex": "#F2F1EE",
+          "image": "./assets/swatches/swatch-italian-white.webp",
+          "craft": "细腻肤感纯白烤漆 · 墙门一体隐框",
+          "style": "极简无主灯 / 墙门齐平"
+        },
+        {
+          "id": "champagne",
+          "name": "纳米香槟金",
+          "en": "NANO CHAMPAGNE",
+          "styleClass": "champagne",
+          "hex": "#CFC9BA",
+          "image": "./assets/swatches/swatch-champagne.webp",
+          "craft": "纳米缎面镀层 · 温润柔和反光",
+          "style": "奶油极简 / 法式轻奢空间"
+        },
+        {
+          "id": "euro-grey",
+          "name": "欧灰拉丝",
+          "en": "EURO GREY BRUSHED",
+          "styleClass": "brushed",
+          "hex": "#8B8E91",
+          "image": "./assets/swatches/swatch-euro-grey.webp",
+          "craft": "欧式浅灰微拉丝氧化质感",
+          "style": "现代高级灰 / 极简隐框"
+        }
+      ]
+    },
+    {
+      "record_id": "rec_hm_30",
+      "sku_code": "HM-EC-50",
+      "name": "50 生态门（9mm）",
+      "category": "eco",
+      "sub_tag": "生态扣板",
+      "system_spec": "50 系统",
+      "highlight": "9mm 生态门标准款 · 极简窄框防潮防腐卧房/次卫门",
+      "cover_image": "./assets/covers/eco-50-panel.webp",
+      "detail_images": [
+        "./assets/heroes/eco-50-panel.webp"
+      ],
+      "detail_modules": {
+        "heroImage": "./assets/heroes/eco-50-panel.webp",
+        "tagline": "9mm 生态门标准款 · 极简窄框防潮防腐卧房/次卫门",
+        "metrics": [
+          {
+            "label": "门扇规格",
+            "value": "9mm 生态面板"
+          },
+          {
+            "label": "系统规格",
+            "value": "50 系统"
+          },
+          {
+            "label": "五金搭配",
+            "value": "米思磁吸静音锁"
+          }
+        ],
+        "cutaways": [
+          {
+            "img": "./assets/cutaways/cutaway-eco-50.webp",
+            "title": "50 生态门（9mm）3D 剖面",
+            "desc": "轻质高强蜂窝结构配合极窄门框，防潮不变形"
+          }
+        ],
+        "hardwareCols": 2,
+        "hardwareTitle": "精工五金配置",
+        "hardwareSub": "精选系统五金配件",
+        "hardware": [
+          {
+            "img": "./assets/parts/part-lock-misi.webp",
+            "title": "米思磁吸锁",
+            "desc": "静音 · 简约",
+            "bg": "#F4F4F4"
+          },
+          {
+            "img": "./assets/parts/part-hinge-2d.webp",
+            "title": "二维合页",
+            "desc": "静音 · 超长寿命",
+            "bg": "#F4F4F4"
+          }
+        ]
+      },
+      "related_sku": "HM-EC-50K",
+      "retail_price": null,
+      "dealer_price": null,
+      "price_unit": "㎡",
+      "status": "active",
+      "sort_order": 460,
+      "swatches": [
+        {
+          "id": "black",
+          "name": "瓷泳黑",
+          "en": "PORCELAIN BLACK",
+          "styleClass": "matte-black",
+          "hex": "#1A1A1D",
+          "image": "./assets/swatches/swatch-black.webp",
+          "craft": "电泳哑光涂层 · 耐刮抗指纹",
+          "style": "现代极简 / 工业暗调空间"
+        },
+        {
+          "id": "italian-white",
+          "name": "意式白",
+          "en": "ITALIAN WHITE",
+          "styleClass": "champagne",
+          "hex": "#F2F1EE",
+          "image": "./assets/swatches/swatch-italian-white.webp",
+          "craft": "细腻肤感纯白烤漆 · 墙门一体隐框",
+          "style": "极简无主灯 / 墙门齐平"
+        },
+        {
+          "id": "champagne",
+          "name": "纳米香槟金",
+          "en": "NANO CHAMPAGNE",
+          "styleClass": "champagne",
+          "hex": "#CFC9BA",
+          "image": "./assets/swatches/swatch-champagne.webp",
+          "craft": "纳米缎面镀层 · 温润柔和反光",
+          "style": "奶油极简 / 法式轻奢空间"
+        },
+        {
+          "id": "euro-grey",
+          "name": "欧灰拉丝",
+          "en": "EURO GREY BRUSHED",
+          "styleClass": "brushed",
+          "hex": "#8B8E91",
+          "image": "./assets/swatches/swatch-euro-grey.webp",
+          "craft": "欧式浅灰微拉丝氧化质感",
+          "style": "现代高级灰 / 极简隐框"
+        }
+      ]
+    },
+    {
+      "record_id": "rec_hm_31",
+      "sku_code": "HM-LF-130",
+      "name": "130 重型提升门",
+      "category": "lift",
+      "sub_tag": "阳台重型",
+      "system_spec": "50 系统 / 130 轨",
+      "highlight": "3.0mm 重型承重型材 · 宝高银色一字锁 · 老虎灰/定制星空黑",
+      "cover_image": "./assets/covers/lift-130-heavy-sliding.webp",
+      "detail_images": [
+        "./assets/heroes/lift-130-heavy-sliding.webp"
+      ],
+      "detail_modules": {
+        "heroImage": "./assets/heroes/lift-130-heavy-sliding.webp",
+        "tagline": "3.0mm 重型承重型材 · 宝高银色一字锁 · 老虎灰/定制星空黑",
+        "metrics": [
+          {
+            "label": "型材壁厚",
+            "value": "3.0mm 重型"
+          },
+          {
+            "label": "进口五金",
+            "value": "宝高银色一字锁"
+          },
+          {
+            "label": "表面涂装",
+            "value": "老虎灰 / 星空黑"
+          }
+        ],
+        "hardwareCols": 2,
+        "hardwareTitle": "型材与五金配置",
+        "hardwareSub": "精选系统五金配件",
+        "hardware": [
+          {
+            "img": "./assets/parts/part-profile-130.webp",
+            "title": "3.0mm 加厚型材",
+            "desc": "稳固抗变形",
+            "bg": "#FFFFFF"
+          },
+          {
+            "img": "./assets/parts/part-lock-130.webp",
+            "title": "宝高银色一字锁",
+            "desc": "静音 · 简约",
+            "bg": "#F4F4F4"
+          }
+        ]
+      },
       "related_sku": null,
       "retail_price": null,
       "dealer_price": null,
       "price_unit": "㎡",
       "status": "active",
-      "sort_order": 550
+      "sort_order": 510,
+      "swatches": [
+        {
+          "id": "star-black-custom",
+          "name": "星空黑（需定制）",
+          "en": "STARLIGHT BLACK",
+          "styleClass": "matte-black",
+          "hex": "#1D1E21",
+          "image": "./assets/swatches/swatch-star-black.webp",
+          "craft": "微砂哑黑定制涂装（按需排产）",
+          "style": "大视野重型提升系统"
+        },
+        {
+          "id": "tiger-grey",
+          "name": "老虎灰",
+          "en": "TIGER GREY",
+          "styleClass": "brushed",
+          "hex": "#454B53",
+          "image": "./assets/swatches/swatch-tiger-grey.webp",
+          "craft": "进口老虎粉末超耐候灰涂层",
+          "style": "别墅重型阳台 / 阳光房"
+        }
+      ]
+    },
+    {
+      "record_id": "rec_hm_32",
+      "sku_code": "HM-WD-80",
+      "name": "双内开窗（80 系列）",
+      "category": "window",
+      "sub_tag": "双内开",
+      "system_spec": "80 系列",
+      "highlight": "边框可视面 35mm · 中挺 30mm · 三道密封全系注胶防水",
+      "cover_image": "./assets/covers/window-80-inward.webp",
+      "detail_images": [
+        "./assets/heroes/window-80-inward.webp"
+      ],
+      "detail_modules": {
+        "heroImage": "./assets/heroes/window-80-inward.webp",
+        "tagline": "边框可视面 35mm · 中挺 30mm · 三道密封全系注胶防水",
+        "metrics": [
+          {
+            "label": "占墙系列",
+            "value": "80 系列双内开"
+          },
+          {
+            "label": "边框 / 中挺",
+            "value": "35 / 30mm"
+          },
+          {
+            "label": "内开扇可视",
+            "value": "49mm"
+          }
+        ],
+        "dualSwatches": {
+          "interior": [
+            {
+              "id": "metal-coffee",
+              "name": "金属咖啡",
+              "en": "METALLIC COFFEE",
+              "styleClass": "latte",
+              "hex": "#5C3D2E",
+              "image": "./assets/swatches/swatch-metal-coffee.webp",
+              "craft": "室外级耐候金属咖啡氟碳喷涂",
+              "style": "断桥外窗 / 质感立面搭配"
+            },
+            {
+              "id": "metal-grey",
+              "name": "金属灰",
+              "en": "METALLIC GREY",
+              "styleClass": "brushed",
+              "hex": "#7D8084",
+              "image": "./assets/swatches/swatch-metal-grey.webp",
+              "craft": "高耐候金属氟碳灰工艺",
+              "style": "高层幕墙 / 断桥系统窗"
+            },
+            {
+              "id": "milan-white",
+              "name": "米兰白",
+              "en": "MILAN WHITE",
+              "styleClass": "champagne",
+              "hex": "#E2DED4",
+              "image": "./assets/swatches/swatch-milan-white.webp",
+              "craft": "室内柔光象牙烤漆 · 提亮采光",
+              "style": "北欧客厅 / 卧室高定窗景"
+            },
+            {
+              "id": "star-black",
+              "name": "星空黑",
+              "en": "STARLIGHT BLACK",
+              "styleClass": "matte-black",
+              "hex": "#1D1E21",
+              "image": "./assets/swatches/swatch-star-black.webp",
+              "craft": "微砂颗粒哑黑 · 沉稳质感",
+              "style": "全景落地窗 / 现代阳台"
+            }
+          ],
+          "exterior": [
+            {
+              "id": "metal-coffee",
+              "name": "金属咖啡",
+              "en": "METALLIC COFFEE",
+              "styleClass": "latte",
+              "hex": "#5C3D2E",
+              "image": "./assets/swatches/swatch-metal-coffee.webp",
+              "craft": "室外级耐候金属咖啡氟碳喷涂",
+              "style": "断桥外窗 / 质感立面搭配"
+            },
+            {
+              "id": "metal-grey",
+              "name": "金属灰",
+              "en": "METALLIC GREY",
+              "styleClass": "brushed",
+              "hex": "#7D8084",
+              "image": "./assets/swatches/swatch-metal-grey.webp",
+              "craft": "高耐候金属氟碳灰工艺",
+              "style": "高层幕墙 / 断桥系统窗"
+            }
+          ]
+        },
+        "cutaways": [
+          {
+            "img": "./assets/cutaways/cutaway-win-80.webp",
+            "title": "80 系列断桥隔热结构剖面",
+            "desc": "多腔体等温线断桥结构 · 配高透高清金刚网一体防蚊防盗"
+          }
+        ],
+        "windowSpecsStrip": [
+          {
+            "value": "35mm",
+            "label": "边框可视面"
+          },
+          {
+            "value": "30mm",
+            "label": "中挺可视面"
+          },
+          {
+            "value": "49mm",
+            "label": "内开扇可视面"
+          },
+          {
+            "value": "3 道",
+            "label": "同步密封搭接"
+          }
+        ],
+        "windowFullConfig": [
+          {
+            "label": "隔热密封",
+            "text": "禾玛定制 PA66GF25 隔热条、江阴海达玻内外胶条、三元乙丙胶条、窗友等压胶条、德国卫仕双组份胶、三道同步密封搭接"
+          },
+          {
+            "label": "纱窗五金",
+            "text": "闭口方压线、纱窗双点锁、304 不锈钢 03 网、高透高清金刚网、窗扇倒角、全系注胶防水工艺"
+          }
+        ],
+        "crafts": [
+          {
+            "title": "销钉组角注胶工艺",
+            "img": "./assets/crafts/craft-pin-glue.webp",
+            "desc": "型材组角处采用膨胀式角码配不锈钢销钉，注入双组份密封胶，阻断热量交换，确保整窗超高密封性。"
+          },
+          {
+            "title": "严丝合缝注胶角码工艺",
+            "img": "./assets/crafts/craft-corner-code.webp",
+            "desc": "采用双组份注胶角码连接结构，显著提高窗扇与框体连接强度，45° 无缝结合持久密封。"
+          },
+          {
+            "title": "垂直保温线工艺",
+            "img": "./assets/crafts/craft-isotherm.webp",
+            "desc": "垂直等温线位于型材中心形成连续冷热隔离层，有效阻断热量传导并同步提升隔声表现。"
+          },
+          {
+            "title": "断面刷胶工艺",
+            "img": "./assets/crafts/craft-sealant.webp",
+            "desc": "断面严密刷胶密封接头，隔绝水汽与风尘进入型材腔体，加固连接节点更稳固耐久。"
+          },
+          {
+            "title": "中挺连接工艺",
+            "img": "./assets/crafts/craft-mullion.webp",
+            "desc": "中挺专属连接结构稳固咬合型材，从结构根源提升门窗抗风压、水密与气密长效防护。"
+          }
+        ]
+      },
+      "related_sku": "HM-WD-90",
+      "retail_price": null,
+      "dealer_price": null,
+      "price_unit": "㎡",
+      "status": "active",
+      "sort_order": 610,
+      "swatches": [
+        {
+          "id": "metal-coffee",
+          "name": "金属咖啡",
+          "en": "METALLIC COFFEE",
+          "styleClass": "latte",
+          "hex": "#5C3D2E",
+          "image": "./assets/swatches/swatch-metal-coffee.webp",
+          "craft": "室外级耐候金属咖啡氟碳喷涂",
+          "style": "断桥外窗 / 质感立面搭配"
+        },
+        {
+          "id": "metal-grey",
+          "name": "金属灰",
+          "en": "METALLIC GREY",
+          "styleClass": "brushed",
+          "hex": "#7D8084",
+          "image": "./assets/swatches/swatch-metal-grey.webp",
+          "craft": "高耐候金属氟碳灰工艺",
+          "style": "高层幕墙 / 断桥系统窗"
+        },
+        {
+          "id": "milan-white",
+          "name": "米兰白",
+          "en": "MILAN WHITE",
+          "styleClass": "champagne",
+          "hex": "#E2DED4",
+          "image": "./assets/swatches/swatch-milan-white.webp",
+          "craft": "室内柔光象牙烤漆 · 提亮采光",
+          "style": "北欧客厅 / 卧室高定窗景"
+        },
+        {
+          "id": "star-black",
+          "name": "星空黑",
+          "en": "STARLIGHT BLACK",
+          "styleClass": "matte-black",
+          "hex": "#1D1E21",
+          "image": "./assets/swatches/swatch-star-black.webp",
+          "craft": "微砂颗粒哑黑 · 沉稳质感",
+          "style": "全景落地窗 / 现代阳台"
+        }
+      ]
+    },
+    {
+      "record_id": "rec_hm_33",
+      "sku_code": "HM-WD-90",
+      "name": "双内开窗（90 系列）",
+      "category": "window",
+      "sub_tag": "双内开",
+      "system_spec": "90 系列",
+      "highlight": "壁厚 2.0mm 广东福铝 6063-T5 · 一体折弯三玻/双玻填充氩气",
+      "cover_image": "./assets/covers/window-90-inward.webp",
+      "detail_images": [
+        "./assets/heroes/window-90-inward.webp"
+      ],
+      "detail_modules": {
+        "heroImage": "./assets/heroes/window-90-inward.webp",
+        "tagline": "壁厚 2.0mm 广东福铝 6063-T5 · 一体折弯三玻/双玻填充氩气",
+        "metrics": [
+          {
+            "label": "型材壁厚",
+            "value": "2.0mm 6063-T5"
+          },
+          {
+            "label": "占用墙宽",
+            "value": "90mm"
+          },
+          {
+            "label": "内扇看面",
+            "value": "49 / 36mm"
+          }
+        ],
+        "dualSwatches": {
+          "interior": [
+            {
+              "id": "metal-coffee",
+              "name": "金属咖啡",
+              "en": "METALLIC COFFEE",
+              "styleClass": "latte",
+              "hex": "#5C3D2E",
+              "image": "./assets/swatches/swatch-metal-coffee.webp",
+              "craft": "室外级耐候金属咖啡氟碳喷涂",
+              "style": "断桥外窗 / 质感立面搭配"
+            },
+            {
+              "id": "metal-grey",
+              "name": "金属灰",
+              "en": "METALLIC GREY",
+              "styleClass": "brushed",
+              "hex": "#7D8084",
+              "image": "./assets/swatches/swatch-metal-grey.webp",
+              "craft": "高耐候金属氟碳灰工艺",
+              "style": "高层幕墙 / 断桥系统窗"
+            },
+            {
+              "id": "milan-white",
+              "name": "米兰白",
+              "en": "MILAN WHITE",
+              "styleClass": "champagne",
+              "hex": "#E2DED4",
+              "image": "./assets/swatches/swatch-milan-white.webp",
+              "craft": "室内柔光象牙烤漆 · 提亮采光",
+              "style": "北欧客厅 / 卧室高定窗景"
+            },
+            {
+              "id": "star-black",
+              "name": "星空黑",
+              "en": "STARLIGHT BLACK",
+              "styleClass": "matte-black",
+              "hex": "#1D1E21",
+              "image": "./assets/swatches/swatch-star-black.webp",
+              "craft": "微砂颗粒哑黑 · 沉稳质感",
+              "style": "全景落地窗 / 现代阳台"
+            }
+          ],
+          "exterior": [
+            {
+              "id": "metal-coffee",
+              "name": "金属咖啡",
+              "en": "METALLIC COFFEE",
+              "styleClass": "latte",
+              "hex": "#5C3D2E",
+              "image": "./assets/swatches/swatch-metal-coffee.webp",
+              "craft": "室外级耐候金属咖啡氟碳喷涂",
+              "style": "断桥外窗 / 质感立面搭配"
+            },
+            {
+              "id": "metal-grey",
+              "name": "金属灰",
+              "en": "METALLIC GREY",
+              "styleClass": "brushed",
+              "hex": "#7D8084",
+              "image": "./assets/swatches/swatch-metal-grey.webp",
+              "craft": "高耐候金属氟碳灰工艺",
+              "style": "高层幕墙 / 断桥系统窗"
+            }
+          ]
+        },
+        "cutaways": [
+          {
+            "img": "./assets/cutaways/cutaway-win-90.webp",
+            "title": "90 系列断桥双内开结构剖面",
+            "desc": "外框看面 35/57mm · 中柱看面 30/74mm · 全系销钉注胶防水"
+          }
+        ],
+        "windowSpecsStrip": [
+          {
+            "value": "2.0mm",
+            "label": "型材壁厚"
+          },
+          {
+            "value": "35mm",
+            "label": "外框内看面"
+          },
+          {
+            "value": "30mm",
+            "label": "中柱内看面"
+          },
+          {
+            "value": "49mm",
+            "label": "内扇内看面"
+          }
+        ],
+        "windowFullConfig": [
+          {
+            "label": "型材配置",
+            "text": "广东福铝 超高精级 6063-T5 型材（壁厚 2.0mm，外框占墙 90mm）"
+          },
+          {
+            "label": "玻璃配置",
+            "text": "金晶玻璃原片 5C+20A+5C / 5+12A+5+12A+5，一体折弯铝条玻璃，氩气含量 ≥ 92%"
+          },
+          {
+            "label": "附件配置",
+            "text": "禾玛定制 PA66GF25 隔热条、江阴海达玻内外胶条、三元乙丙胶条、闭口方压线、窗友等压胶条、德国卫仕双组份胶、纱窗双点锁、三道同步密封搭接、304 不锈钢 03 网、高透高清金刚网、窗扇倒角、全系注胶防水工艺"
+          },
+          {
+            "label": "看面尺寸",
+            "text": "外框：室内看面 35mm、室外 57mm；中柱：室内 30mm、室外 74mm；内扇：室内 49mm、室外 36mm（占墙 90mm）"
+          }
+        ],
+        "crafts": [
+          {
+            "title": "销钉组角注胶工艺",
+            "img": "./assets/crafts/craft-pin-glue.webp",
+            "desc": "型材组角处采用膨胀式角码配不锈钢销钉，注入双组份密封胶，阻断热量交换，确保整窗超高密封性。"
+          },
+          {
+            "title": "严丝合缝注胶角码工艺",
+            "img": "./assets/crafts/craft-corner-code.webp",
+            "desc": "采用双组份注胶角码连接结构，显著提高窗扇与框体连接强度，45° 无缝结合持久密封。"
+          },
+          {
+            "title": "垂直保温线工艺",
+            "img": "./assets/crafts/craft-isotherm.webp",
+            "desc": "垂直等温线位于型材中心形成连续冷热隔离层，有效阻断热量传导并同步提升隔声表现。"
+          },
+          {
+            "title": "断面刷胶工艺",
+            "img": "./assets/crafts/craft-sealant.webp",
+            "desc": "断面严密刷胶密封接头，隔绝水汽与风尘进入型材腔体，加固连接节点更稳固耐久。"
+          },
+          {
+            "title": "中挺连接工艺",
+            "img": "./assets/crafts/craft-mullion.webp",
+            "desc": "中挺专属连接结构稳固咬合型材，从结构根源提升门窗抗风压、水密与气密长效防护。"
+          }
+        ]
+      },
+      "related_sku": "HM-WD-90P",
+      "retail_price": null,
+      "dealer_price": null,
+      "price_unit": "㎡",
+      "status": "active",
+      "sort_order": 620,
+      "swatches": [
+        {
+          "id": "metal-coffee",
+          "name": "金属咖啡",
+          "en": "METALLIC COFFEE",
+          "styleClass": "latte",
+          "hex": "#5C3D2E",
+          "image": "./assets/swatches/swatch-metal-coffee.webp",
+          "craft": "室外级耐候金属咖啡氟碳喷涂",
+          "style": "断桥外窗 / 质感立面搭配"
+        },
+        {
+          "id": "metal-grey",
+          "name": "金属灰",
+          "en": "METALLIC GREY",
+          "styleClass": "brushed",
+          "hex": "#7D8084",
+          "image": "./assets/swatches/swatch-metal-grey.webp",
+          "craft": "高耐候金属氟碳灰工艺",
+          "style": "高层幕墙 / 断桥系统窗"
+        },
+        {
+          "id": "milan-white",
+          "name": "米兰白",
+          "en": "MILAN WHITE",
+          "styleClass": "champagne",
+          "hex": "#E2DED4",
+          "image": "./assets/swatches/swatch-milan-white.webp",
+          "craft": "室内柔光象牙烤漆 · 提亮采光",
+          "style": "北欧客厅 / 卧室高定窗景"
+        },
+        {
+          "id": "star-black",
+          "name": "星空黑",
+          "en": "STARLIGHT BLACK",
+          "styleClass": "matte-black",
+          "hex": "#1D1E21",
+          "image": "./assets/swatches/swatch-star-black.webp",
+          "craft": "微砂颗粒哑黑 · 沉稳质感",
+          "style": "全景落地窗 / 现代阳台"
+        }
+      ]
+    },
+    {
+      "record_id": "rec_hm_34",
+      "sku_code": "HM-WD-90P",
+      "name": "双内开窗（90 系列特价款）",
+      "category": "window",
+      "sub_tag": "双内开",
+      "system_spec": "90 系列",
+      "highlight": "壁厚 1.4mm 高性价比专供 · 内扇看面 44mm · 全系注胶防水",
+      "cover_image": "./assets/covers/window-90-inward-promo.webp",
+      "detail_images": [
+        "./assets/heroes/window-90-inward-promo.webp"
+      ],
+      "detail_modules": {
+        "heroImage": "./assets/heroes/window-90-inward-promo.webp",
+        "tagline": "壁厚 1.4mm 高性价比专供 · 内扇看面 44mm · 全系注胶防水",
+        "metrics": [
+          {
+            "label": "型材壁厚",
+            "value": "1.4mm 6063-T5"
+          },
+          {
+            "label": "占用墙宽",
+            "value": "90mm"
+          },
+          {
+            "label": "内扇看面",
+            "value": "44 / 36mm"
+          }
+        ],
+        "dualSwatches": {
+          "interior": [
+            {
+              "id": "metal-coffee",
+              "name": "金属咖啡",
+              "en": "METALLIC COFFEE",
+              "styleClass": "latte",
+              "hex": "#5C3D2E",
+              "image": "./assets/swatches/swatch-metal-coffee.webp",
+              "craft": "室外级耐候金属咖啡氟碳喷涂",
+              "style": "断桥外窗 / 质感立面搭配"
+            },
+            {
+              "id": "metal-grey",
+              "name": "金属灰",
+              "en": "METALLIC GREY",
+              "styleClass": "brushed",
+              "hex": "#7D8084",
+              "image": "./assets/swatches/swatch-metal-grey.webp",
+              "craft": "高耐候金属氟碳灰工艺",
+              "style": "高层幕墙 / 断桥系统窗"
+            },
+            {
+              "id": "milan-white",
+              "name": "米兰白",
+              "en": "MILAN WHITE",
+              "styleClass": "champagne",
+              "hex": "#E2DED4",
+              "image": "./assets/swatches/swatch-milan-white.webp",
+              "craft": "室内柔光象牙烤漆 · 提亮采光",
+              "style": "北欧客厅 / 卧室高定窗景"
+            }
+          ],
+          "exterior": [
+            {
+              "id": "metal-coffee",
+              "name": "金属咖啡",
+              "en": "METALLIC COFFEE",
+              "styleClass": "latte",
+              "hex": "#5C3D2E",
+              "image": "./assets/swatches/swatch-metal-coffee.webp",
+              "craft": "室外级耐候金属咖啡氟碳喷涂",
+              "style": "断桥外窗 / 质感立面搭配"
+            },
+            {
+              "id": "metal-grey",
+              "name": "金属灰",
+              "en": "METALLIC GREY",
+              "styleClass": "brushed",
+              "hex": "#7D8084",
+              "image": "./assets/swatches/swatch-metal-grey.webp",
+              "craft": "高耐候金属氟碳灰工艺",
+              "style": "高层幕墙 / 断桥系统窗"
+            }
+          ]
+        },
+        "cutaways": [
+          {
+            "img": "./assets/cutaways/cutaway-win-90p.webp",
+            "title": "90 系列特价款断桥结构剖面",
+            "desc": "外框内看 35mm · 中柱内看 30mm · 内扇内看 44mm · 销钉注胶防水"
+          }
+        ],
+        "windowSpecsStrip": [
+          {
+            "value": "1.4mm",
+            "label": "型材壁厚"
+          },
+          {
+            "value": "35mm",
+            "label": "外框内看面"
+          },
+          {
+            "value": "30mm",
+            "label": "中柱内看面"
+          },
+          {
+            "value": "44mm",
+            "label": "内扇内看面"
+          }
+        ],
+        "windowFullConfig": [
+          {
+            "label": "型材配置",
+            "text": "广东福铝 超高精级 6063-T5 型材（壁厚 1.4mm，占墙宽度 90mm）"
+          },
+          {
+            "label": "玻璃配置",
+            "text": "金晶玻璃原片 5C+20A+5C / 5+12A+5+12A+5，一体折弯铝条玻璃，氩气含量 ≥ 92%"
+          },
+          {
+            "label": "附件配置",
+            "text": "禾玛定制 PA66GF25 隔热条、河北万兆玻内外胶条、闭口方压线、窗友等压胶条、德国卫仕双组份胶、纱窗双点锁、三道同步密封搭接、304 不锈钢 03 网、高透高清金刚网、窗扇倒角、全系注胶防水工艺"
+          },
+          {
+            "label": "看面尺寸",
+            "text": "外框：室内看面 35mm、室外 57mm；中柱：室内 30mm、室外 74mm；内扇：室内 44mm、室外 36mm"
+          }
+        ],
+        "crafts": [
+          {
+            "title": "销钉组角注胶工艺",
+            "img": "./assets/crafts/craft-pin-glue.webp",
+            "desc": "型材组角处采用膨胀式角码配不锈钢销钉，注入双组份密封胶，阻断热量交换，确保整窗超高密封性。"
+          },
+          {
+            "title": "严丝合缝注胶角码工艺",
+            "img": "./assets/crafts/craft-corner-code.webp",
+            "desc": "采用双组份注胶角码连接结构，显著提高窗扇与框体连接强度，45° 无缝结合持久密封。"
+          },
+          {
+            "title": "垂直保温线工艺",
+            "img": "./assets/crafts/craft-isotherm.webp",
+            "desc": "垂直等温线位于型材中心形成连续冷热隔离层，有效阻断热量传导并同步提升隔声表现。"
+          },
+          {
+            "title": "断面刷胶工艺",
+            "img": "./assets/crafts/craft-sealant.webp",
+            "desc": "断面严密刷胶密封接头，隔绝水汽与风尘进入型材腔体，加固连接节点更稳固耐久。"
+          },
+          {
+            "title": "中挺连接工艺",
+            "img": "./assets/crafts/craft-mullion.webp",
+            "desc": "中挺专属连接结构稳固咬合型材，从结构根源提升门窗抗风压、水密与气密长效防护。"
+          }
+        ]
+      },
+      "related_sku": "HM-WD-90",
+      "retail_price": null,
+      "dealer_price": null,
+      "price_unit": "㎡",
+      "status": "active",
+      "sort_order": 630,
+      "swatches": [
+        {
+          "id": "metal-coffee",
+          "name": "金属咖啡",
+          "en": "METALLIC COFFEE",
+          "styleClass": "latte",
+          "hex": "#5C3D2E",
+          "image": "./assets/swatches/swatch-metal-coffee.webp",
+          "craft": "室外级耐候金属咖啡氟碳喷涂",
+          "style": "断桥外窗 / 质感立面搭配"
+        },
+        {
+          "id": "metal-grey",
+          "name": "金属灰",
+          "en": "METALLIC GREY",
+          "styleClass": "brushed",
+          "hex": "#7D8084",
+          "image": "./assets/swatches/swatch-metal-grey.webp",
+          "craft": "高耐候金属氟碳灰工艺",
+          "style": "高层幕墙 / 断桥系统窗"
+        },
+        {
+          "id": "milan-white",
+          "name": "米兰白",
+          "en": "MILAN WHITE",
+          "styleClass": "champagne",
+          "hex": "#E2DED4",
+          "image": "./assets/swatches/swatch-milan-white.webp",
+          "craft": "室内柔光象牙烤漆 · 提亮采光",
+          "style": "北欧客厅 / 卧室高定窗景"
+        }
+      ]
+    },
+    {
+      "record_id": "rec_hm_35",
+      "sku_code": "HM-WD-100",
+      "name": "双内开窗（100 系列）",
+      "category": "window",
+      "sub_tag": "双内开",
+      "system_spec": "100 系列",
+      "highlight": "壁厚 2.0mm 大跨度断桥旗舰 · 玻扇齐平 · 5 大注胶防水工艺",
+      "cover_image": "./assets/covers/window-100-inward.webp",
+      "detail_images": [
+        "./assets/heroes/window-100-inward.webp"
+      ],
+      "detail_modules": {
+        "heroImage": "./assets/heroes/window-100-inward.webp",
+        "tagline": "壁厚 2.0mm 大跨度断桥旗舰 · 玻扇齐平 · 5 大注胶防水工艺",
+        "metrics": [
+          {
+            "label": "型材壁厚",
+            "value": "2.0mm 6063-T5"
+          },
+          {
+            "label": "边框 / 中挺",
+            "value": "35 / 30mm"
+          },
+          {
+            "label": "内开扇可视",
+            "value": "49mm"
+          }
+        ],
+        "dualSwatches": {
+          "interior": [
+            {
+              "id": "metal-coffee",
+              "name": "金属咖啡",
+              "en": "METALLIC COFFEE",
+              "styleClass": "latte",
+              "hex": "#5C3D2E",
+              "image": "./assets/swatches/swatch-metal-coffee.webp",
+              "craft": "室外级耐候金属咖啡氟碳喷涂",
+              "style": "断桥外窗 / 质感立面搭配"
+            },
+            {
+              "id": "metal-grey",
+              "name": "金属灰",
+              "en": "METALLIC GREY",
+              "styleClass": "brushed",
+              "hex": "#7D8084",
+              "image": "./assets/swatches/swatch-metal-grey.webp",
+              "craft": "高耐候金属氟碳灰工艺",
+              "style": "高层幕墙 / 断桥系统窗"
+            },
+            {
+              "id": "milan-white",
+              "name": "米兰白",
+              "en": "MILAN WHITE",
+              "styleClass": "champagne",
+              "hex": "#E2DED4",
+              "image": "./assets/swatches/swatch-milan-white.webp",
+              "craft": "室内柔光象牙烤漆 · 提亮采光",
+              "style": "北欧客厅 / 卧室高定窗景"
+            },
+            {
+              "id": "star-black",
+              "name": "星空黑",
+              "en": "STARLIGHT BLACK",
+              "styleClass": "matte-black",
+              "hex": "#1D1E21",
+              "image": "./assets/swatches/swatch-star-black.webp",
+              "craft": "微砂颗粒哑黑 · 沉稳质感",
+              "style": "全景落地窗 / 现代阳台"
+            }
+          ],
+          "exterior": [
+            {
+              "id": "metal-coffee",
+              "name": "金属咖啡",
+              "en": "METALLIC COFFEE",
+              "styleClass": "latte",
+              "hex": "#5C3D2E",
+              "image": "./assets/swatches/swatch-metal-coffee.webp",
+              "craft": "室外级耐候金属咖啡氟碳喷涂",
+              "style": "断桥外窗 / 质感立面搭配"
+            },
+            {
+              "id": "metal-grey",
+              "name": "金属灰",
+              "en": "METALLIC GREY",
+              "styleClass": "brushed",
+              "hex": "#7D8084",
+              "image": "./assets/swatches/swatch-metal-grey.webp",
+              "craft": "高耐候金属氟碳灰工艺",
+              "style": "高层幕墙 / 断桥系统窗"
+            }
+          ]
+        },
+        "cutaways": [
+          {
+            "img": "./assets/cutaways/cutaway-win-100.webp",
+            "title": "100 系列玻扇齐平断桥剖面",
+            "desc": "大截面强化抗风压 · 销钉注胶 + 断面刷胶 + 垂直等温保温线"
+          }
+        ],
+        "windowSpecsStrip": [
+          {
+            "value": "2.0mm",
+            "label": "型材壁厚"
+          },
+          {
+            "value": "35mm",
+            "label": "边框可视面"
+          },
+          {
+            "value": "30mm",
+            "label": "中挺可视面"
+          },
+          {
+            "value": "49mm",
+            "label": "内开扇可视面"
+          }
+        ],
+        "windowFullConfig": [
+          {
+            "label": "型材配置",
+            "text": "广东福铝 超高精级 6063-T5 型材（壁厚 2.0mm）"
+          },
+          {
+            "label": "玻璃配置",
+            "text": "金晶玻璃原片 5C+20A+5C / 5+12A+5+12A+5，一体折弯铝条玻璃，氩气含量 ≥ 92%"
+          },
+          {
+            "label": "附件配置",
+            "text": "禾玛定制 PA66GF25 隔热条、江阴海达玻内外胶条、三元乙丙胶条、闭口方压线、窗友等压胶条、德国卫仕双组份胶、纱窗双点锁、三道同步密封搭接、304 不锈钢 03 网、高透高清金刚网、窗扇倒角、全系注胶防水工艺"
+          }
+        ],
+        "crafts": [
+          {
+            "title": "销钉组角注胶工艺",
+            "img": "./assets/crafts/craft-pin-glue.webp",
+            "desc": "型材组角处采用膨胀式角码配不锈钢销钉，注入双组份密封胶，阻断热量交换，确保整窗超高密封性。"
+          },
+          {
+            "title": "严丝合缝注胶角码工艺",
+            "img": "./assets/crafts/craft-corner-code.webp",
+            "desc": "采用双组份注胶角码连接结构，显著提高窗扇与框体连接强度，45° 无缝结合持久密封。"
+          },
+          {
+            "title": "垂直保温线工艺",
+            "img": "./assets/crafts/craft-isotherm.webp",
+            "desc": "垂直等温线位于型材中心形成连续冷热隔离层，有效阻断热量传导并同步提升隔声表现。"
+          },
+          {
+            "title": "断面刷胶工艺",
+            "img": "./assets/crafts/craft-sealant.webp",
+            "desc": "断面严密刷胶密封接头，隔绝水汽与风尘进入型材腔体，加固连接节点更稳固耐久。"
+          },
+          {
+            "title": "中挺连接工艺",
+            "img": "./assets/crafts/craft-mullion.webp",
+            "desc": "中挺专属连接结构稳固咬合型材，从结构根源提升门窗抗风压、水密与气密长效防护。"
+          }
+        ]
+      },
+      "related_sku": null,
+      "retail_price": null,
+      "dealer_price": null,
+      "price_unit": "㎡",
+      "status": "active",
+      "sort_order": 640,
+      "swatches": [
+        {
+          "id": "metal-coffee",
+          "name": "金属咖啡",
+          "en": "METALLIC COFFEE",
+          "styleClass": "latte",
+          "hex": "#5C3D2E",
+          "image": "./assets/swatches/swatch-metal-coffee.webp",
+          "craft": "室外级耐候金属咖啡氟碳喷涂",
+          "style": "断桥外窗 / 质感立面搭配"
+        },
+        {
+          "id": "metal-grey",
+          "name": "金属灰",
+          "en": "METALLIC GREY",
+          "styleClass": "brushed",
+          "hex": "#7D8084",
+          "image": "./assets/swatches/swatch-metal-grey.webp",
+          "craft": "高耐候金属氟碳灰工艺",
+          "style": "高层幕墙 / 断桥系统窗"
+        },
+        {
+          "id": "milan-white",
+          "name": "米兰白",
+          "en": "MILAN WHITE",
+          "styleClass": "champagne",
+          "hex": "#E2DED4",
+          "image": "./assets/swatches/swatch-milan-white.webp",
+          "craft": "室内柔光象牙烤漆 · 提亮采光",
+          "style": "北欧客厅 / 卧室高定窗景"
+        },
+        {
+          "id": "star-black",
+          "name": "星空黑",
+          "en": "STARLIGHT BLACK",
+          "styleClass": "matte-black",
+          "hex": "#1D1E21",
+          "image": "./assets/swatches/swatch-star-black.webp",
+          "craft": "微砂颗粒哑黑 · 沉稳质感",
+          "style": "全景落地窗 / 现代阳台"
+        }
+      ]
+    },
+    {
+      "record_id": "rec_hm_36",
+      "sku_code": "HM-WD-110",
+      "name": "外开系统窗（110 系列）",
+      "category": "window",
+      "sub_tag": "外开",
+      "system_spec": "110 系列",
+      "highlight": "110 宽截面外平开防风 · 双色可配 · 销钉注胶防水",
+      "cover_image": "./assets/covers/window-110-outward.webp",
+      "detail_images": [
+        "./assets/heroes/window-110-outward.webp"
+      ],
+      "detail_modules": {
+        "heroImage": "./assets/heroes/window-110-outward.webp",
+        "tagline": "110 宽截面外平开防风 · 双色可配 · 销钉注胶防水",
+        "metrics": [
+          {
+            "label": "开启系统",
+            "value": "110 宽截面外开"
+          },
+          {
+            "label": "隔热密封",
+            "value": "多道等压密封"
+          },
+          {
+            "label": "表面定制",
+            "value": "内 3 色 / 外 2 色"
+          }
+        ],
+        "dualSwatches": {
+          "interior": [
+            {
+              "id": "metal-coffee",
+              "name": "金属咖啡",
+              "en": "METALLIC COFFEE",
+              "styleClass": "latte",
+              "hex": "#5C3D2E",
+              "image": "./assets/swatches/swatch-metal-coffee.webp",
+              "craft": "室外级耐候金属咖啡氟碳喷涂",
+              "style": "断桥外窗 / 质感立面搭配"
+            },
+            {
+              "id": "metal-grey",
+              "name": "金属灰",
+              "en": "METALLIC GREY",
+              "styleClass": "brushed",
+              "hex": "#7D8084",
+              "image": "./assets/swatches/swatch-metal-grey.webp",
+              "craft": "高耐候金属氟碳灰工艺",
+              "style": "高层幕墙 / 断桥系统窗"
+            },
+            {
+              "id": "star-black",
+              "name": "星空黑",
+              "en": "STARLIGHT BLACK",
+              "styleClass": "matte-black",
+              "hex": "#1D1E21",
+              "image": "./assets/swatches/swatch-star-black.webp",
+              "craft": "微砂颗粒哑黑 · 沉稳质感",
+              "style": "全景落地窗 / 现代阳台"
+            }
+          ],
+          "exterior": [
+            {
+              "id": "metal-coffee",
+              "name": "金属咖啡",
+              "en": "METALLIC COFFEE",
+              "styleClass": "latte",
+              "hex": "#5C3D2E",
+              "image": "./assets/swatches/swatch-metal-coffee.webp",
+              "craft": "室外级耐候金属咖啡氟碳喷涂",
+              "style": "断桥外窗 / 质感立面搭配"
+            },
+            {
+              "id": "metal-grey",
+              "name": "金属灰",
+              "en": "METALLIC GREY",
+              "styleClass": "brushed",
+              "hex": "#7D8084",
+              "image": "./assets/swatches/swatch-metal-grey.webp",
+              "craft": "高耐候金属氟碳灰工艺",
+              "style": "高层幕墙 / 断桥系统窗"
+            }
+          ]
+        },
+        "cutaways": [
+          {
+            "img": "./assets/cutaways/cutaway-win-110.webp",
+            "title": "110 系列外开系统窗 3D 剖面",
+            "desc": "大截面强抗风压结构，适合高层迎风阳台与卧室外窗"
+          }
+        ],
+        "windowSpecsStrip": [
+          {
+            "value": "110mm",
+            "label": "系统截面"
+          },
+          {
+            "value": "PA66GF25",
+            "label": "多腔隔热条"
+          },
+          {
+            "value": "304/高透",
+            "label": "金刚网纱窗"
+          },
+          {
+            "value": "全系",
+            "label": "注胶防水工艺"
+          }
+        ],
+        "windowFullConfig": [
+          {
+            "label": "核心优势",
+            "text": "外平开结构不占用室内窗台空间，窗扇紧压密封胶条实现高层抗风压防水表现。"
+          },
+          {
+            "label": "选配配置",
+            "text": "标配高透高清 304 不锈钢金刚网纱扇、内开内倒或防坠安全限位器，共享禾玛全系注胶防水工艺。"
+          }
+        ],
+        "crafts": [
+          {
+            "title": "销钉组角注胶工艺",
+            "img": "./assets/crafts/craft-pin-glue.webp",
+            "desc": "型材组角处采用膨胀式角码配不锈钢销钉，注入双组份密封胶，阻断热量交换，确保整窗超高密封性。"
+          },
+          {
+            "title": "严丝合缝注胶角码工艺",
+            "img": "./assets/crafts/craft-corner-code.webp",
+            "desc": "采用双组份注胶角码连接结构，显著提高窗扇与框体连接强度，45° 无缝结合持久密封。"
+          },
+          {
+            "title": "垂直保温线工艺",
+            "img": "./assets/crafts/craft-isotherm.webp",
+            "desc": "垂直等温线位于型材中心形成连续冷热隔离层，有效阻断热量传导并同步提升隔声表现。"
+          },
+          {
+            "title": "断面刷胶工艺",
+            "img": "./assets/crafts/craft-sealant.webp",
+            "desc": "断面严密刷胶密封接头，隔绝水汽与风尘进入型材腔体，加固连接节点更稳固耐久。"
+          },
+          {
+            "title": "中挺连接工艺",
+            "img": "./assets/crafts/craft-mullion.webp",
+            "desc": "中挺专属连接结构稳固咬合型材，从结构根源提升门窗抗风压、水密与气密长效防护。"
+          }
+        ]
+      },
+      "related_sku": null,
+      "retail_price": null,
+      "dealer_price": null,
+      "price_unit": "㎡",
+      "status": "active",
+      "sort_order": 650,
+      "swatches": [
+        {
+          "id": "metal-coffee",
+          "name": "金属咖啡",
+          "en": "METALLIC COFFEE",
+          "styleClass": "latte",
+          "hex": "#5C3D2E",
+          "image": "./assets/swatches/swatch-metal-coffee.webp",
+          "craft": "室外级耐候金属咖啡氟碳喷涂",
+          "style": "断桥外窗 / 质感立面搭配"
+        },
+        {
+          "id": "metal-grey",
+          "name": "金属灰",
+          "en": "METALLIC GREY",
+          "styleClass": "brushed",
+          "hex": "#7D8084",
+          "image": "./assets/swatches/swatch-metal-grey.webp",
+          "craft": "高耐候金属氟碳灰工艺",
+          "style": "高层幕墙 / 断桥系统窗"
+        },
+        {
+          "id": "star-black",
+          "name": "星空黑",
+          "en": "STARLIGHT BLACK",
+          "styleClass": "matte-black",
+          "hex": "#1D1E21",
+          "image": "./assets/swatches/swatch-star-black.webp",
+          "craft": "微砂颗粒哑黑 · 沉稳质感",
+          "style": "全景落地窗 / 现代阳台"
+        }
+      ]
     }
   ]
 }

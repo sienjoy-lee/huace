@@ -85,9 +85,9 @@
     "wechat": "sienjoy"
   },
   "share": {
-    "title": "HEMA 禾玛门窗 · 全屋门窗系统",
-    "description": "全屋门窗 · 选一家就够了 — 推拉门 · 平开门 · 生态铝木门 · 重型提升门 · 系统窗高定电子画册",
-    "image": "./assets/hero/slide-v1.webp"
+    "title": "HEMA 禾玛门窗 · 全屋系统",
+    "description": "全屋门窗，选一家就够了。五大门窗系统全系选型。",
+    "image": "https://hema.naduhd.com/assets/share-thumb.jpg"
   },
   "contact": {
     "enabled": false,

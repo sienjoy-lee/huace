@@ -4252,14 +4252,14 @@
       "category": "window",
       "sub_tag": "双内开",
       "system_spec": "90 系列",
-      "highlight": "壁厚 2.0mm 广东福铝 6063-T5 · 一体折弯三玻/双玻填充氩气",
+      "highlight": "壁厚 2.0mm 广东俪铝 6063-T5 · 一体折弯三玻/双玻填充氩气",
       "cover_image": "./assets/covers/window-90-inward.webp",
       "detail_images": [
         "./assets/heroes/window-90-inward.webp"
       ],
       "detail_modules": {
         "heroImage": "./assets/heroes/window-90-inward.webp",
-        "tagline": "壁厚 2.0mm 广东福铝 6063-T5 · 一体折弯三玻/双玻填充氩气",
+        "tagline": "壁厚 2.0mm 广东俪铝 6063-T5 · 一体折弯三玻/双玻填充氩气",
         "metrics": [
           {
             "label": "型材壁厚",
@@ -4368,7 +4368,7 @@
         "windowFullConfig": [
           {
             "label": "型材配置",
-            "text": "广东福铝 超高精级 6063-T5 型材（壁厚 2.0mm，外框占墙 90mm）"
+            "text": "广东俪铝 超高精级 6063-T5 型材（壁厚 2.0mm，外框占墙 90mm）"
           },
           {
             "label": "玻璃配置",
@@ -4573,7 +4573,7 @@
         "windowFullConfig": [
           {
             "label": "型材配置",
-            "text": "广东福铝 超高精级 6063-T5 型材（壁厚 1.4mm，占墙宽度 90mm）"
+            "text": "广东俪铝 超高精级 6063-T5 型材（壁厚 1.4mm，占墙宽度 90mm）"
           },
           {
             "label": "玻璃配置",
@@ -4778,7 +4778,7 @@
         "windowFullConfig": [
           {
             "label": "型材配置",
-            "text": "广东福铝 超高精级 6063-T5 型材（壁厚 2.0mm）"
+            "text": "广东俪铝 超高精级 6063-T5 型材（壁厚 2.0mm）"
           },
           {
             "label": "玻璃配置",

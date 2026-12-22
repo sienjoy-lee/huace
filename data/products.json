@@ -41,7 +41,7 @@
         {
           "tag": "中空静音",
           "name": "中空静音系列",
-          "desc": "双层中空钢化隔音 · 45 / 4520 / 53 极光"
+          "desc": "双层中空钢化隔音 · 45 / 53 极光 / 4020A"
         },
         {
           "tag": "木纹/多腔体",
@@ -858,122 +858,6 @@
           "image": "./assets/swatches/swatch-enamel-bronze.webp",
           "craft": "珐琅古铜丝质质感 · 雅致微光",
           "style": "中式 / 现代深木轻奢"
-        }
-      ]
-    },
-    {
-      "record_id": "rec_hm_09",
-      "sku_code": "HM-SL-4520",
-      "name": "完美系统 4520 中空",
-      "category": "sliding",
-      "sub_tag": "中空静音",
-      "system_spec": "45 系统",
-      "highlight": "2.2mm 加厚中空 · 中空同色方形打孔拉手",
-      "cover_image": "./assets/covers/system-4520-hollow-sliding.webp",
-      "detail_images": [
-        "./assets/heroes/system-4520-hollow-sliding.webp"
-      ],
-      "detail_modules": {
-        "heroImage": "./assets/heroes/system-4520-hollow-sliding.webp",
-        "tagline": "2.2mm 加厚中空 · 中空同色方形打孔拉手",
-        "metrics": [
-          {
-            "label": "型材壁厚",
-            "value": "2.2mm 中空"
-          },
-          {
-            "label": "系统系列",
-            "value": "45 系统"
-          },
-          {
-            "label": "可选轨道",
-            "value": "明装 / 预埋 / 批灰"
-          }
-        ],
-        "hardwareCols": 2,
-        "hardwareTitle": "型材与五金配置",
-        "hardwareSub": "精选系统五金配件",
-        "hardware": [
-          {
-            "img": "./assets/parts/part-profile-22-07.webp",
-            "title": "2.2mm 加厚型材",
-            "desc": "稳固抗变形",
-            "bg": "#FFFFFF"
-          },
-          {
-            "img": "./assets/parts/part-handle-4520.webp",
-            "title": "中空同色方形打孔拉手",
-            "desc": "静音 · 简约",
-            "bg": "#F4F4F4"
-          }
-        ],
-        "trackTabs": [
-          {
-            "key": "surface",
-            "label": "明装轨道",
-            "img": "./assets/cads/cad-45-surface.webp",
-            "note": "35.55mm 高度 · 单轨 103.2mm / 双轨 149.2mm"
-          },
-          {
-            "key": "embedded",
-            "label": "预埋轨道",
-            "img": "./assets/cads/cad-45-embedded.webp",
-            "note": "35.24mm 高度 · 单轨 173.2mm / 双轨 219.2mm"
-          },
-          {
-            "key": "plaster",
-            "label": "批灰轨道",
-            "img": "./assets/cads/cad-45-plaster.webp",
-            "note": "38.81mm 高度 · 批灰单轨/双轨全系"
-          }
-        ]
-      },
-      "related_sku": "HM-SW-4020",
-      "retail_price": null,
-      "dealer_price": null,
-      "price_unit": "㎡",
-      "status": "active",
-      "sort_order": 60,
-      "swatches": [
-        {
-          "id": "black",
-          "name": "瓷泳黑",
-          "en": "PORCELAIN BLACK",
-          "styleClass": "matte-black",
-          "hex": "#1A1A1D",
-          "image": "./assets/swatches/swatch-black.webp",
-          "craft": "电泳哑光涂层 · 耐刮抗指纹",
-          "style": "现代极简 / 工业暗调空间"
-        },
-        {
-          "id": "champagne",
-          "name": "纳米香槟金",
-          "en": "NANO CHAMPAGNE",
-          "styleClass": "champagne",
-          "hex": "#CFC9BA",
-          "image": "./assets/swatches/swatch-champagne.webp",
-          "craft": "纳米缎面镀层 · 温润柔和反光",
-          "style": "奶油极简 / 法式轻奢空间"
-        },
-        {
-          "id": "euro-grey",
-          "name": "欧灰拉丝",
-          "en": "EURO GREY BRUSHED",
-          "styleClass": "brushed",
-          "hex": "#8B8E91",
-          "image": "./assets/swatches/swatch-euro-grey.webp",
-          "craft": "欧式浅灰微拉丝氧化质感",
-          "style": "现代高级灰 / 极简隐框"
-        },
-        {
-          "id": "nano-grey",
-          "name": "纳米雅灰",
-          "en": "NANO SLATE GREY",
-          "styleClass": "brushed",
-          "hex": "#5D656D",
-          "image": "./assets/swatches/swatch-nano-grey.webp",
-          "craft": "纳米蓝调雅灰 · 防指纹涂层",
-          "style": "现代简约 / 卫浴厨房隔断"
         }
       ]
     },
@@ -2423,7 +2307,7 @@
         ],
         "casingNote": "双包套线：2.6 公分套线盖墙 1.5 公分。"
       },
-      "related_sku": "HM-SL-4520",
+      "related_sku": null,
       "retail_price": null,
       "dealer_price": null,
       "price_unit": "㎡",

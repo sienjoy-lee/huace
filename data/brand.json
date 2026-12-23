@@ -77,7 +77,23 @@
     ]
   },
   "features": {
-    "aiTryOn": false
+    "aiTryOn": false,
+    "cases": {
+      "enabled": true,
+      "apiBase": "",
+      "uploadPasscodes": [
+        "hema",
+        "HEMA",
+        "8888"
+      ],
+      "nearbyBaseCount": 126,
+      "defaultCity": {
+        "name": "佛山",
+        "province": "广东",
+        "lat": 23.0215,
+        "lng": 113.1214
+      }
+    }
   },
   "attribution": {
     "enabled": true,

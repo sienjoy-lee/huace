@@ -1,0 +1,409 @@
+{
+  "schema_version": "1.0.0",
+  "client_id": "hema",
+  "updated_at": "2026-12-23T08:40:00Z",
+  "items": [
+    {
+      "clientId": "hema",
+      "id": "hema-case-01",
+      "title": "佛山保利天悦 · 四房两厅极窄全景推拉实景",
+      "ownerName": "陈先生",
+      "province": "广东",
+      "city": "佛山",
+      "district": "禅城区",
+      "communityName": "保利天悦",
+      "lat": 23.0289,
+      "lng": 113.1362,
+      "houseType": "四房两厅",
+      "caseType": "featured",
+      "categories": ["sliding", "swing", "window"],
+      "productTags": ["萨禾 5013", "微边平开", "90 双内开窗"],
+      "coverImage": "./assets/hero/slide-v1.webp",
+      "rooms": [
+        {
+          "id": "r1",
+          "roomName": "客厅阳台",
+          "configText": "萨禾 5013 实心门扇厚 · 哑光黑框 + 超白钢化中空玻璃 · 四轨联动全景推拉，收边与踢脚线齐平。",
+          "linkedSku": "HM-SL-5013",
+          "images": [
+            "./assets/hero/slide-v1.webp",
+            "./assets/covers/sahe-5013-sliding.webp"
+          ]
+        },
+        {
+          "id": "r2",
+          "roomName": "厨房隔断",
+          "configText": "微边系列外平内开高定款 · 氟碳砂灰框 + 超白长虹夹胶玻璃 · 磁吸静音锁体，采光通透且有效阻隔油烟。",
+          "linkedSku": "HM-SW-WB25",
+          "images": [
+            "./assets/covers/weibian-25-swing.webp"
+          ]
+        },
+        {
+          "id": "r3",
+          "roomName": "主卧套房",
+          "configText": "双内开系统窗 90 系列 · 金属咖外框 + 5+20A+5 中空充氩气玻璃 · 多道三元乙丙密封，临街降噪实测显著。",
+          "linkedSku": "HM-WD-90",
+          "images": [
+            "./assets/covers/window-90-inward.webp"
+          ]
+        }
+      ],
+      "store": {
+        "storeId": "fs-01",
+        "storeName": "禾玛门窗佛山禅城旗舰店",
+        "guideName": "陈志强",
+        "phone": "13800138001",
+        "wechat": "hema_foshan"
+      },
+      "views": 318,
+      "createdAt": "2026-12-22T09:30:00Z",
+      "status": "published"
+    },
+    {
+      "clientId": "hema",
+      "id": "hema-case-02",
+      "title": "佛山桂城千灯湖 · 130 重型提升门大平层实拍",
+      "ownerName": "林女士",
+      "province": "广东",
+      "city": "佛山",
+      "district": "南海区",
+      "communityName": "保利水城公馆",
+      "lat": 23.0631,
+      "lng": 113.1538,
+      "houseType": "大平层",
+      "caseType": "realshot",
+      "categories": ["lift", "sliding"],
+      "productTags": ["130 重型提升门", "尊界 40S15-PRO"],
+      "coverImage": "./assets/home/home-1.webp",
+      "rooms": [
+        {
+          "id": "r1",
+          "roomName": "江景阳台",
+          "configText": "130 重型提升门 · 星曜黑氟碳涂层 + 三玻两腔 Low-E 钢化玻璃 · 德系承重五金，轻推即停。",
+          "linkedSku": "HM-LF-130",
+          "images": [
+            "./assets/home/home-1.webp",
+            "./assets/covers/lift-130-heavy-sliding.webp"
+          ]
+        },
+        {
+          "id": "r2",
+          "roomName": "中西厨隔断",
+          "configText": "尊界 40S15-PRO 极窄推拉门 · 瓷泳拉丝黑 + 灰玻 · 嵌入式上吊轨设计，地面无卫生死角。",
+          "linkedSku": "HM-SL-40S15",
+          "images": [
+            "./assets/covers/zunjie-40s15-pro.webp"
+          ]
+        }
+      ],
+      "store": {
+        "storeId": "fs-02",
+        "storeName": "禾玛门窗千灯湖美学馆",
+        "guideName": "黄佩仪",
+        "phone": "13800138002",
+        "wechat": "hema_nanhai"
+      },
+      "views": 246,
+      "createdAt": "2026-12-21T14:20:00Z",
+      "status": "published"
+    },
+    {
+      "clientId": "hema",
+      "id": "hema-case-03",
+      "title": "广州珠江新城 · 凯旋新世界全屋系统门窗交付",
+      "ownerName": "周总",
+      "province": "广东",
+      "city": "广州",
+      "district": "天河区",
+      "communityName": "凯旋新世界",
+      "lat": 23.1157,
+      "lng": 113.3321,
+      "houseType": "大平层",
+      "caseType": "featured",
+      "categories": ["sliding", "window", "eco"],
+      "productTags": ["开拓者转角推拉", "110 外开系统窗", "外平内开生态门"],
+      "coverImage": "./assets/brand/villa.webp",
+      "rooms": [
+        {
+          "id": "r1",
+          "roomName": "转角景观厅",
+          "configText": "开拓者 40 转角无立柱推拉门 · 深空灰 + 双层超白中空 · 90° 完全敞开，室内外空间一体化。",
+          "linkedSku": "HM-SL-KTZ",
+          "images": [
+            "./assets/brand/villa.webp",
+            "./assets/covers/pioneer-40-corner-sliding.webp"
+          ]
+        },
+        {
+          "id": "r2",
+          "roomName": "书房隔音窗",
+          "configText": "外开系统窗 110 系列 · 窗纱一体压线齐平 · 隔音防风雨设计，高层台风季稳如磐石。",
+          "linkedSku": "HM-WD-110",
+          "images": [
+            "./assets/covers/window-110-outward.webp"
+          ]
+        },
+        {
+          "id": "r3",
+          "roomName": "次卧室内门",
+          "configText": "60 外平内开生态铝木门 · 肤感奶咖铝框 + 静音磁吸门锁 · 全屋同色系门套极简收口。",
+          "linkedSku": "HM-EC-60",
+          "images": [
+            "./assets/covers/eco-60-out-flat-in-open.webp"
+          ]
+        }
+      ],
+      "store": {
+        "storeId": "gz-01",
+        "storeName": "禾玛门窗广州珠江新城店",
+        "guideName": "梁俊杰",
+        "phone": "13800138003",
+        "wechat": "hema_gz01"
+      },
+      "views": 412,
+      "createdAt": "2026-12-20T11:00:00Z",
+      "status": "published"
+    },
+    {
+      "clientId": "hema",
+      "id": "hema-case-04",
+      "title": "深圳湾悦府 · 三房两厅静音卫浴与厨房焕新",
+      "ownerName": "许女士",
+      "province": "广东",
+      "city": "深圳",
+      "district": "南山区",
+      "communityName": "深圳湾悦府",
+      "lat": 22.5179,
+      "lng": 113.9432,
+      "houseType": "三房两厅",
+      "caseType": "realshot",
+      "categories": ["swing", "sliding"],
+      "productTags": ["微边外平内开", "萨禾 5013"],
+      "coverImage": "./assets/home/home-2.webp",
+      "rooms": [
+        {
+          "id": "r1",
+          "roomName": "卫浴干区",
+          "configText": "微边系列外平内开 · 极细 25mm 边框 + 单面长虹双层防窥白玻 · 隐藏式防水合页，湿区不生锈。",
+          "linkedSku": "HM-SW-WB25",
+          "images": [
+            "./assets/home/home-2.webp",
+            "./assets/covers/weibian-25-swing.webp"
+          ]
+        },
+        {
+          "id": "r2",
+          "roomName": "餐厅阳台",
+          "configText": "萨禾 5013 实心推拉门 · 雅致黑 + 超白双钢化 · 顺滑静音滑轮配隐藏阻尼器。",
+          "linkedSku": "HM-SL-5013",
+          "images": [
+            "./assets/covers/sahe-5013-sliding.webp"
+          ]
+        }
+      ],
+      "store": {
+        "storeId": "sz-01",
+        "storeName": "禾玛门窗深圳南山体验馆",
+        "guideName": "郑晓梅",
+        "phone": "13800138004",
+        "wechat": "hema_sz01"
+      },
+      "views": 189,
+      "createdAt": "2026-12-19T16:45:00Z",
+      "status": "published"
+    },
+    {
+      "clientId": "hema",
+      "id": "hema-case-05",
+      "title": "杭州滨江金茂府 · 现代极简全屋一体化门窗方案",
+      "ownerName": "顾先生",
+      "province": "浙江",
+      "city": "杭州",
+      "district": "滨江区",
+      "communityName": "滨江金茂府",
+      "lat": 30.2089,
+      "lng": 120.2116,
+      "houseType": "四房两厅",
+      "caseType": "render",
+      "categories": ["sliding", "eco", "window"],
+      "productTags": ["尊界 40S15-PRO", "60 生态门", "90 双内开窗"],
+      "coverImage": "./assets/hero/slide-v2.webp",
+      "rooms": [
+        {
+          "id": "r1",
+          "roomName": "客餐厅轴线",
+          "configText": "尊界 40S15-PRO 全景三轨联动 · 暖灰金属漆面 · 预留隐藏吊轨槽，还原建筑级视觉秩序。",
+          "linkedSku": "HM-SL-40S15",
+          "images": [
+            "./assets/hero/slide-v2.webp",
+            "./assets/brand/brand-1a.webp"
+          ]
+        },
+        {
+          "id": "r2",
+          "roomName": "卧室走廊",
+          "configText": "外平内开生态铝木门 · 温润木纹饰面搭配极简哑黑执手 · 全屋统一门高 2400mm 顶天立地。",
+          "linkedSku": "HM-EC-60",
+          "images": [
+            "./assets/covers/eco-60-out-flat-in-open.webp"
+          ]
+        }
+      ],
+      "store": {
+        "storeId": "hz-01",
+        "storeName": "禾玛门窗杭州滨江旗舰店",
+        "guideName": "沈佳琪",
+        "phone": "13800138005",
+        "wechat": "hema_hz01"
+      },
+      "views": 274,
+      "createdAt": "2026-12-18T10:15:00Z",
+      "status": "published"
+    },
+    {
+      "clientId": "hema",
+      "id": "hema-case-06",
+      "title": "上海翠湖天地 · 大宅高定极窄平开与系统窗落地",
+      "ownerName": "陆总",
+      "province": "上海",
+      "city": "上海",
+      "district": "黄浦区",
+      "communityName": "翠湖天地",
+      "lat": 31.2195,
+      "lng": 121.4763,
+      "houseType": "大平层",
+      "caseType": "featured",
+      "categories": ["window", "lift", "swing"],
+      "productTags": ["110 外开系统窗", "130 重型提升门", "微边平开"],
+      "coverImage": "./assets/hero/slide-v3.webp",
+      "rooms": [
+        {
+          "id": "r1",
+          "roomName": "南向全景窗",
+          "configText": "110 外开系统窗 · 垂直等温线多腔体断桥结构 · 低辐射镀膜玻璃，兼顾隔热与高透光率。",
+          "linkedSku": "HM-WD-110",
+          "images": [
+            "./assets/hero/slide-v3.webp",
+            "./assets/brand/brand-2a.webp"
+          ]
+        },
+        {
+          "id": "r2",
+          "roomName": "露台出入口",
+          "configText": "130 重型提升门 · 无障碍齐平下轨设计 · 抗风压与气密性能满足高层滨江居住标准。",
+          "linkedSku": "HM-LF-130",
+          "images": [
+            "./assets/covers/lift-130-heavy-sliding.webp"
+          ]
+        }
+      ],
+      "store": {
+        "storeId": "sh-01",
+        "storeName": "禾玛门窗上海新天地展厅",
+        "guideName": "徐明远",
+        "phone": "13800138006",
+        "wechat": "hema_sh01"
+      },
+      "views": 355,
+      "createdAt": "2026-12-16T08:50:00Z",
+      "status": "published"
+    },
+    {
+      "clientId": "hema",
+      "id": "hema-case-07",
+      "title": "南通中南世纪城 · 四房三卫全屋实景安装实拍",
+      "ownerName": "丁总",
+      "province": "江苏",
+      "city": "南通",
+      "district": "崇川区",
+      "communityName": "中南世纪城",
+      "lat": 31.9693,
+      "lng": 120.8922,
+      "houseType": "四房两厅",
+      "caseType": "realshot",
+      "categories": ["eco", "swing"],
+      "productTags": ["60 生态铝木门", "微边平开"],
+      "coverImage": "./assets/home/home-3.webp",
+      "rooms": [
+        {
+          "id": "r1",
+          "roomName": "主卧主卫",
+          "configText": "微边系列外平内开 · 奶油白氟碳铝框 + 防潮密封结构 · 与墙面极简套线无缝衔接。",
+          "linkedSku": "HM-SW-WB25",
+          "images": [
+            "./assets/home/home-3.webp",
+            "./assets/covers/weibian-25-swing.webp"
+          ]
+        },
+        {
+          "id": "r2",
+          "roomName": "儿童房",
+          "configText": "外平内开生态门 · 环保净味板材 + 圆角防撞五金 · 兼顾隔音与日常安全。",
+          "linkedSku": "HM-EC-60",
+          "images": [
+            "./assets/covers/eco-60-out-flat-in-open.webp"
+          ]
+        }
+      ],
+      "store": {
+        "storeId": "nt-01",
+        "storeName": "禾玛门窗南通崇川旗舰店",
+        "guideName": "韩丽丽",
+        "phone": "13800138007",
+        "wechat": "hema_nt01"
+      },
+      "views": 142,
+      "createdAt": "2026-12-15T13:10:00Z",
+      "status": "published"
+    },
+    {
+      "clientId": "hema",
+      "id": "hema-case-08",
+      "title": "成都麓湖生态城 · 联排别墅转角全景系统实景",
+      "ownerName": "赵女士",
+      "province": "四川",
+      "city": "成都",
+      "district": "双流区",
+      "communityName": "麓湖生态城",
+      "lat": 30.4642,
+      "lng": 104.0695,
+      "houseType": "联排别墅",
+      "caseType": "featured",
+      "categories": ["sliding", "lift", "window"],
+      "productTags": ["开拓者转角推拉", "90 双内开窗"],
+      "coverImage": "./assets/covers/pioneer-40-corner-sliding.webp",
+      "rooms": [
+        {
+          "id": "r1",
+          "roomName": "庭院客厅",
+          "configText": "开拓者 40 转角推拉门 · 炭黑极窄边框 + 超白防爆中空玻璃 · 完整打开连接私人庭院水景。",
+          "linkedSku": "HM-SL-KTZ",
+          "images": [
+            "./assets/covers/pioneer-40-corner-sliding.webp",
+            "./assets/brand/villa.webp"
+          ]
+        },
+        {
+          "id": "r2",
+          "roomName": "二层起居室",
+          "configText": "双内开系统窗 90 系列 · 内开内倒微通风模式 · 成都多雨季节保持室内干爽舒适。",
+          "linkedSku": "HM-WD-90",
+          "images": [
+            "./assets/covers/window-90-inward.webp"
+          ]
+        }
+      ],
+      "store": {
+        "storeId": "cd-01",
+        "storeName": "禾玛门窗成都高新美学馆",
+        "guideName": "唐思源",
+        "phone": "13800138008",
+        "wechat": "hema_cd01"
+      },
+      "views": 227,
+      "createdAt": "2026-12-12T15:30:00Z",
+      "status": "published"
+    }
+  ]
+}

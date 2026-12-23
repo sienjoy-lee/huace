@@ -80,7 +80,7 @@
     "aiTryOn": false,
     "cases": {
       "enabled": true,
-      "apiBase": "",
+      "apiBase": "https://api.naduhd.com/api",
       "uploadPasscodes": [
         "hema",
         "HEMA",
